@@ -6,7 +6,7 @@ create table if not exists public.pedidos (
   id bigint generated always as identity primary key,
   creado timestamptz not null default now(),
   codigo text not null,
-  metodo text not null check (metodo in ('contra_entrega', 'bold')),
+  metodo text not null check (metodo in ('contra_entrega', 'bold', 'transferencia')),
   estado text not null,
   producto text not null,
   cantidad int not null,
@@ -47,5 +47,11 @@ create table if not exists public.precios (
 );
 
 alter table public.precios enable row level security;
+
+-- Métodos de pago permitidos (actualiza tablas creadas antes de agregar transferencia).
+alter table public.pedidos drop constraint if exists pedidos_metodo_check;
+alter table public.pedidos add constraint pedidos_metodo_check
+  check (metodo in ('contra_entrega', 'bold', 'transferencia'));
+
 alter table public.pedidos enable row level security;
 alter table public.pagos_bold enable row level security;

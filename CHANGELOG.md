@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-18 — Unir transferencias Bre-B con el carrito [agente: Claude]
+- La transferencia con llave Bre-B ahora funciona con el carrito: el mensaje de WhatsApp lista todos los productos y el total va sin envío. El carrito se vacía al tocar "Ya transferí".
+
 ## 2026-11-12 — Carrito, favoritos, modo administrador y audífonos [agente: Claude]
 - Portada sin la foto de la picadora (el producto y sus fotos siguen en Cocina y en su ficha).
 - Carrito de varios productos guardado en el navegador (`localStorage`): panel lateral, cantidades, subtotal y checkout. "Comprar ahora" sigue pidiendo un solo producto sin pasar por el carrito.
@@ -18,6 +21,12 @@
 - SEO: datos estructurados `Product`/`Offer` y `BreadcrumbList` (JSON-LD) en cada ficha, URL canónica, categorías en el sitemap y metadatos por categoría.
 - Secciones nuevas Gimnasio (bandas de resistencia, guantes, shaker, bolso magnético, barra para puerta) y Tecnología (2 cargadores magnéticos, smartwatch C60). Productos reales de Dropi, sin variantes; precios propuestos por Claude y aprobados por el dueño el 2026-11-12.
 - No se hizo (decisión): productos, calificaciones o avisos de "últimas unidades" inventados; perfumes y audífonos de Dropi (imitaciones de marca); descuento por pagar con Bold (el dueño eligió no darlo); carrito de varios productos (hoy se pide un producto por pedido).
+
+## 2026-11-10 — Pago por transferencia con llave Bre-B [agente: Claude]
+- Nueva forma de pago en el checkout: transferencia con llave Bre-B, con envío gratis igual que Bold. Al hacer el pedido el cliente ve la llave, el titular y su código, y manda el comprobante por WhatsApp.
+- El pedido queda como `pendiente_comprobante_transferencia` en Supabase y en Sheets. No se crea en Dropi hasta que el dueño verifica que el dinero entró.
+- Solo aparece si existe `TRANSFERENCIA_LLAVE_BREB` en Vercel (opcional `TRANSFERENCIA_TITULAR`).
+- `supabase/esquema.sql` acepta el método `transferencia` (hay que volver a correrlo).
 
 ## 2026-11-10 — Productos sin INVIMA fuera de la tienda [agente: Claude]
 - Nuevo campo `oculto` en el catálogo: el producto no aparece en el inicio ni en el sitemap, su ficha da 404 y no se puede pedir ni pagar.

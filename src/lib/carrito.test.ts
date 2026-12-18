@@ -19,6 +19,7 @@ const pedido: Pedido = {
   telefono: "3001234567",
   ciudad: "Medellín",
   departamento: "Antioquia",
+  metodo: "contraentrega",
   direccion: "Calle 10 # 20-30",
   autorizaDatos: true,
 };
