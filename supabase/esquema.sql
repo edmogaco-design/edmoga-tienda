@@ -39,6 +39,15 @@ create table if not exists public.pagos_bold (
 
 create index if not exists pagos_bold_orden on public.pagos_bold (orden);
 
+-- Precios cambiados desde /admin. Si un producto no está aquí, rige el precio de catalogo.ts.
+create table if not exists public.precios (
+  slug text primary key,
+  precio int not null check (precio > 0),
+  actualizado timestamptz not null default now()
+);
+
+alter table public.precios enable row level security;
+
 -- Métodos de pago permitidos (actualiza tablas creadas antes de agregar transferencia).
 alter table public.pedidos drop constraint if exists pedidos_metodo_check;
 alter table public.pedidos add constraint pedidos_metodo_check
