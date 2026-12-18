@@ -4,6 +4,9 @@
 - Cron diario de Vercel (`/api/cron/supabase`, 11:00 UTC) que hace una consulta mínima a Supabase. El plan gratis pausó el proyecto del 1 al 18 de diciembre: los pedidos no se guardaban y Vercel no podía desplegar ("Resource provisioning failed").
 - Si existe `CRON_SECRET` en Vercel, la ruta solo responde al cron.
 
+## 2026-12-18 — Buscador unido al rediseño [agente: Claude]
+- El buscador (caja en computador, lupa en celular) convive con el menú de categorías, favoritos y carrito del encabezado nuevo.
+
 ## 2026-12-18 — Portadas de producto más profesionales y secciones reorganizadas [agente: Claude]
 - 48 productos estrenan foto principal: el mismo producto del proveedor, sin cambiarlo, sobre un fondo de estudio claro con sombra suave, encuadre centrado y algo más de luz. Están en `public/productos/<slug>.webp` (1200×1200). La foto original del proveedor queda como segunda foto de la galería.
 - Cinco productos conservan su foto original porque el recorte no quedó limpio: cosmetiquera con espejo, botella shaker, cargador magnético inalámbrico, audífonos XO EV53 y V02.
@@ -31,6 +34,11 @@
 - SEO: datos estructurados `Product`/`Offer` y `BreadcrumbList` (JSON-LD) en cada ficha, URL canónica, categorías en el sitemap y metadatos por categoría.
 - Secciones nuevas Gimnasio (bandas de resistencia, guantes, shaker, bolso magnético, barra para puerta) y Tecnología (2 cargadores magnéticos, smartwatch C60). Productos reales de Dropi, sin variantes; precios propuestos por Claude y aprobados por el dueño el 2026-11-12.
 - No se hizo (decisión): productos, calificaciones o avisos de "últimas unidades" inventados; perfumes y audífonos de Dropi (imitaciones de marca); descuento por pagar con Bold (el dueño eligió no darlo); carrito de varios productos (hoy se pide un producto por pedido).
+
+## 2026-11-13 — Buscador de productos [agente: Claude]
+- Nueva página `/buscar` y buscador en el encabezado (caja en computador, lupa en celular). Funciona sin JavaScript.
+- Busca en nombre, sección, resumen y beneficios; ignora tildes, mayúsculas y plurales simples. Deben coincidir todas las palabras; primero salen las coincidencias en el nombre.
+- Solo muestra productos a la venta (los ocultos no aparecen). La página no se indexa en Google.
 
 ## 2026-11-10 — Pago por transferencia con llave Bre-B [agente: Claude]
 - Nueva forma de pago en el checkout: transferencia con llave Bre-B, con envío gratis igual que Bold. Al hacer el pedido el cliente ve la llave, el titular y su código, y manda el comprobante por WhatsApp.
