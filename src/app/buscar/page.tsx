@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { buscarProductos, MAX_BUSQUEDA } from "@/lib/buscar";
 import { Buscador } from "@/components/Buscador";
-import { TarjetaProducto } from "@/components/TarjetaProducto";
+import { TarjetaProducto, aTarjeta } from "@/components/TarjetaProducto";
+import { catalogoVigente } from "@/lib/precios";
 
 export const metadata: Metadata = { title: "Buscar productos", robots: { index: false } };
 
@@ -11,7 +12,8 @@ type Props = { searchParams: Promise<{ q?: string | string[] }> };
 export default async function Buscar({ searchParams }: Props) {
   const { q } = await searchParams;
   const texto = (Array.isArray(q) ? q[0] : (q ?? "")).trim().slice(0, MAX_BUSQUEDA);
-  const resultados = buscarProductos(texto);
+  // Precios vigentes (incluye los cambios hechos en /admin).
+  const resultados = buscarProductos(texto, await catalogoVigente()).map(aTarjeta);
 
   return (
     <div className="mx-auto max-w-[1280px] px-4 pb-16 pt-8 sm:px-6 lg:px-10">
