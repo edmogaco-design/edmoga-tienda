@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 2026-12-18 — Supabase siempre activo [agente: Claude]
+- Cron diario de Vercel (`/api/cron/supabase`, 11:00 UTC) que hace una consulta mínima a Supabase. El plan gratis pausó el proyecto del 1 al 18 de diciembre: los pedidos no se guardaban y Vercel no podía desplegar ("Resource provisioning failed").
+- Si existe `CRON_SECRET` en Vercel, la ruta solo responde al cron.
+
 ## 2026-11-10 — Pago por transferencia con llave Bre-B [agente: Claude]
 - Nueva forma de pago en el checkout: transferencia con llave Bre-B, con envío gratis igual que Bold. Al hacer el pedido el cliente ve la llave, el titular y su código, y manda el comprobante por WhatsApp.
 - El pedido queda como `pendiente_comprobante_transferencia` en Supabase y en Sheets. No se crea en Dropi hasta que el dueño verifica que el dinero entró.
