@@ -33,7 +33,7 @@ export default async function Inicio() {
       <section className="bg-primary text-white">
         <div className="mx-auto max-w-[1280px] px-4 py-12 sm:px-6 md:py-20 lg:px-10">
           <div className="max-w-3xl">
-            <p className="text-sm font-bold uppercase tracking-[0.14em] text-oro">Cocina · Belleza · Gimnasio · Tecnología · Audífonos</p>
+            <p className="text-sm font-bold uppercase tracking-[0.14em] text-oro">Cocina · Belleza · Cafeteros · Gimnasio · Tecnología</p>
             <h1 className="mt-3 text-[40px] font-extrabold leading-[1.02] tracking-[-0.03em] sm:text-[56px] lg:text-[68px]">
               Lo que te hace la vida más fácil. Pagas cuando te llegue.
             </h1>

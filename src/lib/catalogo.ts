@@ -36,6 +36,7 @@ const CATALOGO: Producto[] = [
     categoria: "Cocina",
     // Foto del proveedor en Dropi. Reemplazar por fotos propias cuando estén listas.
     imagenes: [
+      "/productos/picadora-manual-de-presion.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2181739/1781906846PICADOR%20DE%20AJO%201.jpeg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2181739/1781906846PICADOR%20DE%20AJO%203.jpeg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2181739/1781906846PICADOR%20DE%20AJO%202.jpeg",
@@ -62,6 +63,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
     imagenes: [
+      "/productos/filtro-purificador-de-agua-para-grifo.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2293682/7ddba57c-d8aa-4d86-9092-edf97ed88ee1.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2293682/04990cb3-1b70-41d1-bd04-8a94bd8aface.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2293682/ccf62421-5c86-4419-a12c-1366115a1d40.webp",
@@ -88,6 +90,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
     imagenes: [
+      "/productos/papel-para-air-fryer-x200.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/309788/17018906501701890650Papel%20freidora%20200%20cuadrado%201.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/309788/17018906491701890649Papel%20freidora%20100%20cuadrado%205%20(1).jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/309788/17018906491701890649Papel%20freidora%20100%20cuadrado%204.jpg",
@@ -114,6 +117,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
     imagenes: [
+      "/productos/sarten-3-puestos-panqueques.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1414251/1730247974D_NQ_NP_2X_866075-MCO79872119430_102024-F.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1414251/1730247975D_NQ_NP_2X_817160-MCO79872119428_102024-F.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1414251/1730247975D_NQ_NP_2X_873557-MCO79872119424_102024-F.webp",
@@ -139,6 +143,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
     imagenes: [
+      "/productos/contenedor-de-alimentos.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1846655/1749679457f05ef9f9-fdb7-4e11-b064-cbaac54d0016.jpg",
     ],
   },
@@ -161,6 +166,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
     imagenes: [
+      "/productos/dispensador-aceite-y-vinagre-x2.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/743117/1712034994imagen_2024-04-02_001505903.png",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/743117/1712034994imagen_2024-04-02_001536209.png",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/743117/1712034994imagen_2024-04-02_001519256.png",
@@ -183,8 +189,9 @@ const CATALOGO: Producto[] = [
     ],
     incluye: ["1 calentador de taza eléctrico"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
-    categoria: "Cocina",
+    categoria: "Cafeteros",
     imagenes: [
+      "/productos/calentador-de-taza-electrico.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1965208/1760652372D_NQ_NP_2X_781302-CBT91895371316_092025-F.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1965208/1760652372D_NQ_NP_2X_952065-CBT92298136735_092025-F.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1965208/1760652372D_NQ_NP_2X_819639-CBT92298106841_092025-F.webp",
@@ -209,6 +216,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
     imagenes: [
+      "/productos/afilador-de-cuchillos-electrico.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2135318/1776877367WhatsApp%20Image%202026-04-22%20at%2011.45.59%20AM%20(1).jpeg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2135318/1776877367WhatsApp%20Image%202026-04-22%20at%2011.45.59%20AM%20(3).jpeg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2135318/1776877367WhatsApp%20Image%202026-04-22%20at%2011.45.59%20AM%20(2).jpeg",
@@ -233,8 +241,9 @@ const CATALOGO: Producto[] = [
     ],
     incluye: ["1 molino de café manual"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
-    categoria: "Cocina",
+    categoria: "Cafeteros",
     imagenes: [
+      "/productos/molino-de-cafe-manual.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2188720/17827701961978524c403-electrohogarcyc-p3k7grqehx-1rhmo3da979.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2188720/17827701991978524a4f0-electrohogarcyc-p3k7grqehx-3y0t4g76l6g.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2188720/17827701961978524a0ec-electrohogarcyc-p3k7grqehx-31yb8okfoa1.jpg",
@@ -261,6 +270,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
     imagenes: [
+      "/productos/caldero-arrocera-29-cm.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2315632/ff9b7980-9d43-4554-897a-c865586e4798.png",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2315632/59433665-25a4-477c-8122-9c9c9098ec0f.png",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2315632/97c1b81b-3790-4807-b0f7-50da7a77aab6.png",
@@ -283,8 +293,9 @@ const CATALOGO: Producto[] = [
     ],
     incluye: ["1 cafetera moka de 12 tazas"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
-    categoria: "Cocina",
+    categoria: "Cafeteros",
     imagenes: [
+      "/productos/cafetera-moka-12-tazas.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2314884/6d8c4de3-3b68-46c7-9c8d-e4171cadbffe.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2314884/91ed2ac8-6836-4e99-b4c1-f2696e496ace.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2314884/96d8372d-cd7d-4829-81f5-de7b3c983921.jpg",
@@ -310,6 +321,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/cepillo-secador-5-en-1.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2220207/ac166bba-1500-4786-92e3-b539a0e10357.png",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2220207/d4865b7a-7d55-4e88-bca2-e14793a0ddbb.png",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2220207/30bd2491-3070-4e16-810a-29801ebbf668.webp",
@@ -334,6 +346,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/cepillo-secador-voluminizador.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/91887/170239458417023945841.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/91887/170239458417023945843.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/91887/170239458417023945842.jpg",
@@ -358,6 +371,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/plancha-de-cabello-placa-delgada.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/780762/1713287477nano%202.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/780762/1713287478nano%203.png",
     ],
@@ -381,6 +395,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/depiladora-femenina-mini-recargable.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2312703/img_6adc734e891f59.21859759_0.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2312703/img_6adc734f896e15.03993513_2.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2312703/img_6adc734f0f0aa9.07783244_1.jpg",
@@ -405,6 +420,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/depiladora-de-cejas-recargable.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2114856/1774374259D_Q_NP_2X_819940-MLA100569161074_122025-R.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2114856/1774374259D_Q_NP_2X_931847-MLA100569131428_122025-R.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2114856/1774374259D_Q_NP_2X_684215-MLA101064077215_122025-R.webp",
@@ -429,6 +445,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/depiladora-de-cristal.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/535204/1701361092Depilador%20Cristal%2013.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/535204/1701361092Depilador%20Cristal%2011.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/535204/1701361092Depilador%20Cristal%2010.jpg",
@@ -455,6 +472,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/pulidor-de-unas-recargable.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1666411/1754519004Frente%20-%202025-08-06T172044.153.png",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1666411/9e6ddd93-d4bc-44d9-af1f-292ba282ecd0.png",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1666411/815ea68c-637d-48f1-bdd7-2bb732ea7765.png",
@@ -480,6 +498,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/espejo-de-maquillaje-led-con-ventilador.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/242259/1701975512170197551210000963_10340647_1101610.png",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/242259/1701975512170197551210000963_10340647_1101612.png",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/242259/1701975512170197551210000963_10340647_1101611.png",
@@ -528,6 +547,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/kit-de-brochas-trendy-x9-con-cosmetiquera.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013820/1764717055BR-768x768.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013820/1764717055BRO2.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013820/1764717055BROC4.webp",
@@ -552,6 +572,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/limpiador-de-brochas-electrico.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1751212/17443103521000438595.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1751212/17443103521000438599.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1751212/17443103521000438596.jpg",
@@ -576,6 +597,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/organizador-de-brochas.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/505073/1700179169WhatsApp%20Image%202023-11-16%20at%206.53.56%20PM.jpeg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/505073/1700179169WhatsApp%20Image%202023-11-16%20at%206.53.57%20PM%20(1).jpeg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/505073/1700179169WhatsApp%20Image%202023-11-16%20at%206.53.58%20PM.jpeg",
@@ -602,6 +624,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/lampara-de-unas-48w.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/443054/1697501680Screenshot_2023-10-16-19-09-37-00_40deb401b9ffe8e1df2f1cc5ba480b12.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/443054/1697501680Screenshot_2023-10-16-19-09-56-92_40deb401b9ffe8e1df2f1cc5ba480b12.jpg",
     ],
@@ -625,6 +648,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/lampara-de-unas-mini-usb.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2331382/b452626f-3a26-45a7-b723-6eebe0b32a26.jpeg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2331382/3dcd5a74-da16-441b-9c1f-ddabb067cd35.jpeg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2331382/d43ce97d-550d-46ce-afc5-faef4f5d7666.jpeg",
@@ -649,6 +673,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/masajeador-facial.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1739192/1743537582Captura%20de%20pantalla%202025-04-01%20144834.png",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1739192/1743537582Captura%20de%20pantalla%202025-04-01%20145027.png",
     ],
@@ -672,6 +697,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/masajeador-facial-en-v.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1672654/1768579187masajeador%20papada%20ay-1688%2012.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1672654/1763134168masajeador%20papada%20ay-1688%207.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1672654/1763134168masajeador%20papada%20ay-1688%2011.jpg",
@@ -698,6 +724,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/rodillo-de-jade-facial.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1903612/17557073661.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1903612/17557073664.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1903612/17557073666.jpg",
@@ -724,6 +751,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/rodillo-de-hielo-facial.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1235157/c44a9ae6-bfdc-4ab0-af07-cd4870dc5ea9.png",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1235157/ece2ddde-1812-4cbe-a9eb-f656d29fa72d.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1235157/1766766716bola-cristal-hielo-frio-par-masajeador-tonifica-hd-354-facial.webp",
@@ -749,6 +777,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/globos-de-hielo-faciales.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1034673/1722528740D_NQ_NP_2X_740059-MCO50809067269_072022-F.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1034673/1722528740D_NQ_NP_2X_891023-MCO50809124107_072022-F.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1034673/1722528740D_NQ_NP_2X_689294-MCO50809127100_072022-F.jpg",
@@ -775,6 +804,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/rodillo-facial-metalico-doble-punta.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2240928/02a05fc6-4a73-4728-96ff-29db334687e7.png",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2240928/a63f9789-9988-444f-8803-ddc9f8db9ca0.png",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2240928/3b0b6cec-7295-4a44-88c8-5fbc6adee785.png",
@@ -801,6 +831,7 @@ const CATALOGO: Producto[] = [
     categoria: "Cafeteros",
     // Foto del proveedor en Dropi. Reemplazar por fotos propias cuando estén listas.
     imagenes: [
+      "/productos/cafetera-metodo-chemex-600ml.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2286133/6a37f277-5e47-4c35-9ce5-1e707c288349.png",
     ],
   },
@@ -825,6 +856,7 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     invima: "NSOC53042-26CO",
     imagenes: [
+      "/productos/crema-facial-efecto-gel-trendy.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2158797/1779719603trendy-p%20(2).webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2158797/1779719603trendy-crema-facial-gel-2-600x600%20(1).webp",
     ],
@@ -873,6 +905,7 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     invima: "NSOC53030-26CO",
     imagenes: [
+      "/productos/aceite-desmaquillante-trendy.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1982810/1762029055157726-1200-auto.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1982810/1762029055158806-1200-auto.webp",
     ],
@@ -969,6 +1002,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/primer-aqua-serum-trendy.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2144850/1778004501AQUASERUMGRANDE01_1024x1024_2x_c512d2da-1e02-48d1-9adc-281ec9a2ccbf%20(3).webp",
     ],
   },
@@ -1041,6 +1075,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/iluminador-lovely-glowy-trendy.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2158094/1779558297Iluminador-Lovely-Glowy-Trendy%20(2).webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2158094/1779558297Iluminador-trendy-lovely-glow-tn%20(2).webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2158094/1779558297Iluminador-trendy-lovely-glow-tn-1-1%20(2).webp",
@@ -1090,6 +1125,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/paleta-de-sombras-dreams-pro-trendy.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013800/1764715973Paleta-de-Sombras-Dreams-Pro-Trendy.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013800/1764715972Paleta-de-Sombras-Dreams-Pro-Trendy-1.webp",
     ],
@@ -1113,6 +1149,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/paleta-de-sombras-kitty-trendy.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1982313/1762016393w_1500_h_1500_fit_pad.webp",
     ],
   },
@@ -1135,6 +1172,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/delineador-en-gel-trendy.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1980364/1761859814Delineador-Trendy-en-gel-a-prueba-de-agua.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1980364/1761859814Delineador-Trendy-en-gel-a-prueba-de-agua-Cbr.webp",
     ],
@@ -1159,6 +1197,7 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     invima: "NSOC53307-26CO",
     imagenes: [
+      "/productos/lapiz-para-cejas-microblading-trendy.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1986934/1762461322173327660978.jpeg",
     ],
   },
@@ -1181,6 +1220,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/kit-pestanina-y-fortalecedor-trendy.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1980805/1761917010gold-eyes-1.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1980805/1761917010165971-1200-auto.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1980805/1761917010165972-1200-auto.webp",
@@ -1207,6 +1247,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
     imagenes: [
+      "/productos/bandas-de-resistencia-para-entrenamiento.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/722193/17108662881708111845-NqNzNvxP5tZoGQ6GXp2.jpg",
     ],
   },
@@ -1228,7 +1269,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 par de guantes"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
-    imagenes: ["https://d39ru7awumhhs2.cloudfront.net/colombia/products/2147100/17782487831000332393.jpg"],
+    imagenes: ["/productos/guantes-de-gimnasio-y-ciclismo.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2147100/17782487831000332393.jpg"],
   },
   {
     // Dropi: $19.900
@@ -1271,6 +1312,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
     imagenes: [
+      "/productos/bolso-magnetico-para-gimnasio.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2106331/1773357195D_NQ_NP_2X_649449-CBT83583808540_042025-F.webp",
     ],
   },
@@ -1293,6 +1335,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
     imagenes: [
+      "/productos/barra-de-ejercicios-para-puerta.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/885497/1716567368D_NQ_NP_879907-MCO75631165627_042024-O%20(1).webp",
     ],
   },
@@ -1337,6 +1380,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
     imagenes: [
+      "/productos/cargador-magnetico-3-en-1.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1719580/1741986792Post%20de%20Instagram%20Vertical%20Frase%20Acuarela%20Azul%203.png.png",
     ],
   },
@@ -1358,9 +1402,9 @@ const CATALOGO: Producto[] = [
     incluye: ["1 smartwatch C60 Ultra 3"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["https://d39ru7awumhhs2.cloudfront.net/colombia/products/2001624/1763748452Reloj%20c60.jpg"],
+    imagenes: ["/productos/smartwatch-c60-ultra-3.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2001624/1763748452Reloj%20c60.jpg"],
   },
-  // Audífonos, agregados el 2026-11-12. Genéricos o de marca propia del fabricante (sin imitaciones de
+  // Audífonos (sección Tecnología desde el 2026-12-18), agregados el 2026-11-12. Genéricos o de marca propia del fabricante (sin imitaciones de
   // otras marcas), sin variantes. Precios propuestos por Claude y aprobados por el dueño el 2026-11-12.
   {
     // Dropi: $58.000
@@ -1379,7 +1423,7 @@ const CATALOGO: Producto[] = [
     ],
     incluye: ["1 par de audífonos XO EV53", "1 estuche de carga"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
-    categoria: "Audífonos",
+    categoria: "Tecnología",
     imagenes: [
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2133590/1776720671D_NQ_NP_922381-MLA96849305027_102025-O.webp",
     ],
@@ -1401,8 +1445,9 @@ const CATALOGO: Producto[] = [
     ],
     incluye: ["1 par de audífonos F9", "1 estuche de carga", "1 cable de carga", "Almohadillas de repuesto"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
-    categoria: "Audífonos",
+    categoria: "Tecnología",
     imagenes: [
+      "/productos/audifonos-bluetooth-f9.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/547979/1701911430D_NQ_NP_2X_627944-MCO70960782879_082023-F.JPG",
     ],
   },
@@ -1423,7 +1468,7 @@ const CATALOGO: Producto[] = [
     ],
     incluye: ["1 par de audífonos V02", "1 estuche de carga"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
-    categoria: "Audífonos",
+    categoria: "Tecnología",
     imagenes: [
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2220832/4d458d50-71ca-438e-8515-a4703628cd2d.jpeg",
     ],
@@ -1445,8 +1490,8 @@ const CATALOGO: Producto[] = [
     ],
     incluye: ["1 audífonos de cable BT860", "Almohadillas de repuesto"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
-    categoria: "Audífonos",
-    imagenes: ["https://d39ru7awumhhs2.cloudfront.net/colombia/products/2164905/17803487005138888920849386599.jpg"],
+    categoria: "Tecnología",
+    imagenes: ["/productos/audifonos-de-cable-manos-libres-bt860.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2164905/17803487005138888920849386599.jpg"],
   },
 ];
 
@@ -1454,7 +1499,7 @@ const CATALOGO: Producto[] = [
 export const PRODUCTOS: Producto[] = CATALOGO.filter((p) => !p.oculto);
 
 /** Secciones de la tienda, en el orden en que aparecen en el inicio. */
-export const SECCIONES = ["Cocina", "Skincare y belleza", "Cafeteros", "Gimnasio", "Tecnología", "Audífonos"] as const;
+export const SECCIONES = ["Cocina", "Skincare y belleza", "Cafeteros", "Gimnasio", "Tecnología"] as const;
 export type Seccion = (typeof SECCIONES)[number];
 
 /** Página propia de cada sección (/categoria/[slug]): textos del banner y de los buscadores. */
@@ -1485,15 +1530,9 @@ export const CATEGORIAS: Record<Seccion, { slug: string; titulo: string; lema: s
   },
   Tecnología: {
     slug: "tecnologia",
-    titulo: "Tecnología y lifestyle",
+    titulo: "Tecnología",
     lema: "Pequeños aparatos que te hacen el día más fácil.",
-    descripcion: "Cargadores, smartwatches y accesorios de tecnología con pago contra entrega en toda Colombia.",
-  },
-  Audífonos: {
-    slug: "audifonos",
-    titulo: "Audífonos",
-    lema: "Tu música y tus llamadas, como te quede más cómodo.",
-    descripcion: "Audífonos inalámbricos y de cable con pago contra entrega en toda Colombia.",
+    descripcion: "Audífonos, cargadores, smartwatches y accesorios de tecnología con pago contra entrega en toda Colombia.",
   },
 };
 

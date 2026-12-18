@@ -57,3 +57,5 @@
 | Probar en preview un pedido de 2 productos contra entrega (EDM-D170AA73, fila de prueba por borrar) | Claude | hecho | 2026-11-12 |
 | Probar en preview un pago con Bold de varios productos y un cambio de precio en /admin | Dueño | pendiente | |
 | Variantes de producto (color, talla) en ficha, carrito y pedido | Claude | pendiente | |
+| Portadas de producto con fondo de estudio (48 de 53) | Claude | hecho | 2026-12-18 |
+| Unir Audífonos a Tecnología y pasar productos de café a Cafeteros | Claude | hecho | 2026-12-18 |

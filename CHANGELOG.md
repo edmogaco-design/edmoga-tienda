@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 2026-12-18 — Portadas de producto más profesionales y secciones reorganizadas [agente: Claude]
+- 48 productos estrenan foto principal: el mismo producto del proveedor, sin cambiarlo, sobre un fondo de estudio claro con sombra suave, encuadre centrado y algo más de luz. Están en `public/productos/<slug>.webp` (1200×1200). La foto original del proveedor queda como segunda foto de la galería.
+- Cinco productos conservan su foto original porque el recorte no quedó limpio: cosmetiquera con espejo, botella shaker, cargador magnético inalámbrico, audífonos XO EV53 y V02.
+- La sección Audífonos se une a Tecnología (7 productos). `/categoria/audifonos` redirige de forma permanente a `/categoria/tecnologia`.
+- El molino de café manual, la cafetera moka de 12 tazas y el calentador de taza eléctrico pasan de Cocina a Cafeteros.
+
 ## 2026-12-18 — Unir transferencias Bre-B con el carrito [agente: Claude]
 - La transferencia con llave Bre-B ahora funciona con el carrito: el mensaje de WhatsApp lista todos los productos y el total va sin envío. El carrito se vacía al tocar "Ya transferí".
 
