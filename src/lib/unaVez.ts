@@ -20,6 +20,15 @@ async function redis(comando: (string | number)[]): Promise<unknown> {
   return ((await res.json()) as { result: unknown }).result;
 }
 
+export function redisConfigurado(): boolean {
+  return Boolean(URL_KV && TOKEN_KV);
+}
+
+/** Escribe una clave fija. La llama el cron diario: Upstash archiva la base gratis si pasa días sin uso. */
+export async function tocarRedis(): Promise<void> {
+  await redis(["SET", "edmoga:cron:activo", new Date().toISOString(), "EX", 7 * 24 * 3600]);
+}
+
 function enMemoria(clave: string): string | null {
   const r = memoria.get(clave);
   if (!r) return null;
