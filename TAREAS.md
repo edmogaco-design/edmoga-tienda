@@ -56,7 +56,12 @@
 | Aprobar precios de los 4 audífonos | Dueño | hecho | 2026-11-12 |
 | Probar en preview un pedido de 2 productos contra entrega (EDM-D170AA73, fila de prueba por borrar) | Claude | hecho | 2026-11-12 |
 | Probar en preview un pago con Bold de varios productos y un cambio de precio en /admin | Dueño | pendiente | |
-| Variantes de producto (color, talla) en ficha, carrito y pedido | Claude | pendiente | |
+| Variantes de producto (color, talla) en ficha, carrito y pedido | Claude | hecho | 2026-12-19 |
+| Existencias de Dropi: tope y "Agotado" con datos consultados a mano | Claude | hecho | 2026-12-19 |
+| Sincronización automática de existencias (cuando Dropi acepte el token) | Claude | pendiente | |
+| Pedir a Vidan Dreams el INVIMA vigente de sus body mist (15 productos ocultos) | Dueño | pendiente | |
+| Pedido de prueba local con Boreal, Praia y productos con color | Claude | hecho | 2026-12-19 |
+| Pedido de prueba real en Dropi (despacha un paquete) | Dueño + Claude | pendiente | |
 | Portadas de producto con fondo de estudio (48 de 53) | Claude | hecho | 2026-12-18 |
 | Unir Audífonos a Tecnología y pasar productos de café a Cafeteros | Claude | hecho | 2026-12-18 |
 | Secciones Casa, Niños y Mascotas con 20 productos de Dropi cada una y portadas de estudio | Claude | hecho | 2026-12-18 |
