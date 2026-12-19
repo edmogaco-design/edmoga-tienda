@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2026-12-19 — Ciudad o municipio de una lista en el checkout [agente: Claude]
+- Al elegir departamento, el cliente elige la ciudad de una lista con los municipios de ese departamento (la capital va de primera). Antes de eso el campo está apagado y lo explica. Al cambiar de departamento se borra la ciudad. En Bogotá D.C. queda elegida sola.
+- `src/lib/ciudades.ts`: 1.106 municipios que reconoce Dropi, cruzados con la DIVIPOLA del DANE. Hay 16 lugares que Dropi no tiene y no se ofrecen. Fuentes y diferencias en `docs/ciudades-dropi.md`.
+- El servidor rechaza una ciudad que no sea del departamento, al pedir y al iniciar un pago. Confirmar un pago ya hecho sigue aceptando la ciudad escrita a mano.
+- Dropi recibe su nombre exacto. En el registro de ventas, si el nombre de Dropi es distinto, queda al lado para copiarlo: `Armenia [Dropi: ARMENIA (Q)]`.
+- Las tarifas de envío no cambian. La lista solo se descarga en el checkout (unos 8 kB comprimidos).
+
 ## 2026-12-19 — Auditoría y mejoras de interfaz para comprar más fácil [agente: Claude]
 Fallas corregidas:
 - Las letras de la marca (Bricolage Grotesque y Atkinson Hyperlegible) no se estaban aplicando: títulos y textos salían con la letra del sistema. Las variables ahora van en `<html>`.

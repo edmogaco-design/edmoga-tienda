@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { PRODUCTOS, type Producto, type Variante } from "./catalogo";
+import { buscarCiudad } from "./ciudades";
 import { formatoCOP } from "./config";
 import { DEPARTAMENTOS } from "./departamentos";
 import { unidadesDe } from "./existencias";
@@ -31,7 +32,22 @@ function aItems(datos: unknown): unknown {
   return datos;
 }
 
-export const pedidoSchema = z.preprocess(aItems, pedidoBase());
+/** Pedido nuevo: la ciudad debe ser un municipio del departamento y queda con su nombre de la lista. */
+export const pedidoSchema = z.preprocess(
+  aItems,
+  pedidoBase().transform((p, ctx) => {
+    const ciudad = buscarCiudad(p.departamento, p.ciudad);
+    if (ciudad) return { ...p, ciudad: ciudad.nombre };
+    ctx.addIssue({ code: "custom", path: ["ciudad"], message: "Elige una ciudad o municipio de tu departamento" });
+    return z.NEVER;
+  }),
+);
+
+/**
+ * Solo para confirmar un pago ya hecho: acepta la ciudad escrita a mano, como era antes de la lista.
+ * Un pago que ya entró nunca se rechaza por la ciudad.
+ */
+export const pedidoPagadoSchema = z.preprocess(aItems, pedidoBase());
 
 function pedidoBase() {
   return z.object({
@@ -51,7 +67,7 @@ function pedidoBase() {
     .string()
     .trim()
     .regex(/^3\d{9}$/, "Celular colombiano de 10 dígitos que empiece por 3"),
-  ciudad: z.string().trim().min(3, "Escribe tu ciudad").max(60),
+  ciudad: z.string().trim().min(3, "Elige tu ciudad o municipio").max(60),
   departamento: z.enum(DEPARTAMENTOS, { errorMap: () => ({ message: "Elige tu departamento" }) }),
   direccion: z.string().trim().min(6, "Escribe tu dirección completa").max(150),
   notas: z.string().trim().max(200).optional(),

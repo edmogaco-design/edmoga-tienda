@@ -4,6 +4,7 @@
 // - Supabase por REST con la llave service_role (las tablas tienen RLS sin políticas: nadie
 //   más las lee). Esquema en supabase/esquema.sql.
 // - Sheets por un Apps Script publicado como app web (ver docs/google-sheets.gs).
+import { ciudadRegistro } from "./ciudades";
 import type { Pedido } from "./pedido";
 
 const TIEMPO_MAX_MS = 4000;
@@ -40,7 +41,7 @@ export function filaPedido(
     nombre: p.nombre,
     telefono: p.telefono,
     departamento: p.departamento,
-    ciudad: p.ciudad,
+    ciudad: ciudadRegistro(p.departamento, p.ciudad),
     direccion: p.direccion,
     notas: p.notas ?? null,
   };

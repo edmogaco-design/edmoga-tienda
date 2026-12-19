@@ -75,4 +75,5 @@
 | Confirmar existencias de los filtros Chemex x40 (el proveedor tenía 3 unidades en noviembre) para dejar de ocultarlos | Dueño | pendiente | |
 | Cron diario que mantiene activas las bases gratis de Supabase y Upstash | Claude | en revisión | 2026-12-19 |
 | Auditoría de la tienda y mejoras de portada, tarjetas, ficha, carrito y checkout | Claude | hecho | 2026-12-19 |
+| Ciudad o municipio de una lista según el departamento en el checkout | Claude | hecho | 2026-12-19 |
 | Aprobar en el preview las mejoras de interfaz y pasarlas a producción | Dueño | pendiente | |

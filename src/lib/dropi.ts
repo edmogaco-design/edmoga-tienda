@@ -2,7 +2,8 @@
 // La URL y el nombre del encabezado se pueden cambiar por variable de entorno
 // sin tocar código, por si Dropi los actualiza.
 import type { Linea, Pedido } from "./pedido";
-import { departamentoDropi, normalizarDropi } from "./departamentos";
+import { ciudadDropi } from "./ciudades";
+import { departamentoDropi } from "./departamentos";
 
 const BASE = process.env.DROPI_API_URL || "https://api.dropi.co/integrations";
 const TIEMPO_MAX_MS = 12_000;
@@ -66,7 +67,7 @@ export function cuerpoPedidoDropi(
     phone: p.telefono,
     dir: p.direccion,
     state: departamentoDropi(p.departamento),
-    city: normalizarDropi(p.ciudad),
+    city: ciudadDropi(p.departamento, p.ciudad),
     notes: [
       `Pedido web ${codigoPedido}`,
       prepagado ? `PAGADO EN LÍNEA (Bold ${opciones.pagoBold?.transaccion ?? ""}) - NO COBRAR` : null,
