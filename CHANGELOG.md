@@ -14,6 +14,10 @@
 ## 2026-12-18 — Buscador unido al rediseño [agente: Claude]
 - El buscador (caja en computador, lupa en celular) convive con el menú de categorías, favoritos y carrito del encabezado nuevo.
 
+## 2026-12-18 — Supabase siempre activo [agente: Claude]
+- Cron diario de Vercel (`/api/cron/supabase`, 11:00 UTC) que hace una consulta mínima a Supabase. El plan gratis pausó el proyecto del 1 al 18 de diciembre: los pedidos no se guardaban y Vercel no podía desplegar ("Resource provisioning failed").
+- Si existe `CRON_SECRET` en Vercel, la ruta solo responde al cron.
+
 ## 2026-12-18 — Portadas de producto más profesionales y secciones reorganizadas [agente: Claude]
 - 48 productos estrenan foto principal: el mismo producto del proveedor, sin cambiarlo, sobre un fondo de estudio claro con sombra suave, encuadre centrado y algo más de luz. Están en `public/productos/<slug>.webp` (1200×1200). La foto original del proveedor queda como segunda foto de la galería.
 - Cinco productos conservan su foto original porque el recorte no quedó limpio: cosmetiquera con espejo, botella shaker, cargador magnético inalámbrico, audífonos XO EV53 y V02.
