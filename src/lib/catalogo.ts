@@ -839,6 +839,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $37.000 (precio sugerido $45.000). Agregado el 2026-11-10.
     slug: "filtros-chemex-x40",
+    // Oculto hasta confirmar existencias con el proveedor (3 unidades en noviembre de 2026).
+    oculto: true,
     dropiId: 218298,
     nombre: "Filtros para Chemex x40",
     resumen: "40 filtros de papel para preparar café en tu cafetera tipo Chemex.",
