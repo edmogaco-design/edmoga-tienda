@@ -76,3 +76,4 @@
 | Cron diario que mantiene activas las bases gratis de Supabase y Upstash | Claude | en revisión | 2026-12-19 |
 | Auditoría de la tienda y mejoras de portada, tarjetas, ficha, carrito y checkout | Claude | hecho | 2026-12-19 |
 | Aprobar en el preview las mejoras de interfaz y pasarlas a producción | Dueño | pendiente | |
+| Filtros de papel tipo V60 x100 en Cafeteros (Dropi 2340912) | Claude | en revisión | 2026-12-19 |
