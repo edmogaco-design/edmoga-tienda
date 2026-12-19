@@ -62,5 +62,5 @@
 | Unir Audífonos a Tecnología y pasar productos de café a Cafeteros | Claude | hecho | 2026-12-18 |
 | Secciones Casa, Niños y Mascotas con 20 productos de Dropi cada una y portadas de estudio | Claude | hecho | 2026-12-18 |
 | Portada en modo tarjeta para cosmetiquera, shaker, cargador magnético y audífonos XO EV53 y V02 | Claude | hecho | 2026-12-18 |
-| Revisar precios de los 60 productos nuevos (regla 1,8 × costo, mínimo $19.900) | Dueño | pendiente | |
+| Revisar precios de los 60 productos nuevos (regla 1,8 × costo, mínimo $34.900) | Dueño | pendiente | |
 | Sección Perfumes: conseguir proveedor de originales | Dueño | pendiente | |

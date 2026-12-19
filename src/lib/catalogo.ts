@@ -1526,7 +1526,7 @@ const CATALOGO: Producto[] = [
     resumen: "Aspiradora de mano pequeña para la casa y el carro.",
     descripcion:
       "Úsala en la silla del carro, el escritorio o los rincones de la casa. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 25900,
+    precio: 34900,
     beneficios: [
       "Portátil",
       "Sirve en casa y en el carro",
@@ -1697,7 +1697,7 @@ const CATALOGO: Producto[] = [
     resumen: "Soporte con ganchos y ventosas para utensilios.",
     descripcion:
       "Cuelga utensilios de cocina o accesorios en superficies lisas. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 30900,
+    precio: 34900,
     beneficios: [
       "Se fija con ventosas",
       "Varios ganchos",
@@ -1716,7 +1716,7 @@ const CATALOGO: Producto[] = [
     resumen: "Caja organizadora con tapa para guardar gorras.",
     descripcion:
       "Guarda tus gorras juntas y protegidas del polvo en una caja con ventana. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 30900,
+    precio: 34900,
     beneficios: [
       "Caja con tapa",
       "Ventana para ver adentro",
@@ -1792,7 +1792,7 @@ const CATALOGO: Producto[] = [
     resumen: "Lámpara de mesa efecto cristal con luz de colores.",
     descripcion:
       "Lámpara decorativa tipo cristal que da un ambiente distinto a tu mesa. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 28900,
+    precio: 34900,
     beneficios: [
       "Efecto cristal",
       "Luz de colores",
@@ -1906,7 +1906,7 @@ const CATALOGO: Producto[] = [
     resumen: "Mico de juguete musical y bailarín.",
     descripcion:
       "Un mico con música y movimiento para alegrar el juego. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 19900,
+    precio: 34900,
     beneficios: [
       "Con música",
       "Con movimiento",
@@ -2153,7 +2153,7 @@ const CATALOGO: Producto[] = [
     resumen: "Teléfono de juguete musical con tapa.",
     descripcion:
       "Un teléfono con música para jugar a hacer llamadas. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 23900,
+    precio: 34900,
     beneficios: [
       "Con música",
       "Con tapa",
@@ -2191,7 +2191,7 @@ const CATALOGO: Producto[] = [
     resumen: "Carro de policía de juguete.",
     descripcion:
       "Una patrulla para inventar persecuciones y rescates. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 28900,
+    precio: 34900,
     beneficios: [
       "Diseño de patrulla",
       "Para juego de rol",
@@ -2210,7 +2210,7 @@ const CATALOGO: Producto[] = [
     resumen: "Dinosaurio inflable para jugar o decorar fiestas.",
     descripcion:
       "Ínflalo para jugar o ambientar una fiesta de dinosaurios. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 32900,
+    precio: 34900,
     beneficios: [
       "Inflable",
       "Para fiestas temáticas",
@@ -2305,7 +2305,7 @@ const CATALOGO: Producto[] = [
     resumen: "Cepillo de vapor 3 en 1 para el pelo de tu mascota.",
     descripcion:
       "Humedece el pelo mientras cepillas y retira el pelo suelto. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 19900,
+    precio: 34900,
     beneficios: [
       "3 en 1",
       "Con vapor",
@@ -2362,7 +2362,7 @@ const CATALOGO: Producto[] = [
     resumen: "Cepillo para retirar el pelo suelto de tu mascota.",
     descripcion:
       "Cepilla a tu perro o gato y retira el pelo suelto. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 20900,
+    precio: 34900,
     beneficios: [
       "Para perros y gatos",
       "Retira pelo suelto",
@@ -2381,7 +2381,7 @@ const CATALOGO: Producto[] = [
     resumen: "Pulidor para limar las uñas de tu mascota.",
     descripcion:
       "Lima poco a poco las uñas de tu perro o gato. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 21900,
+    precio: 34900,
     beneficios: [
       "Para perros y gatos",
       "Lima las uñas",
@@ -2400,7 +2400,7 @@ const CATALOGO: Producto[] = [
     resumen: "Cepillo con botón para soltar el pelo acumulado.",
     descripcion:
       "Cepilla a tu mascota y presiona el botón para retirar el pelo. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 19900,
+    precio: 34900,
     beneficios: [
       "Autolimpiante",
       "Con botón",
@@ -2438,7 +2438,7 @@ const CATALOGO: Producto[] = [
     resumen: "Pelota con cuerda para jugar con tu mascota.",
     descripcion:
       "Lánzala o jálala de la cuerda para jugar juntos. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 19900,
+    precio: 34900,
     beneficios: [
       "Pelota con cuerda",
       "Para lanzar y jalar",
@@ -2514,7 +2514,7 @@ const CATALOGO: Producto[] = [
     resumen: "Gorra con visera para los paseos de tu mascota.",
     descripcion:
       "Un accesorio divertido que da sombra en los paseos. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 23900,
+    precio: 34900,
     beneficios: [
       "Con visera",
       "Para los paseos",
@@ -2571,7 +2571,7 @@ const CATALOGO: Producto[] = [
     resumen: "Plato con relieves para que tu mascota coma más despacio.",
     descripcion:
       "Los relieves del plato hacen que tu mascota coma con más calma. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
-    precio: 32900,
+    precio: 34900,
     beneficios: [
       "Con relieves",
       "Para comer más despacio",
