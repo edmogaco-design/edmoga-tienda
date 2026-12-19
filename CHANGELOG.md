@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-18 — Secciones Casa, Niños y Mascotas con 60 productos [agente: Claude]
+- Tres secciones nuevas con página propia: Casa (`/categoria/casa`), Niños (`/categoria/ninos`, juguetes) y Mascotas (`/categoria/mascotas`), con 20 productos de Dropi cada una. El costo en Dropi queda en un comentario de cada producto.
+- Precio de venta ≈ 1,8 × costo en Dropi, redondeado a ,900 y con un mínimo de $19.900. Se pueden cambiar en /admin.
+- Cada producto nuevo tiene portada con fondo de estudio (`public/productos/<slug>.webp`). Si el recorte no quedaba limpio, va la foto completa como tarjeta con bordes redondeados y sombra. La foto del proveedor queda de segunda en la galería.
+- Las 5 fotos pendientes (cosmetiquera, shaker, cargador magnético inalámbrico, audífonos XO EV53 y V02) ya tienen portada en modo tarjeta.
+- La cuadrícula "Compra por categoría" pasa a 4 columnas (8 secciones en 2 filas).
+- Perfumes queda para después: en Dropi solo hay imitaciones de marca.
+
 ## 2026-12-18 — Buscador unido al rediseño [agente: Claude]
 - El buscador (caja en computador, lupa en celular) convive con el menú de categorías, favoritos y carrito del encabezado nuevo.
 
