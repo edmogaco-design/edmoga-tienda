@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CATEGORIAS, SECCIONES } from "@/lib/catalogo";
+import { CATEGORIAS, SECCIONES, fotoSeccion } from "@/lib/catalogo";
 import { catalogoVigente } from "@/lib/precios";
-import { TarjetaProducto, aTarjeta } from "@/components/TarjetaProducto";
+import { CUADRICULA, TarjetaProducto, aTarjeta } from "@/components/TarjetaProducto";
 import { ImagenProducto } from "@/components/ImagenProducto";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
@@ -29,68 +29,59 @@ export default async function Inicio() {
 
   return (
     <>
-      {/* Franja azul: la promesa de la tienda */}
+      {/* Franja azul: la promesa de la tienda y todas las secciones con el mismo peso */}
       <section className="bg-primary text-white">
-        <div className="mx-auto max-w-[1280px] px-4 py-12 sm:px-6 md:py-20 lg:px-10">
-          <div className="max-w-3xl">
-            <p className="text-sm font-bold uppercase tracking-[0.14em] text-oro">Cocina · Casa · Belleza · Niños · Mascotas · Tecnología</p>
-            <h1 className="mt-3 text-[40px] font-extrabold leading-[1.02] tracking-[-0.03em] sm:text-[56px] lg:text-[68px]">
+        <div className="mx-auto grid max-w-[1280px] gap-8 px-4 py-8 sm:px-6 md:py-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center lg:gap-10 xl:grid-cols-[minmax(0,1fr)_600px] lg:px-10">
+          <div>
+            <h1 className="text-[34px] font-extrabold leading-[1.04] tracking-[-0.03em] sm:text-[48px] lg:text-[44px] xl:text-[58px]">
               Lo que te hace la vida más fácil. Pagas cuando te llegue.
             </h1>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/85">
+            <p className="mt-4 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg">
               Productos elegidos para tu casa, tu rutina y tu día a día, con envío a cualquier lugar de Colombia.
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-4">
+            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
               <Link href="/#productos" className="btn-oro">
                 Ver productos
               </Link>
-              <Link href="/legal/envios" className="font-bold text-white underline underline-offset-4">
+              <Link href="/legal/envios" className="hidden py-2 font-bold text-white underline underline-offset-4 sm:inline-block">
                 Cómo funcionan los envíos
               </Link>
             </div>
           </div>
+
+          <nav aria-label="Compra por categoría">
+            <ul className="grid grid-cols-3 gap-x-3 gap-y-4 sm:gap-x-4">
+              {SECCIONES.map((s) => (
+                <li key={s}>
+                  <Link href={`/categoria/${CATEGORIAS[s].slug}`} className="group block">
+                    <ImagenProducto src={fotoSeccion(s)} alt="" className="aspect-[4/3]" sizes="(min-width: 1024px) 190px, 33vw" prioridad />
+                    <span className="mt-1.5 block text-sm font-bold leading-tight text-white group-hover:underline sm:text-base">{s}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
       </section>
 
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-10">
         {/* Garantías de compra */}
-        <section aria-label="Cómo te protegemos al comprar" className="grid gap-x-8 border-b border-hairline py-4 sm:grid-cols-2 lg:grid-cols-4">
+        <section aria-label="Cómo te protegemos al comprar" className="grid grid-cols-2 gap-x-4 gap-y-6 border-b border-hairline py-8 sm:gap-x-8 lg:grid-cols-4">
           {garantias.map((g) => (
-            <div key={g.titulo} className="border-l-2 border-oro py-1 pl-4 my-4">
-              <h2 className="text-lg font-bold text-primary">{g.titulo}</h2>
-              <p className="mt-1 text-base text-body">{g.texto}</p>
+            <div key={g.titulo} className="border-t-2 border-oro pt-3">
+              <h2 className="text-base font-bold leading-tight text-primary sm:text-lg">{g.titulo}</h2>
+              <p className="mt-1 text-sm text-body sm:text-base">{g.texto}</p>
             </div>
           ))}
         </section>
 
-        {/* Categorías */}
-        <section aria-labelledby="titulo-categorias" className="pt-14">
-          <h2 id="titulo-categorias" className="text-[28px] font-bold leading-tight text-ink">
-            Compra por categoría
-          </h2>
-          <ul className="mt-6 grid grid-cols-3 gap-3 sm:gap-4">
-            {SECCIONES.map((s) => {
-              const c = CATEGORIAS[s];
-              const foto = PRODUCTOS.find((p) => p.categoria === s)?.imagenes[0];
-              return (
-                <li key={s}>
-                  <Link href={`/categoria/${c.slug}`} className="group block">
-                    <ImagenProducto src={foto} alt={`Categoría ${s}`} className="aspect-[4/3]" />
-                    <p className="mt-2 text-base font-bold text-ink group-hover:underline">{s}</p>
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-        </section>
-
         {/* Productos: una muestra de cada sección */}
-        <div id="productos" className="scroll-mt-24 pb-14">
+        <div id="productos" className="pb-14">
           {SECCIONES.map((s) => {
             const todos = PRODUCTOS.filter((p) => p.categoria === s);
             const c = CATEGORIAS[s];
             return (
-              <section key={s} className="pt-14">
+              <section key={s} className="pt-10 sm:pt-14">
                 <div className="flex items-end justify-between gap-4">
                   <div>
                     <h2 className="text-[28px] font-bold leading-tight text-ink">{s}</h2>
@@ -102,7 +93,7 @@ export default async function Inicio() {
                     </Link>
                   )}
                 </div>
-                <div className="mt-6 grid grid-cols-1 gap-x-5 gap-y-10 min-[480px]:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+                <div className={`mt-6 ${CUADRICULA}`}>
                   {todos.slice(0, POR_SECCION).map((p) => (
                     <TarjetaProducto key={p.slug} p={aTarjeta(p)} />
                   ))}

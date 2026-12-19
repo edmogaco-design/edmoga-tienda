@@ -49,12 +49,20 @@
 
 html {
   -webkit-font-smoothing: antialiased;
+  color-scheme: light;
+  scroll-padding-top: 128px; /* alto del encabezado fijo */
+}
+
+a,
+button,
+label {
+  touch-action: manipulation;
 }
 
 /* En móvil, si hay barra de compra fija abajo, el botón de WhatsApp sube para no taparla. */
 @media (max-width: 767px) {
   body:has(.barra-compra) .boton-whatsapp {
-    bottom: 88px;
+    bottom: 112px;
   }
   /* En el checkout la burbuja tapa el botón de confirmar: se oculta (el pie tiene el enlace). */
   body:has(.pagina-checkout) .boton-whatsapp {
@@ -120,7 +128,7 @@ h3 {
   .btn-primary:disabled,
   .btn-primary[aria-disabled="true"] {
     background: var(--color-primary-disabled);
-    color: #ffffff;
+    color: var(--color-body);
     transform: none;
     cursor: not-allowed;
   }
@@ -165,6 +173,84 @@ h3 {
   }
   .btn-secondary:hover {
     background: var(--color-surface-soft);
+  }
+
+  /* Botón de la tarjeta de producto: borde azul, se llena al pasar el mouse */
+  .btn-tarjeta {
+    display: flex;
+    width: 100%;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid var(--color-primary);
+    border-radius: var(--radius-sm);
+    padding: 8px 12px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--color-primary);
+    transition: background-color 120ms ease, color 120ms ease;
+  }
+  .btn-tarjeta:hover {
+    background: var(--color-primary);
+    color: #ffffff;
+  }
+  .btn-tarjeta:disabled {
+    border-color: var(--color-hairline);
+    background: var(--color-surface-strong);
+    color: var(--color-muted);
+    cursor: not-allowed;
+  }
+
+  /* Enlace para teclado: aparece al enfocarlo */
+  .salto {
+    position: fixed;
+    left: 12px;
+    top: -60px;
+    z-index: 60;
+    border-radius: var(--radius-sm);
+    background: var(--color-primary);
+    padding: 12px 20px;
+    font-weight: 700;
+    color: #ffffff;
+  }
+  .salto:focus {
+    top: 12px;
+  }
+
+  .sin-barra {
+    scrollbar-width: none;
+  }
+
+  /* Carrito: entra desde la derecha */
+  .panel-carrito {
+    position: fixed;
+    inset: 0 0 0 auto;
+    margin: 0;
+    width: 100%;
+    max-width: 420px;
+    height: 100dvh;
+    max-height: none;
+    border: 0;
+    padding: 0;
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    transform: translateX(100%);
+    transition: transform 240ms ease-out, display 240ms allow-discrete, overlay 240ms allow-discrete;
+  }
+  .panel-carrito[open] {
+    transform: none;
+  }
+  @starting-style {
+    .panel-carrito[open] {
+      transform: translateX(100%);
+    }
+  }
+  .panel-carrito::backdrop {
+    background: rgb(22 41 68 / 0.5);
+  }
+  body:has(.panel-carrito[open]) {
+    overflow: hidden;
   }
 
   /* Campo de texto: 56 px, borde fino; al enfocar, borde tinta de 2 px sin brillo */

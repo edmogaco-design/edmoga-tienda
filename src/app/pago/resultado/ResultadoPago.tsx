@@ -121,29 +121,45 @@ export function ResultadoPago() {
     FAILED: ["❌", "El pago falló. No se hizo ningún cobro."],
     VOIDED: ["❌", "El pago fue anulado."],
     REVISION_MANUAL: ["⚠️", "Recibimos un pago que no coincide con tu pedido. Un asesor lo revisará contigo."],
-    SIN_DATOS: ["⚠️", "No encontramos los datos de tu pedido en este navegador."],
+    SIN_DATOS: ["⚠️", "No encontramos un pago en este navegador."],
   };
   const [icono, texto] = textos[r.estado ?? ""] ?? ["⚠️", r.error ?? "No pudimos verificar el pago."];
   const agotado = intento >= MAX_REINTENTOS;
+  // Solo se invita a pagar otra vez cuando Bold confirmó que no hubo cobro: si no, podría pagar doble.
+  const sinCobro = icono === "❌";
+  const enEspera = icono === "⏳" && !agotado;
 
   return (
     <div className="rounded-md border border-hairline p-8 text-center shadow-card">
       <p className="text-4xl" aria-hidden="true">
         {icono}
       </p>
-      <p className="mt-4 text-xl font-semibold tracking-[-0.18px] text-ink">
+      <h1 role="status" className="mt-4 text-xl font-bold text-ink">
         {agotado && icono === "⏳" ? "Tu pago aún no está confirmado." : texto}
-      </p>
+      </h1>
+      {!sinCobro && !enEspera && (
+        <p className="mt-2 text-base text-body">Si ya pagaste, no pagues otra vez: escríbenos por WhatsApp y lo revisamos contigo.</p>
+      )}
       {r.codigo && <p className="mt-2 text-sm text-muted">Pedido {r.codigo}</p>}
       <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
-        {(agotado || icono !== "⏳") && (
+        {sinCobro && (
           <Link href={volver} className="btn-primary">
             Volver a intentar
           </Link>
         )}
-        <a href={ayuda} className="btn-secondary">
+        <a href={ayuda} className={sinCobro || enEspera ? "btn-secondary" : "btn-primary"}>
           Escríbenos por WhatsApp
         </a>
+        {agotado && icono === "⏳" && (
+          <button type="button" onClick={() => setIntento(0)} className="btn-secondary">
+            Consultar otra vez
+          </button>
+        )}
+        {r.estado === "SIN_DATOS" && (
+          <Link href="/" className="btn-secondary">
+            Ir a la tienda
+          </Link>
+        )}
       </div>
     </div>
   );

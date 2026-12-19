@@ -29,6 +29,8 @@ const CLAVE_FAVORITOS = "edmoga-favoritos";
 
 type Tienda = {
   catalogo: Record<string, ProductoResumen>;
+  /** Hay pago por adelantado con envío gratis. */
+  envioGratis: boolean;
   /** false hasta leer lo guardado en este navegador. */
   listo: boolean;
   carrito: ItemCarrito[];
@@ -87,7 +89,7 @@ function leerCarrito(catalogo: Record<string, ProductoResumen>): ItemCarrito[] {
   return limpio.slice(0, MAX_PRODUCTOS);
 }
 
-export function TiendaProvider({ productos, children }: { productos: ProductoResumen[]; children: React.ReactNode }) {
+export function TiendaProvider({ productos, envioGratis, children }: { productos: ProductoResumen[]; envioGratis: boolean; children: React.ReactNode }) {
   const catalogo = useMemo(() => Object.fromEntries(productos.map((p) => [p.slug, p])), [productos]);
   const [listo, setListo] = useState(false);
   const [carrito, setCarrito] = useState<ItemCarrito[]>([]);
@@ -150,6 +152,7 @@ export function TiendaProvider({ productos, children }: { productos: ProductoRes
   const valor = useMemo<Tienda>(
     () => ({
       catalogo,
+      envioGratis,
       listo,
       carrito,
       unidades: carrito.reduce((n, i) => n + i.cantidad, 0),
@@ -164,7 +167,7 @@ export function TiendaProvider({ productos, children }: { productos: ProductoRes
       vaciar,
       alternarFavorito,
     }),
-    [catalogo, listo, carrito, favoritos, panelAbierto, abrirPanel, cerrarPanel, agregar, cambiarCantidad, quitar, vaciar, alternarFavorito],
+    [catalogo, envioGratis, listo, carrito, favoritos, panelAbierto, abrirPanel, cerrarPanel, agregar, cambiarCantidad, quitar, vaciar, alternarFavorito],
   );
 
   return <Contexto.Provider value={valor}>{children}</Contexto.Provider>;

@@ -1,5 +1,25 @@
 # CHANGELOG
 
+## 2026-12-19 — Auditoría y mejoras de interfaz para comprar más fácil [agente: Claude]
+Fallas corregidas:
+- Las letras de la marca (Bricolage Grotesque y Atkinson Hyperlegible) no se estaban aplicando: títulos y textos salían con la letra del sistema. Las variables ahora van en `<html>`.
+- En computador el buscador quedaba de 49 px de ancho y a 1024 px la página se salía de la pantalla. El encabezado pasa a dos filas: buscador arriba y las 9 secciones abajo, con la sección actual marcada.
+- 83 fotos del proveedor pesaban 62 MB en total (hasta 2,4 MB cada una): ahora pesan 4,2 MB y están en `public/productos/galeria/`. Cada foto propia tiene copia de 480 px en `public/productos/mini/` (`npm run miniaturas` crea las que falten; una prueba avisa si se olvida).
+- La ficha en celular no decía nada de envío, pago ni tiempos, y "Comprar ahora" era un enlace pequeño. En computador la foto salía recortada.
+- La página de error 404 salía en inglés y en negro: ahora está en español, con buscador y secciones.
+- El resultado del pago invitaba a "Volver a intentar" aunque no se supiera si hubo cobro (riesgo de pago doble). Solo lo ofrece cuando Bold confirma que no cobró. No cambia la lógica de pagos.
+- Checkout: al fallar, el cursor va al primer campo con error; cada error desaparece al corregirlo; si WhatsApp no abre solo, queda un botón.
+- El carrito encierra el foco del teclado y lo devuelve al cerrar; botones de cantidad de 44 px; enlace "Saltar al contenido".
+- SEO: título y descripción al día con las 9 secciones, descripción y URL canónica en páginas legales, y fotos con dirección completa en los datos estructurados.
+
+Mejoras para vender:
+- Portada: las 9 secciones van junto al titular, todas del mismo tamaño (ningún producto es protagonista). `portada` en `CATEGORIAS` elige la foto de cada una.
+- Celular: dos productos por fila. El inicio pasa de 21.281 a unos 9.900 px de alto.
+- Tarjetas con botón "Agregar" (o "Elegir color"); se quita la etiqueta "Pago contra entrega" repetida sobre cada foto, que pasa a una franja arriba de toda la tienda.
+- Ficha: "Comprar ahora" es el botón principal y "Agregar al carrito" el segundo, junto a pago, envío, tiempos y garantía (`Confianza.tsx`, solo datos de las políticas), pregunta por WhatsApp con el nombre del producto y 4 productos más de la misma sección.
+- Checkout: muestra cuánto se ahorra de envío quien paga por adelantado y el total junto al botón.
+- No se agregaron reseñas, descuentos, cuentas regresivas ni avisos de escasez.
+
 ## 2026-12-19 — Supabase y Upstash siempre activos [agente: Claude]
 - Cron diario de Vercel (`/api/cron/mantener-activo`, 11:00 UTC, 6:00 a. m. en Colombia) que usa las dos bases gratis para que no se pausen por falta de uso. Si una falla, la otra igual se mantiene activa y el error queda en los logs (`cron_base_fallo`).
 - Upstash archivó la base de Redis y la tienda dejó de confirmar los pagos de Bold aprobados, también en producción. Se arregló el 19 de diciembre con una base nueva.

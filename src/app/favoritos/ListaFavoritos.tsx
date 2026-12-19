@@ -28,7 +28,7 @@ export function ListaFavoritos() {
         return (
           <li key={slug} className="flex flex-wrap items-center gap-4 py-5">
             <Link href={`/producto/${p.slug}`} className="shrink-0">
-              <ImagenProducto src={p.imagen} alt={p.nombre} className="h-24 w-24" />
+              <ImagenProducto src={p.imagen} alt={p.nombre} className="h-24 w-24" sizes="96px" />
             </Link>
             <div className="min-w-[160px] flex-1">
               <p className="text-sm text-muted">{p.categoria}</p>

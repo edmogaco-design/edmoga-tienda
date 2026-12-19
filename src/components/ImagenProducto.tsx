@@ -1,15 +1,35 @@
-type Props = { src?: string; alt?: string; className?: string; insignia?: string; prioridad?: boolean };
+type Props = {
+  src?: string;
+  alt?: string;
+  className?: string;
+  insignia?: string;
+  prioridad?: boolean;
+  /** Ancho que ocupa en pantalla, para que el navegador elija la foto pequeña o la grande. */
+  sizes?: string;
+  /** Muestra la foto entera, sin recortarla (galería de la ficha). */
+  completa?: boolean;
+};
+
+const TARJETA = "(min-width: 1024px) 290px, (min-width: 768px) 33vw, 50vw";
+
+// Las fotos de /productos tienen copia de 480 px en /productos/mini (npm run miniaturas).
+function fotos(src: string): string | undefined {
+  if (!src.startsWith("/productos/")) return undefined;
+  return `${src.replace("/productos/", "/productos/mini/")} 480w, ${src} 1200w`;
+}
 
 // Foto del producto con esquinas de 14 px. Si no hay foto, una ilustración provisional.
-export function ImagenProducto({ src, alt = "Producto EDMOGA", className = "", insignia, prioridad }: Props) {
+export function ImagenProducto({ src, alt = "Producto EDMOGA", className = "", insignia, prioridad, sizes = TARJETA, completa }: Props) {
   return (
     <div className={`relative overflow-hidden rounded-md bg-surface-strong ${className}`}>
       {src ? (
         // eslint-disable-next-line @next/next/no-img-element -- imagen externa del proveedor
         <img
           src={src}
+          srcSet={fotos(src)}
+          sizes={sizes}
           alt={alt}
-          className="h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-105"
+          className={`h-full w-full transition-transform duration-300 ease-out group-hover:scale-105 ${completa ? "object-contain" : "object-cover"}`}
           loading={prioridad ? "eager" : "lazy"}
           fetchPriority={prioridad ? "high" : "auto"}
         />
