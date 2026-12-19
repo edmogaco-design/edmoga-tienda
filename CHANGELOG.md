@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-18 — Mínimo 30 productos por sección y sección Perfumes [agente: Claude]
+- 166 productos nuevos de Dropi. A la venta quedan 279: Cocina 34, Casa 30, Skincare y belleza 31, Perfumes 30, Cafeteros 30, Niños 31, Mascotas 30, Gimnasio 31 y Tecnología 32.
+- Sección nueva Perfumes (`/categoria/perfumes`): 23 fragancias de marca (Ésika, Cyzone, Trendy, Milagros, Mariana Zapata, La Poción y Click Hair) con su notificación sanitaria INVIMA en la ficha, y 7 ambientadores en spray para carro y casa, marcados como "no para la piel". No se publican réplicas ni imitaciones.
+- Proteínas en Gimnasio: 6 referencias de Elite Max con registro INVIMA vigente. No se incluyen las marcas nombradas en la alerta sanitaria INVIMA 267-2026.
+- Se amplían las 49 descripciones cortas con los datos del proveedor.
+- Precio: 1,8 × costo en Dropi, terminado en 900 y con mínimo de $34.900.
+- La cuadrícula "Compra por categoría" pasa a 3 columnas (9 secciones).
+
 ## 2026-12-18 — Filtros Chemex x40 en Cafeteros [agente: Claude]
 - Nuevo producto en Cafeteros: Filtros para Chemex x40 (Dropi 218298), a $54.900 (costo Dropi $37.000), precio aprobado por el dueño el 2026-11-10. El proveedor tenía solo 3 unidades en esa fecha, así que queda oculto hasta confirmar existencias.
 
