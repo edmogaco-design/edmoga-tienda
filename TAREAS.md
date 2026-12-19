@@ -40,7 +40,7 @@
 | Fotos adicionales de productos Trendy (7 con galería; tónico, exfoliante, primer, paleta Kitty y lápiz de cejas solo tienen 1 foto en Dropi) | Claude | hecho | 2026-11-10 |
 | Aprobar precio de la cafetera Chemex ($69.900) | Dueño | hecho | 2026-11-10 |
 | Pago por transferencia con llave Bre-B (código) | Claude | hecho | 2026-11-10 |
-| Poner `TRANSFERENCIA_LLAVE_BREB` y `TRANSFERENCIA_TITULAR` en Vercel y volver a correr `supabase/esquema.sql` | Dueño | pendiente | |
+| Poner `TRANSFERENCIA_LLAVE_BREB` y `TRANSFERENCIA_TITULAR` en Vercel y volver a correr `supabase/esquema.sql` | Dueño | hecho | 2026-12-18 |
 | Buscador de productos (`/buscar` y encabezado) | Claude | hecho | 2026-11-13 |
 | Fotos propias de los productos | Grok / Dueño | pendiente | |
 | Revisión legal de textos | Dueño | pendiente | |
@@ -48,19 +48,28 @@
 | 8 productos nuevos de Dropi: secciones Gimnasio y Tecnología | Claude | hecho | 2026-11-12 |
 | Aprobar precios de los 8 productos de Gimnasio y Tecnología | Dueño | hecho | 2026-11-12 |
 | Carrito de varios productos (pedido, Bold y registro) y lista de deseos | Claude | hecho | 2026-11-12 |
-| Perfumes: conseguir proveedor con originales o marca propia (los de Dropi son imitaciones) | Dueño | pendiente | |
 | Portada sin la foto de la picadora | Claude | hecho | 2026-11-12 |
 | Modo administrador en /admin para cambiar precios (código) | Claude | hecho | 2026-11-12 |
 | Sección Audífonos con 4 productos de Dropi | Claude | hecho | 2026-11-12 |
-| Crear `ADMIN_CLAVE` en Vercel (10 caracteres o más) y volver a desplegar | Dueño | pendiente | |
+| Crear `ADMIN_CLAVE` en Vercel (10 caracteres o más) y volver a desplegar | Dueño | hecho | 2026-12-18 |
 | Crear la tabla `precios` en Supabase | Dueño + Claude | hecho | 2026-11-12 |
 | Aprobar precios de los 4 audífonos | Dueño | hecho | 2026-11-12 |
 | Probar en preview un pedido de 2 productos contra entrega (EDM-D170AA73, fila de prueba por borrar) | Claude | hecho | 2026-11-12 |
 | Probar en preview un pago con Bold de varios productos y un cambio de precio en /admin | Dueño | pendiente | |
-| Variantes de producto (color, talla) en ficha, carrito y pedido | Claude | pendiente | |
+| Variantes de producto (color, talla) en ficha, carrito y pedido | Claude | hecho | 2026-12-19 |
+| Existencias de Dropi: tope y "Agotado" con datos consultados a mano | Claude | hecho | 2026-12-19 |
+| Sincronización automática de existencias (cuando Dropi acepte el token) | Claude | pendiente | |
+| Pedir a Vidan Dreams el INVIMA vigente de sus body mist (15 productos ocultos) | Dueño | pendiente | |
+| Pedido de prueba local con Boreal, Praia y productos con color | Claude | hecho | 2026-12-19 |
+| Pedido de prueba real en Dropi (despacha un paquete) | Dueño + Claude | pendiente | |
 | Portadas de producto con fondo de estudio (48 de 53) | Claude | hecho | 2026-12-18 |
 | Unir Audífonos a Tecnología y pasar productos de café a Cafeteros | Claude | hecho | 2026-12-18 |
 | Secciones Casa, Niños y Mascotas con 20 productos de Dropi cada una y portadas de estudio | Claude | hecho | 2026-12-18 |
 | Portada en modo tarjeta para cosmetiquera, shaker, cargador magnético y audífonos XO EV53 y V02 | Claude | hecho | 2026-12-18 |
-| Revisar precios de los 60 productos nuevos (regla 1,8 × costo, mínimo $19.900) | Dueño | pendiente | |
-| Sección Perfumes: conseguir proveedor de originales | Dueño | pendiente | |
+| Revisar precios de los 60 productos nuevos (regla 1,8 × costo, mínimo $34.900) | Dueño | pendiente | |
+| Sección Perfumes con 23 fragancias de marca con INVIMA y 7 ambientadores | Claude | hecho | 2026-12-18 |
+| Mínimo 30 productos por sección, proteínas en Gimnasio y 49 descripciones ampliadas | Claude | hecho | 2026-12-18 |
+| Revisar precios de los 166 productos nuevos (regla 1,8 × costo, mínimo $34.900) | Dueño | pendiente | |
+| Filtros Chemex x40 en Cafeteros | Claude | hecho | 2026-12-18 |
+| Aprobar precio de los filtros Chemex x40 ($54.900) | Dueño | hecho | 2026-11-10 |
+| Confirmar existencias de los filtros Chemex x40 (el proveedor tenía 3 unidades en noviembre) para dejar de ocultarlos | Dueño | pendiente | |

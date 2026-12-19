@@ -1,5 +1,26 @@
 # CHANGELOG
 
+## 2026-12-19 — Elección de color, existencias y 15 fragancias Vidan ocultas [agente: Claude]
+- El cliente elige el color antes de comprar en 5 productos: soporte de celular, neceser, mug térmico, botilito Plivi y set de cuchillos. El color aparece en el carrito, el checkout, el mensaje de WhatsApp, el registro y las notas de Dropi. Dos colores del mismo producto son dos renglones (dos paquetes).
+- Soporte y neceser piden a Dropi el producto propio de cada color. En los otros tres Dropi no separa los colores: se confirma por WhatsApp. El código admite tallas, pero ningún producto del catálogo tiene tallas hoy.
+- `src/lib/existencias.ts`: unidades en Dropi consultadas a mano (Boreal 14, Praia 21 y los productos con color). Con 0 se muestra "Agotado", y no se puede pedir más de lo que hay. La sincronización automática sigue esperando que Dropi acepte el token (401).
+- 15 body mist Vidan Dreams cargados pero ocultos: su notificación sanitaria (NSOC93781-19CO) venció el 2026-06-20. No se publican imitaciones de otras marcas.
+- La ficha ya no se sale del ancho del celular cuando hay 5 fotos o más.
+
+## 2026-12-18 — Mínimo 30 productos por sección y sección Perfumes [agente: Claude]
+- 166 productos nuevos de Dropi. A la venta quedan 279: Cocina 34, Casa 30, Skincare y belleza 31, Perfumes 30, Cafeteros 30, Niños 31, Mascotas 30, Gimnasio 31 y Tecnología 32.
+- Sección nueva Perfumes (`/categoria/perfumes`): 23 fragancias de marca (Ésika, Cyzone, Trendy, Milagros, Mariana Zapata, La Poción y Click Hair) con su notificación sanitaria INVIMA en la ficha, y 7 ambientadores en spray para carro y casa, marcados como "no para la piel". No se publican réplicas ni imitaciones.
+- Proteínas en Gimnasio: 6 referencias de Elite Max con registro INVIMA vigente. No se incluyen las marcas nombradas en la alerta sanitaria INVIMA 267-2026.
+- Se amplían las 49 descripciones cortas con los datos del proveedor.
+- Precio: 1,8 × costo en Dropi, terminado en 900 y con mínimo de $34.900.
+- La cuadrícula "Compra por categoría" pasa a 3 columnas (9 secciones).
+
+## 2026-12-18 — Filtros Chemex x40 en Cafeteros [agente: Claude]
+- Nuevo producto en Cafeteros: Filtros para Chemex x40 (Dropi 218298), a $54.900 (costo Dropi $37.000), precio aprobado por el dueño el 2026-11-10. El proveedor tenía solo 3 unidades en esa fecha, así que queda oculto hasta confirmar existencias.
+
+## 2026-12-18 — Precio mínimo de $34.900 en los productos nuevos [agente: Claude]
+- Los productos de Casa, Niños y Mascotas que costaban menos suben a $34.900, porque el pago en línea incluye envío gratis y los más baratos podían dar pérdida. Reemplaza el mínimo de $19.900.
+
 ## 2026-12-18 — Secciones Casa, Niños y Mascotas con 60 productos [agente: Claude]
 - Tres secciones nuevas con página propia: Casa (`/categoria/casa`), Niños (`/categoria/ninos`, juguetes) y Mascotas (`/categoria/mascotas`), con 20 productos de Dropi cada una. El costo en Dropi queda en un comentario de cada producto.
 - Precio de venta ≈ 1,8 × costo en Dropi, redondeado a ,900 y con un mínimo de $19.900. Se pueden cambiar en /admin.

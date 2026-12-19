@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { pedidoSchema, codigoDesde, lineasDe, resumenLineas, subtotalDe } from "@/lib/pedido";
+import { pedidoSchema, codigoDesde, lineasDe, problemaLineas, resumenLineas, subtotalDe } from "@/lib/pedido";
 import { catalogoVigente } from "@/lib/precios";
 import { claveCotizacion, cotizar } from "@/lib/cotizacion";
 import { SITE } from "@/lib/config";
@@ -31,6 +31,8 @@ export async function POST(req: Request) {
 
   const lineas = lineasDe(r.data.items, await catalogoVigente());
   if (!lineas) return NextResponse.json({ error: "Producto no encontrado" }, { status: 404 });
+  const problema = problemaLineas(lineas);
+  if (problema) return NextResponse.json({ error: problema }, { status: 409 });
 
   const codigo = codigoDesde(r.data.idSolicitud);
   // Cada intento de pago tiene su propio identificador (Bold no permite reutilizarlo).
@@ -61,6 +63,9 @@ export async function POST(req: Request) {
     llave: llaveIdentidad(),
     firma: firmaIntegridad(orden, monto, moneda),
     urlRetorno: `${origen}/pago/resultado`,
-    urlOrigen: lineas.length === 1 ? `${origen}/checkout?producto=${lineas[0].producto.slug}` : `${origen}/checkout`,
+    urlOrigen:
+      lineas.length === 1
+        ? `${origen}/checkout?producto=${lineas[0].producto.slug}${lineas[0].variante ? `&variante=${lineas[0].variante.id}` : ""}`
+        : `${origen}/checkout`,
   });
 }

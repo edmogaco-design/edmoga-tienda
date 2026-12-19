@@ -1,11 +1,20 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import type { Variantes } from "@/lib/catalogo";
 import { ImagenProducto } from "./ImagenProducto";
+import { useVariante } from "./Variantes";
 
 // Foto grande y miniaturas debajo para cambiarla. Con una sola foto no muestra miniaturas.
-export function GaleriaProducto({ imagenes, alt }: { imagenes: string[]; alt: string }) {
+export function GaleriaProducto({ imagenes, alt, variantes }: { imagenes: string[]; alt: string; variantes?: Variantes }) {
   const [actual, setActual] = useState(0);
+  const { variante } = useVariante();
+  const foto = imagenes.indexOf(variantes?.opciones.find((v) => v.id === variante)?.imagen ?? "");
+
+  // Al elegir un color se muestra su foto, si la tiene.
+  useEffect(() => {
+    if (foto >= 0) setActual(foto);
+  }, [foto]);
 
   return (
     <div>

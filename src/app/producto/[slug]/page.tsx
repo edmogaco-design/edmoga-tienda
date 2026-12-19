@@ -6,6 +6,8 @@ import { SITE, formatoCOP } from "@/lib/config";
 import { boldConfigurado } from "@/lib/bold";
 import { GaleriaProducto } from "@/components/GaleriaProducto";
 import { BotonAgregar, BotonFavorito } from "@/components/Carrito";
+import { BotonComprar, ProveedorVariante, SelectorVariante } from "@/components/Variantes";
+import { agotado, unidadesDe } from "@/lib/existencias";
 import { productoVigente } from "@/lib/precios";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -44,7 +46,7 @@ export default async function FichaProducto({ params }: Props) {
   const p = await productoVigente(slug);
   if (!p) notFound();
   const enLinea = boldConfigurado();
-  const urlPedido = `/checkout?producto=${p.slug}`;
+  const agotadas = p.variantes?.opciones.filter((v) => unidadesDe(p, v) === 0).map((v) => v.id) ?? [];
   const categoria = CATEGORIAS[p.categoria];
   const url = `${SITE.url}/producto/${p.slug}`;
   // Datos estructurados (schema.org). Sin calificaciones: la tienda todavía no recoge reseñas.
@@ -64,7 +66,7 @@ export default async function FichaProducto({ params }: Props) {
           url,
           price: p.precio,
           priceCurrency: "COP",
-          availability: "https://schema.org/InStock",
+          availability: `https://schema.org/${agotado(p) ? "OutOfStock" : "InStock"}`,
           itemCondition: "https://schema.org/NewCondition",
           seller: { "@type": "Organization", name: SITE.nombre },
         },
@@ -81,6 +83,7 @@ export default async function FichaProducto({ params }: Props) {
   };
 
   return (
+    <ProveedorVariante>
     <div className="mx-auto max-w-[1080px] px-4 pb-28 pt-6 sm:px-6 md:pb-16">
       <script
         type="application/ld+json"
@@ -110,8 +113,14 @@ export default async function FichaProducto({ params }: Props) {
 
       <div className="mt-6 grid gap-10 md:grid-cols-[minmax(0,1fr)_340px] lg:gap-16">
         {/* Columna principal */}
-        <div>
-          <GaleriaProducto imagenes={p.imagenes} alt={p.nombre} />
+        <div className="min-w-0">
+          <GaleriaProducto imagenes={p.imagenes} alt={p.nombre} variantes={p.variantes} />
+
+          {p.variantes && (
+            <div className="mt-6 md:hidden">
+              <SelectorVariante variantes={p.variantes} agotadas={agotadas} />
+            </div>
+          )}
 
           <section className="border-b border-hairline py-8">
             <p className="text-base leading-relaxed text-body">{p.descripcion}</p>
@@ -177,10 +186,13 @@ export default async function FichaProducto({ params }: Props) {
               )}
             </ul>
 
+            {p.variantes && (
+              <div className="mt-5">
+                <SelectorVariante variantes={p.variantes} agotadas={agotadas} />
+              </div>
+            )}
             <BotonAgregar slug={p.slug} className="btn-primary mt-5 w-full" />
-            <Link href={urlPedido} className="btn-secondary mt-3 w-full">
-              Comprar ahora
-            </Link>
+            <BotonComprar slug={p.slug} className="btn-secondary mt-3 w-full" />
             <div className="mt-3 flex justify-center">
               <BotonFavorito slug={p.slug} nombre={p.nombre} />
             </div>
@@ -194,13 +206,12 @@ export default async function FichaProducto({ params }: Props) {
         <div className="mx-auto flex max-w-[1080px] items-center justify-between gap-4 px-4 py-3">
           <div className="shrink-0">
             <p className="text-base font-semibold text-ink">{formatoCOP(p.precio)}</p>
-            <Link href={urlPedido} className="text-xs font-bold text-primary underline">
-              Comprar ahora
-            </Link>
+            <BotonComprar slug={p.slug} className="text-xs font-bold text-primary underline" />
           </div>
           <BotonAgregar slug={p.slug} className="btn-primary px-4" />
         </div>
       </div>
     </div>
+    </ProveedorVariante>
   );
 }

@@ -5,6 +5,7 @@ import {
   mensajePedidoTransferencia,
   codigoDesde,
   lineasDe,
+  problemaLineas,
   resumenLineas,
   subtotalDe,
 } from "@/lib/pedido";
@@ -44,6 +45,8 @@ export async function POST(req: Request) {
   if (!lineas) {
     return NextResponse.json({ error: "Producto no encontrado" }, { status: 404 });
   }
+  const problema = problemaLineas(lineas);
+  if (problema) return NextResponse.json({ error: problema }, { status: 409 });
 
   // Transferencia: el cliente paga antes con llave Bre-B (envío gratis, como Bold) y manda el
   // comprobante por WhatsApp. No va a Dropi hasta que el dueño verifique que el dinero entró.
@@ -87,7 +90,7 @@ export async function POST(req: Request) {
   console.info("pedido_iniciado", {
     codigo,
     metodo: r.data.metodo,
-    productos: lineas.map((l) => ({ dropiId: l.producto.dropiId, cantidad: l.cantidad })),
+    productos: lineas.map((l) => ({ dropiId: l.variante?.dropiId ?? l.producto.dropiId, variante: l.variante?.id, cantidad: l.cantidad })),
     departamento: r.data.departamento,
     dropi: dropi.estado,
     dropiPedido: dropi.pedido,

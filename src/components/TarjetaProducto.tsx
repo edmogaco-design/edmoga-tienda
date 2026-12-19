@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Producto } from "@/lib/catalogo";
 import { formatoCOP } from "@/lib/config";
+import { agotado } from "@/lib/existencias";
 import { ImagenProducto } from "./ImagenProducto";
 import { BotonFavorito } from "./Carrito";
 import type { ProductoResumen } from "./TiendaProvider";
@@ -9,7 +10,15 @@ import type { ProductoResumen } from "./TiendaProvider";
 export type ProductoTarjeta = ProductoResumen;
 
 export function aTarjeta(p: Producto): ProductoTarjeta {
-  return { slug: p.slug, nombre: p.nombre, precio: p.precio, categoria: p.categoria, imagen: p.imagenes[0] };
+  return {
+    slug: p.slug,
+    nombre: p.nombre,
+    precio: p.precio,
+    categoria: p.categoria,
+    imagen: p.imagenes[0],
+    ...(p.variantes ? { variantes: p.variantes } : {}),
+    ...(agotado(p) ? { agotado: true } : {}),
+  };
 }
 
 // Tarjeta foto primero. Al pasar el mouse: la foto se acerca un poco y aparece "Ver producto".
@@ -25,7 +34,7 @@ export function TarjetaProducto({ p, prioridad }: { p: ProductoTarjeta; priorida
             src={p.imagen}
             alt={p.nombre}
             className="aspect-square"
-            insignia="Pago contra entrega"
+            insignia={p.agotado ? "Agotado" : "Pago contra entrega"}
             prioridad={prioridad}
           />
           <span

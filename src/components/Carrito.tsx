@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { formatoCOP } from "@/lib/config";
 import { ImagenProducto } from "./ImagenProducto";
-import { useTienda } from "./TiendaProvider";
+import { useTienda, varianteDe } from "./TiendaProvider";
+import { useVariante } from "./Variantes";
 
 /** − cantidad +, compartido por el panel del carrito y el resumen del checkout. */
 export function SelectorCantidad({ cantidad, alCambiar, nombre }: { cantidad: number; alCambiar: (n: number) => void; nombre: string }) {
@@ -102,17 +103,24 @@ export function PanelCarrito() {
               {carrito.map((item) => {
                 const p = catalogo[item.slug];
                 if (!p) return null;
+                const v = varianteDe(p, item.variante);
                 return (
-                  <li key={item.slug} className="flex gap-4 py-4">
+                  <li key={`${item.slug}|${item.variante ?? ""}`} className="flex gap-4 py-4">
                     <Link href={`/producto/${p.slug}`} onClick={cerrarPanel} className="shrink-0">
-                      <ImagenProducto src={p.imagen} alt={p.nombre} className="h-20 w-20" />
+                      <ImagenProducto src={v?.imagen ?? p.imagen} alt={p.nombre} className="h-20 w-20" />
                     </Link>
                     <div className="min-w-0 flex-1">
                       <p className="text-base font-bold leading-tight text-ink">{p.nombre}</p>
+                      {v && <p className="mt-0.5 text-sm text-body">{v.nombre}</p>}
+                      {p.variantes && !v && (
+                        <Link href={`/producto/${p.slug}`} onClick={cerrarPanel} className="mt-0.5 block text-sm font-medium text-error underline">
+                          Falta elegir {p.variantes.etiqueta.toLowerCase()}
+                        </Link>
+                      )}
                       <p className="mt-0.5 text-sm text-muted">{formatoCOP(p.precio)} c/u</p>
                       <div className="mt-2 flex items-center justify-between gap-2">
-                        <SelectorCantidad cantidad={item.cantidad} alCambiar={(n) => cambiarCantidad(p.slug, n)} nombre={p.nombre} />
-                        <button type="button" onClick={() => quitar(p.slug)} className="text-sm font-medium text-muted underline hover:text-error">
+                        <SelectorCantidad cantidad={item.cantidad} alCambiar={(n) => cambiarCantidad(p.slug, item.variante, n)} nombre={p.nombre} />
+                        <button type="button" onClick={() => quitar(p.slug, item.variante)} className="text-sm font-medium text-muted underline hover:text-error">
                           Quitar
                         </button>
                       </div>
@@ -141,13 +149,25 @@ export function PanelCarrito() {
 
 /** Botón "Agregar al carrito": suma el producto y abre el panel. */
 export function BotonAgregar({ slug, className = "btn-primary", texto = "Agregar al carrito" }: { slug: string; className?: string; texto?: string }) {
-  const { agregar, abrirPanel } = useTienda();
+  const { catalogo, agregar, quitar, abrirPanel } = useTienda();
+  const { variante, pedirEleccion } = useVariante();
+  const p = catalogo[slug];
+  if (p?.agotado) {
+    return (
+      <button type="button" disabled className={className}>
+        Agotado
+      </button>
+    );
+  }
   return (
     <button
       type="button"
       className={className}
       onClick={() => {
-        if (!agregar(slug)) alert("Tu carrito ya tiene 10 productos distintos. Finaliza ese pedido o quita alguno.");
+        if (p?.variantes && !variante) return pedirEleccion();
+        // Ya eligió: sale el renglón de un carrito viejo que no tenía opción.
+        if (variante) quitar(slug);
+        if (!agregar(slug, variante)) alert("Tu carrito ya tiene 10 productos distintos. Finaliza ese pedido o quita alguno.");
         abrirPanel();
       }}
     >

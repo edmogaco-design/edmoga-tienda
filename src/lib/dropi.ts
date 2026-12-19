@@ -70,13 +70,14 @@ export function cuerpoPedidoDropi(
     notes: [
       `Pedido web ${codigoPedido}`,
       prepagado ? `PAGADO EN LÍNEA (Bold ${opciones.pagoBold?.transaccion ?? ""}) - NO COBRAR` : null,
+      linea.variante ? `${linea.producto.variantes?.etiqueta ?? "Opción"}: ${linea.variante.nombre}` : null,
       p.notas,
     ]
       .filter(Boolean)
       .join(" · "),
     shop_order_id: codigoPedido,
     shop_order_number: codigoPedido,
-    products: [{ id: linea.producto.dropiId, price: linea.producto.precio, quantity: linea.cantidad }],
+    products: [{ id: linea.variante?.dropiId ?? linea.producto.dropiId, price: linea.producto.precio, quantity: linea.cantidad }],
   };
 }
 
