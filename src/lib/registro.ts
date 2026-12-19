@@ -54,6 +54,20 @@ export function supabaseConfigurado(): boolean {
   return Boolean(urlSupabase() && process.env.SUPABASE_SERVICE_ROLE_KEY);
 }
 
+/**
+ * Consulta mínima a Supabase (un id de `pedidos`). La llama el cron diario: el plan gratis
+ * pausa el proyecto tras días sin uso, y con el proyecto pausado Vercel no puede desplegar.
+ */
+export async function tocarSupabase(): Promise<void> {
+  const llave = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  const res = await fetch(`${urlSupabase()}/rest/v1/pedidos?select=id&limit=1`, {
+    headers: { apikey: llave, Authorization: `Bearer ${llave}` },
+    cache: "no-store",
+    signal: AbortSignal.timeout(TIEMPO_MAX_MS),
+  });
+  if (!res.ok) throw new Error(`supabase HTTP ${res.status}`);
+}
+
 /** Inserta o actualiza (por la columna única `conflicto`) una fila en una tabla de Supabase. */
 async function upsertSupabase(tabla: string, conflicto: string, fila: object): Promise<void> {
   const llave = process.env.SUPABASE_SERVICE_ROLE_KEY!;
