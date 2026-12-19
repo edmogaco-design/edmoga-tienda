@@ -38,17 +38,23 @@ export function ListaFavoritos() {
               <p className="mt-1 font-titulos text-xl font-bold text-primary">{formatoCOP(p.precio)}</p>
             </div>
             <div className="flex flex-wrap items-center gap-3">
-              <button
-                type="button"
-                className="btn-primary"
-                onClick={() => {
-                  // Pasa al carrito y sale de favoritos.
-                  if (agregar(p.slug)) alternarFavorito(p.slug);
-                  abrirPanel();
-                }}
-              >
-                Pasar al carrito
-              </button>
+              {p.variantes || p.agotado ? (
+                <Link href={`/producto/${p.slug}`} className="btn-primary">
+                  {p.agotado || !p.variantes ? "Agotado" : `Elegir ${p.variantes.etiqueta.toLowerCase()}`}
+                </Link>
+              ) : (
+                <button
+                  type="button"
+                  className="btn-primary"
+                  onClick={() => {
+                    // Pasa al carrito y sale de favoritos.
+                    if (agregar(p.slug)) alternarFavorito(p.slug);
+                    abrirPanel();
+                  }}
+                >
+                  Pasar al carrito
+                </button>
+              )}
               <button type="button" onClick={() => alternarFavorito(p.slug)} className="text-sm font-medium text-muted underline hover:text-error">
                 Quitar
               </button>

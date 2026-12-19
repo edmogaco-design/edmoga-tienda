@@ -2,9 +2,25 @@
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 
+import type { Variante, Variantes } from "@/lib/catalogo";
+
 /** Lo que el navegador necesita saber de cada producto. Los precios llegan del servidor. */
-export type ProductoResumen = { slug: string; nombre: string; precio: number; categoria: string; imagen?: string };
-export type ItemCarrito = { slug: string; cantidad: number };
+export type ProductoResumen = {
+  slug: string;
+  nombre: string;
+  precio: number;
+  categoria: string;
+  imagen?: string;
+  variantes?: Variantes;
+  agotado?: boolean;
+};
+/** `variante` falta en carritos guardados antes de existir las opciones: el carrito pide elegirla. */
+export type ItemCarrito = { slug: string; variante?: string; cantidad: number };
+
+export function varianteDe(p: ProductoResumen | undefined, id?: string): Variante | undefined {
+  return id ? p?.variantes?.opciones.find((v) => v.id === id) : undefined;
+}
+const mismo = (i: ItemCarrito, slug: string, variante?: string) => i.slug === slug && i.variante === variante;
 
 const MAX_UNIDADES = 10; // igual que en lib/pedido.ts
 const MAX_PRODUCTOS = 10;
@@ -23,9 +39,9 @@ type Tienda = {
   abrirPanel: () => void;
   cerrarPanel: () => void;
   /** Suma al carrito. false si ya no caben más productos distintos. */
-  agregar: (slug: string, cantidad?: number) => boolean;
-  cambiarCantidad: (slug: string, cantidad: number) => void;
-  quitar: (slug: string) => void;
+  agregar: (slug: string, variante?: string) => boolean;
+  cambiarCantidad: (slug: string, variante: string | undefined, cantidad: number) => void;
+  quitar: (slug: string, variante?: string) => void;
   vaciar: () => void;
   alternarFavorito: (slug: string) => void;
 };
@@ -57,6 +73,20 @@ function guardar(clave: string, valor: unknown) {
 
 const limitar = (n: number) => Math.max(1, Math.min(MAX_UNIDADES, Math.floor(n) || 1));
 
+/** Carrito guardado, sin lo que ya no está a la venta, lo repetido ni lo dañado. */
+function leerCarrito(catalogo: Record<string, ProductoResumen>): ItemCarrito[] {
+  const c = leer<unknown>(CLAVE_CARRITO, []);
+  const limpio: ItemCarrito[] = [];
+  for (const i of Array.isArray(c) ? c : []) {
+    const p = typeof i?.slug === "string" ? catalogo[i.slug] : undefined;
+    if (!p) continue;
+    const variante = varianteDe(p, i.variante)?.id;
+    if (limpio.some((x) => mismo(x, p.slug, variante))) continue;
+    limpio.push({ slug: p.slug, ...(variante ? { variante } : {}), cantidad: limitar(Number(i.cantidad)) });
+  }
+  return limpio.slice(0, MAX_PRODUCTOS);
+}
+
 export function TiendaProvider({ productos, children }: { productos: ProductoResumen[]; children: React.ReactNode }) {
   const catalogo = useMemo(() => Object.fromEntries(productos.map((p) => [p.slug, p])), [productos]);
   const [listo, setListo] = useState(false);
@@ -66,19 +96,8 @@ export function TiendaProvider({ productos, children }: { productos: ProductoRes
 
   // Carga lo guardado y descarta lo que ya no está a la venta o viene dañado.
   useEffect(() => {
-    const c = leer<unknown>(CLAVE_CARRITO, []);
     const f = leer<unknown>(CLAVE_FAVORITOS, []);
-    const vistos = new Set<string>();
-    setCarrito(
-      (Array.isArray(c) ? c : [])
-        .filter((i): i is ItemCarrito => {
-          const ok = typeof i?.slug === "string" && Boolean(catalogo[i.slug]) && !vistos.has(i.slug);
-          if (ok) vistos.add(i.slug);
-          return ok;
-        })
-        .slice(0, MAX_PRODUCTOS)
-        .map((i) => ({ slug: i.slug, cantidad: limitar(Number(i.cantidad)) })),
-    );
+    setCarrito(leerCarrito(catalogo));
     setFavoritos([...new Set((Array.isArray(f) ? f : []).filter((s): s is string => typeof s === "string" && Boolean(catalogo[s])))]);
     setListo(true);
   }, [catalogo]);
@@ -93,7 +112,7 @@ export function TiendaProvider({ productos, children }: { productos: ProductoRes
   // Otra pestaña cambió el carrito o los favoritos: se sincroniza.
   useEffect(() => {
     const alCambiar = (e: StorageEvent) => {
-      if (e.key === CLAVE_CARRITO) setCarrito(leer<ItemCarrito[]>(CLAVE_CARRITO, []).filter((i) => catalogo[i.slug]));
+      if (e.key === CLAVE_CARRITO) setCarrito(leerCarrito(catalogo));
       if (e.key === CLAVE_FAVORITOS) setFavoritos(leer<string[]>(CLAVE_FAVORITOS, []).filter((s) => catalogo[s]));
     };
     window.addEventListener("storage", alCambiar);
@@ -101,23 +120,26 @@ export function TiendaProvider({ productos, children }: { productos: ProductoRes
   }, [catalogo]);
 
   const agregar = useCallback(
-    (slug: string, cantidad = 1) => {
+    (slug: string, variante?: string) => {
       if (!catalogo[slug]) return false;
-      const existe = carrito.some((i) => i.slug === slug);
+      const existe = carrito.some((i) => mismo(i, slug, variante));
       if (!existe && carrito.length >= MAX_PRODUCTOS) return false;
       setCarrito((actual) =>
-        actual.some((i) => i.slug === slug)
-          ? actual.map((i) => (i.slug === slug ? { ...i, cantidad: limitar(i.cantidad + cantidad) } : i))
-          : [...actual, { slug, cantidad: limitar(cantidad) }],
+        actual.some((i) => mismo(i, slug, variante))
+          ? actual.map((i) => (mismo(i, slug, variante) ? { ...i, cantidad: limitar(i.cantidad + 1) } : i))
+          : [...actual, { slug, ...(variante ? { variante } : {}), cantidad: 1 }],
       );
       return true;
     },
     [catalogo, carrito],
   );
-  const cambiarCantidad = useCallback((slug: string, cantidad: number) => {
-    setCarrito((actual) => actual.map((i) => (i.slug === slug ? { ...i, cantidad: limitar(cantidad) } : i)));
+  const cambiarCantidad = useCallback((slug: string, variante: string | undefined, cantidad: number) => {
+    setCarrito((actual) => actual.map((i) => (mismo(i, slug, variante) ? { ...i, cantidad: limitar(cantidad) } : i)));
   }, []);
-  const quitar = useCallback((slug: string) => setCarrito((actual) => actual.filter((i) => i.slug !== slug)), []);
+  const quitar = useCallback(
+    (slug: string, variante?: string) => setCarrito((actual) => actual.filter((i) => !mismo(i, slug, variante))),
+    [],
+  );
   const vaciar = useCallback(() => setCarrito([]), []);
   const alternarFavorito = useCallback((slug: string) => {
     setFavoritos((actual) => (actual.includes(slug) ? actual.filter((s) => s !== slug) : [...actual, slug]));
