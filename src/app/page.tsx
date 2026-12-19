@@ -33,7 +33,7 @@ export default async function Inicio() {
       <section className="bg-primary text-white">
         <div className="mx-auto max-w-[1280px] px-4 py-12 sm:px-6 md:py-20 lg:px-10">
           <div className="max-w-3xl">
-            <p className="text-sm font-bold uppercase tracking-[0.14em] text-oro">Cocina · Belleza · Cafeteros · Gimnasio · Tecnología</p>
+            <p className="text-sm font-bold uppercase tracking-[0.14em] text-oro">Cocina · Casa · Belleza · Niños · Mascotas · Tecnología</p>
             <h1 className="mt-3 text-[40px] font-extrabold leading-[1.02] tracking-[-0.03em] sm:text-[56px] lg:text-[68px]">
               Lo que te hace la vida más fácil. Pagas cuando te llegue.
             </h1>
@@ -68,7 +68,7 @@ export default async function Inicio() {
           <h2 id="titulo-categorias" className="text-[28px] font-bold leading-tight text-ink">
             Compra por categoría
           </h2>
-          <ul className="mt-6 grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-6">
+          <ul className="mt-6 grid grid-cols-2 gap-4 md:grid-cols-4">
             {SECCIONES.map((s) => {
               const c = CATEGORIAS[s];
               const foto = PRODUCTOS.find((p) => p.categoria === s)?.imagenes[0];
