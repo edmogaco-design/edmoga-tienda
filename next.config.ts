@@ -18,6 +18,10 @@ const csp = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Audífonos se unió a Tecnología el 2026-12-18.
+  async redirects() {
+    return [{ source: "/categoria/audifonos", destination: "/categoria/tecnologia", permanent: true }];
+  },
   async headers() {
     return [
       {
