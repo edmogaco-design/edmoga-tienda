@@ -1,3 +1,14 @@
+export type Variante = {
+  /** Identificador en el carrito y el pedido. No cambiarlo: hay carritos guardados con él. */
+  id: string;
+  nombre: string;
+  /** Producto de Dropi de esta opción. Sin él se pide el del producto y la opción va en las notas. */
+  dropiId?: number;
+  /** Foto de esta opción; debe estar también en `imagenes`. */
+  imagen?: string;
+};
+export type Variantes = { etiqueta: "Color" | "Talla"; opciones: Variante[] };
+
 export type Producto = {
   slug: string;
   dropiId: number;
@@ -10,6 +21,8 @@ export type Producto = {
   garantia: string;
   invima?: string;
   categoria: (typeof SECCIONES)[number];
+  /** Opciones que el cliente elige antes de comprar (color, talla). Todas valen lo mismo. */
+  variantes?: Variantes;
   /** Fotos del producto; la primera es la principal. */
   imagenes: string[];
   /** Fuera de la tienda (no se muestra ni se puede pedir), p. ej. mientras se confirma su registro INVIMA. */
@@ -2874,7 +2887,7 @@ const CATALOGO: Producto[] = [
     nombre: "Set de cuchillos efecto mármol con tabla de 7 piezas",
     resumen: "Cuchillos, pelador, tabla y base en un mismo set.",
     descripcion:
-      "Set de 7 piezas con cuchillos de recubrimiento antiadherente efecto mármol: los alimentos no se pegan a la hoja y se limpian fácil. Incluye tabla para picar, pelador y base organizadora. Viene en beige, rosado o morado según disponibilidad.",
+      "Set de 7 piezas con cuchillos de recubrimiento antiadherente efecto mármol: los alimentos no se pegan a la hoja y se limpian fácil. Incluye tabla para picar, pelador y base organizadora. Elige entre beige, rosado o morado.",
     precio: 95900,
     beneficios: [
       "7 piezas en un solo set",
@@ -2885,6 +2898,14 @@ const CATALOGO: Producto[] = [
     incluye: ["Set de 7 piezas con tabla, pelador y base organizadora"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
+    variantes: {
+      etiqueta: "Color",
+      opciones: [
+        { id: "beige", nombre: "Beige" },
+        { id: "rosado", nombre: "Rosado" },
+        { id: "morado", nombre: "Morado" },
+      ],
+    },
     imagenes: ["/productos/set-de-cuchillos-efecto-marmol-con-tabla-de-7-piezas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2039871/1768660505set-de-cuchillos-utensilios-cubiertos-tablas-cortar-cocina.webp"],
   },
   {
@@ -3334,7 +3355,7 @@ const CATALOGO: Producto[] = [
     nombre: "Mug térmico con asa y pitillo de 480 ml",
     resumen: "Café caliente o frío, con asa cómoda y pitillo.",
     descripcion:
-      "Mug de acero inoxidable de 480 ml con asa, tapa y pitillo metálico. Sirve para café, té o bebidas frías en la oficina o la casa. Viene en negro, rosado o café: escríbenos el color que prefieres; si no hay, se envía según disponibilidad.",
+      "Mug de acero inoxidable de 480 ml con asa, tapa y pitillo metálico. Sirve para café, té o bebidas frías en la oficina o la casa. Elige entre negro, rosado o café.",
     precio: 50900,
     beneficios: [
       "Capacidad de 480 ml",
@@ -3345,6 +3366,14 @@ const CATALOGO: Producto[] = [
     incluye: ["1 mug térmico con tapa", "1 pitillo metálico"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
+    variantes: {
+      etiqueta: "Color",
+      opciones: [
+        { id: "negro", nombre: "Negro" },
+        { id: "rosado", nombre: "Rosado" },
+        { id: "cafe", nombre: "Café" },
+      ],
+    },
     imagenes: ["/productos/mug-termico-con-asa-y-pitillo-de-480-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2034523/78239816-3430-4498-a53a-72a017eb0cdd.png"],
   },
   {
@@ -4100,7 +4129,7 @@ const CATALOGO: Producto[] = [
     nombre: "Botilito metálico Plivi de 660 ml",
     resumen: "Agua fría durante horas de entrenamiento.",
     descripcion:
-      "Botilito en acero inoxidable con doble pared al vacío. Mantiene las bebidas frías entre 8 y 10 horas y calientes entre 3 y 4 horas, según el proveedor. Tiene tapa de rosca con asa y mide 24 cm de alto por 6,8 cm de diámetro. El color se envía según disponibilidad.",
+      "Botilito en acero inoxidable con doble pared al vacío. Mantiene las bebidas frías entre 8 y 10 horas y calientes entre 3 y 4 horas, según el proveedor. Tiene tapa de rosca con asa y mide 24 cm de alto por 6,8 cm de diámetro. Elige entre plateado, blanco o negro.",
     precio: 120900,
     beneficios: [
       "Doble pared al vacío",
@@ -4111,6 +4140,14 @@ const CATALOGO: Producto[] = [
     incluye: ["1 botilito metálico en caja"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
+    variantes: {
+      etiqueta: "Color",
+      opciones: [
+        { id: "plateado", nombre: "Plateado con tapa negra" },
+        { id: "blanco", nombre: "Blanco con tapa blanca" },
+        { id: "negro", nombre: "Negro con tapa negra" },
+      ],
+    },
     imagenes: ["/productos/botilito-metalico-plivi-de-660-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2154899/1779295510MU-433-2.jpg"],
   },
   {
@@ -4600,7 +4637,7 @@ const CATALOGO: Producto[] = [
     nombre: "Soporte plegable de celular para escritorio",
     resumen: "Videollamadas y clases con las manos libres.",
     descripcion:
-      "Base liviana que sostiene el celular en un ángulo cómodo para trabajar, estudiar o ver videos. Se pliega para guardarla en el bolso. El color se envía según disponibilidad.",
+      "Base liviana que sostiene el celular en un ángulo cómodo para trabajar, estudiar o ver videos. Se pliega para guardarla en el bolso. Elige entre negro, blanco, rosado o verde menta.",
     precio: 34900,
     beneficios: [
       "Ángulo cómodo",
@@ -4611,7 +4648,16 @@ const CATALOGO: Producto[] = [
     incluye: ["1 soporte de escritorio"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/soporte-plegable-de-celular-para-escritorio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357671/b6cf3b6d-d3ea-4677-99b8-613f6fb98744.png"],
+    variantes: {
+      etiqueta: "Color",
+      opciones: [
+        { id: "negro", nombre: "Negro", dropiId: 2357656, imagen: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357656/6c6ddd5e-070f-46f0-bb22-1a790d553ff2.png" },
+        { id: "blanco", nombre: "Blanco", dropiId: 2357709, imagen: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357709/2a29f24a-e145-43af-bf69-53897b940373.png" },
+        { id: "rosado", nombre: "Rosado", dropiId: 2357689, imagen: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357689/db5b9b3e-2901-4ccd-8ec8-0abbd57c4efd.png" },
+        { id: "verde-menta", nombre: "Verde menta", dropiId: 2357671, imagen: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357671/b6cf3b6d-d3ea-4677-99b8-613f6fb98744.png" },
+      ],
+    },
+    imagenes: ["/productos/soporte-plegable-de-celular-para-escritorio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357671/b6cf3b6d-d3ea-4677-99b8-613f6fb98744.png", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357656/6c6ddd5e-070f-46f0-bb22-1a790d553ff2.png", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357709/2a29f24a-e145-43af-bf69-53897b940373.png", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357689/db5b9b3e-2901-4ccd-8ec8-0abbd57c4efd.png"],
   },
   {
     // Dropi: $45.000
@@ -4640,7 +4686,7 @@ const CATALOGO: Producto[] = [
     nombre: "Neceser de maquillaje con divisiones",
     resumen: "Tu maquillaje protegido en casa o de viaje.",
     descripcion:
-      "Estuche rectangular en poliéster con asa, ranuras para brochas en la tapa y separadores internos para bases, polvos, labiales y frascos. Es fácil de cargar y cabe en la maleta. El color se envía según disponibilidad.",
+      "Estuche rectangular en poliéster con asa, ranuras para brochas en la tapa y separadores internos para bases, polvos, labiales y frascos. Es fácil de cargar y cabe en la maleta. Elige entre gris, rosado o verde menta.",
     precio: 55900,
     beneficios: [
       "Espacio para brochas",
@@ -4651,7 +4697,15 @@ const CATALOGO: Producto[] = [
     incluye: ["1 neceser organizador"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
-    imagenes: ["/productos/neceser-de-maquillaje-con-divisiones.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2370510/d52f3d89-70d3-438a-8e4f-31bbbdcfff66.png"],
+    variantes: {
+      etiqueta: "Color",
+      opciones: [
+        { id: "gris", nombre: "Gris", dropiId: 2370510, imagen: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2370510/d52f3d89-70d3-438a-8e4f-31bbbdcfff66.png" },
+        { id: "rosado", nombre: "Rosado", dropiId: 2370531, imagen: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2370531/9a238fa5-a96c-4632-a01d-de4f444d8f48.png" },
+        { id: "verde-menta", nombre: "Verde menta", dropiId: 2370711, imagen: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2370711/9bbaaeaa-02bd-4d3f-bed5-d48792e0a4d2.png" },
+      ],
+    },
+    imagenes: ["/productos/neceser-de-maquillaje-con-divisiones.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2370510/d52f3d89-70d3-438a-8e4f-31bbbdcfff66.png", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2370531/9a238fa5-a96c-4632-a01d-de4f444d8f48.png", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2370711/9bbaaeaa-02bd-4d3f-bed5-d48792e0a4d2.png"],
   },
   {
     // Dropi: $15.900
@@ -6015,6 +6069,323 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
     imagenes: ["/productos/ambientador-en-spray-aroma-a-manzana-verde.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2109226/1773777325manzana%20verde.jpg"],
+  },
+  // Body mist Vidan Dreams, agregados el 2026-12-19. OCULTOS: su notificación sanitaria
+  // (NSOC93781-19CO) venció el 2026-06-20. Quitar `oculto` solo con un registro vigente.
+  {
+    // Dropi: $18.000
+    slug: "body-mist-vidan-soul-dreams-140-ml",
+    dropiId: 1949125,
+    oculto: true,
+    nombre: "Body mist Vidan Soul Dreams 140 ml",
+    resumen: "Bruma corporal de 140 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Pearl Edition, en frasco oscuro con flores dibujadas a línea. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 34900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 140 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist Soul Dreams de 140 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-soul-dreams-140-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949125/1759508994soul-1.webp"],
+  },
+  {
+    // Dropi: $18.000
+    slug: "body-mist-vidan-gold-dreams-140-ml",
+    dropiId: 1949119,
+    oculto: true,
+    nombre: "Body mist Vidan Gold Dreams 140 ml",
+    resumen: "Bruma corporal de 140 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Pearl Edition, en frasco dorado con hojas y flores. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 34900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 140 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist Gold Dreams de 140 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-gold-dreams-140-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949119/1759508772gold-1.webp"],
+  },
+  {
+    // Dropi: $18.000
+    slug: "body-mist-vidan-rose-dreams-140-ml",
+    dropiId: 1949122,
+    oculto: true,
+    nombre: "Body mist Vidan Rose Dreams 140 ml",
+    resumen: "Bruma corporal de 140 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Pearl Edition, en frasco rosado con hojas tropicales. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 34900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 140 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist Rose Dreams de 140 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-rose-dreams-140-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949122/1759508903rose-1.webp"],
+  },
+  {
+    // Dropi: $18.000
+    slug: "body-mist-vidan-bliss-dreams-140-ml",
+    dropiId: 1949113,
+    oculto: true,
+    nombre: "Body mist Vidan Bliss Dreams 140 ml",
+    resumen: "Bruma corporal de 140 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Pearl Edition, en frasco azul con motivos marinos. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 34900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 140 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist Bliss Dreams de 140 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-bliss-dreams-140-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949113/1759508596bliss-1.webp"],
+  },
+  {
+    // Dropi: $18.000
+    slug: "body-mist-vidan-sublime-dreams-140-ml",
+    dropiId: 1949131,
+    oculto: true,
+    nombre: "Body mist Vidan Sublime Dreams 140 ml",
+    resumen: "Bruma corporal de 140 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Pearl Edition, en frasco azul oscuro con flores de colores. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 34900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 140 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist Sublime Dreams de 140 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-sublime-dreams-140-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949131/1759509176sublime-1.webp"],
+  },
+  {
+    // Dropi: $30.000
+    slug: "body-mist-vidan-bombom-250-ml",
+    dropiId: 1949032,
+    oculto: true,
+    nombre: "Body mist Vidan BomBom 250 ml",
+    resumen: "Bruma corporal de 250 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Diamond Edition, en frasco fucsia con tapa en forma de diamante. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 54900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 250 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist BomBom de 250 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-bombom-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949032/1759505607bombom-1-3.webp"],
+  },
+  {
+    // Dropi: $30.000
+    slug: "body-mist-vidan-flower-dreams-250-ml",
+    dropiId: 1949041,
+    oculto: true,
+    nombre: "Body mist Vidan Flower Dreams 250 ml",
+    resumen: "Bruma corporal de 250 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Diamond Edition, en frasco rojo con rosas y tapa en forma de diamante. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 54900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 250 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist Flower Dreams de 250 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-flower-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949041/1759506936flower-1-3.webp"],
+  },
+  {
+    // Dropi: $30.000
+    slug: "body-mist-vidan-coco-dreams-250-ml",
+    dropiId: 1949036,
+    oculto: true,
+    nombre: "Body mist Vidan Coco Dreams 250 ml",
+    resumen: "Bruma corporal de 250 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Diamond Edition, en frasco morado y verde con tapa en forma de diamante. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 54900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 250 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist Coco Dreams de 250 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-coco-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949036/1759506871coco-1-2.webp"],
+  },
+  {
+    // Dropi: $30.000
+    slug: "body-mist-vidan-sky-dreams-250-ml",
+    dropiId: 1949066,
+    oculto: true,
+    nombre: "Body mist Vidan Sky Dreams 250 ml",
+    resumen: "Bruma corporal de 250 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Diamond Edition, en frasco verde con nubes y tapa en forma de diamante. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 54900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 250 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist Sky Dreams de 250 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-sky-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949066/1759507161sky-1-2.webp"],
+  },
+  {
+    // Dropi: $30.000
+    slug: "body-mist-vidan-pure-dreams-250-ml",
+    dropiId: 1949058,
+    oculto: true,
+    nombre: "Body mist Vidan Pure Dreams 250 ml",
+    resumen: "Bruma corporal de 250 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Diamond Edition, en frasco rosado claro con flores y tapa en forma de diamante. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 54900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 250 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist Pure Dreams de 250 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-pure-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949058/1759507098pure-1-3.webp"],
+  },
+  {
+    // Dropi: $30.000
+    slug: "body-mist-vidan-29k-lovely-250-ml",
+    dropiId: 1949009,
+    oculto: true,
+    nombre: "Body mist Vidan 29K Lovely 250 ml",
+    resumen: "Bruma corporal de 250 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Diamond Edition, en frasco lila con flores y tapa en forma de diamante. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 54900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 250 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist 29K Lovely de 250 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-29k-lovely-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949009/1759505103lovely-1-3.webp"],
+  },
+  {
+    // Dropi: $30.000
+    slug: "body-mist-vidan-night-dreams-250-ml",
+    dropiId: 1949089,
+    oculto: true,
+    nombre: "Body mist Vidan Night Dreams 250 ml",
+    resumen: "Bruma corporal de 250 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Esmerald Edition, en frasco cuadrado con ondas en rosado, azul y morado. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 54900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 250 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist Night Dreams de 250 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-night-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949089/1759507762night.webp"],
+  },
+  {
+    // Dropi: $30.000
+    slug: "body-mist-vidan-sugar-250-ml",
+    dropiId: 1949101,
+    oculto: true,
+    nombre: "Body mist Vidan Sugar 250 ml",
+    resumen: "Bruma corporal de 250 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Esmerald Edition, en frasco cuadrado con mosaico de colores. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 54900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 250 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist Sugar de 250 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-sugar-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949101/1759508047sugar.webp"],
+  },
+  {
+    // Dropi: $30.000
+    slug: "body-mist-vidan-doll-dreams-250-ml",
+    dropiId: 1949083,
+    oculto: true,
+    nombre: "Body mist Vidan Doll Dreams 250 ml",
+    resumen: "Bruma corporal de 250 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Esmerald Edition, en frasco cuadrado con hojas en fucsia y morado. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 54900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 250 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist Doll Dreams de 250 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-doll-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949083/1759507592doll.webp"],
+  },
+  {
+    // Dropi: $30.000
+    slug: "body-mist-vidan-shine-dreams-250-ml",
+    dropiId: 1949095,
+    oculto: true,
+    nombre: "Body mist Vidan Shine Dreams 250 ml",
+    resumen: "Bruma corporal de 250 ml para el día a día.",
+    descripcion:
+      "Bruma corporal de la marca Vidan Dreams, Esmerald Edition, en frasco cuadrado con ondas en rosado y lila. Es más ligera que un perfume: se aplica sobre la piel después del baño y se puede repetir durante el día.",
+    precio: 54900,
+    beneficios: [
+      "Marca Vidan Dreams",
+      "Contenido de 250 ml",
+      "Aroma ligero para todo el cuerpo",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body mist Shine Dreams de 250 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-mist-vidan-shine-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949095/1759507943shine.webp"],
   },
 ];
 

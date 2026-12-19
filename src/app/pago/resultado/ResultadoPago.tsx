@@ -36,9 +36,10 @@ export function ResultadoPago() {
       return;
     }
     // Compra directa de un producto: "Volver a intentar" regresa a ese producto, no al carrito.
-    const items = (pedido as { items?: { producto?: string }[] }).items;
+    const items = (pedido as { items?: { producto?: string; variante?: string }[] }).items;
     if (!sessionStorage.getItem(`edmoga-pago-${orden}-carrito`) && items?.length === 1 && items[0].producto) {
-      setVolver(`/checkout?producto=${encodeURIComponent(items[0].producto)}`);
+      const { producto, variante } = items[0];
+      setVolver(`/checkout?producto=${encodeURIComponent(producto)}${variante ? `&variante=${encodeURIComponent(variante)}` : ""}`);
     }
     try {
       const res = await fetch("/api/pago/confirmar", {

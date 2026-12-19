@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { obtenerProducto } from "@/lib/catalogo";
 import { boldConfigurado } from "@/lib/bold";
 import { datosTransferencia } from "@/lib/config";
@@ -8,13 +8,15 @@ import { FormularioPedido } from "./FormularioPedido";
 
 export const metadata: Metadata = { title: "Finalizar pedido", robots: { index: false } };
 
-type Props = { searchParams: Promise<{ producto?: string }> };
+type Props = { searchParams: Promise<{ producto?: string; variante?: string }> };
 
 // Con ?producto=slug es una compra directa de ese producto; sin él, se pide lo que hay en el carrito.
 export default async function Checkout({ searchParams }: Props) {
-  const { producto } = await searchParams;
+  const { producto, variante } = await searchParams;
   const directo = producto ? obtenerProducto(producto) : undefined;
   if (producto && !directo) notFound();
+  // Falta elegir color o talla (o el enlace trae una opción que no existe): se elige en la ficha.
+  if (directo?.variantes && !directo.variantes.opciones.some((v) => v.id === variante)) redirect(`/producto/${directo.slug}`);
   const pagoEnLinea = boldConfigurado();
   const transferencia = datosTransferencia() !== null;
   const pagoAnticipado = pagoEnLinea || transferencia;
@@ -36,7 +38,12 @@ export default async function Checkout({ searchParams }: Props) {
           ? "Paga contra entrega o por adelantado (envío gratis). Una persona de EDMOGA confirma tu pedido por WhatsApp."
           : "Llena tus datos y te abrimos WhatsApp con el pedido listo. Te confirmamos el envío y pagas al recibir."}
       </p>
-      <FormularioPedido directo={directo?.slug} pagoEnLinea={pagoEnLinea} transferencia={transferencia} />
+      <FormularioPedido
+        directo={directo?.slug}
+        varianteDirecta={directo?.variantes ? variante : undefined}
+        pagoEnLinea={pagoEnLinea}
+        transferencia={transferencia}
+      />
     </div>
   );
 }

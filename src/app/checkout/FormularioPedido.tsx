@@ -9,11 +9,12 @@ import { costoEnvioPedido } from "@/lib/envios";
 import { BotonBold, type ParametrosBold } from "@/components/BotonBold";
 import { ImagenProducto } from "@/components/ImagenProducto";
 import { SelectorCantidad } from "@/components/Carrito";
-import { useTienda } from "@/components/TiendaProvider";
+import { useTienda, varianteDe } from "@/components/TiendaProvider";
 
 type Props = {
   /** Compra directa de un producto ("Comprar ahora"). Sin esto, se pide lo que hay en el carrito. */
   directo?: string;
+  varianteDirecta?: string;
   pagoEnLinea: boolean;
   transferencia: boolean;
 };
@@ -39,7 +40,7 @@ function Error({ texto }: { texto?: string }) {
   return <p className="mt-1.5 text-sm text-error">{texto}</p>;
 }
 
-export function FormularioPedido({ directo, pagoEnLinea, transferencia }: Props) {
+export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transferencia }: Props) {
   const tienda = useTienda();
   const [cantidadDirecta, setCantidadDirecta] = useState(1);
   const [metodo, setMetodo] = useState<Metodo>("contraentrega");
@@ -55,8 +56,11 @@ export function FormularioPedido({ directo, pagoEnLinea, transferencia }: Props)
   // Mismo id mientras los datos no cambien: un doble clic o reintento no duplica el pedido.
   const idSolicitud = useRef<string | null>(null);
 
-  const items = directo ? [{ slug: directo, cantidad: cantidadDirecta }] : tienda.carrito;
-  const lineas = items.flatMap((i) => (tienda.catalogo[i.slug] ? [{ ...tienda.catalogo[i.slug], cantidad: i.cantidad }] : []));
+  const items = directo ? [{ slug: directo, variante: varianteDirecta, cantidad: cantidadDirecta }] : tienda.carrito;
+  const lineas = items.flatMap((i) => {
+    const p = tienda.catalogo[i.slug];
+    return p ? [{ ...p, variante: varianteDe(p, i.variante), cantidad: i.cantidad }] : [];
+  });
 
   // Cambió el pedido: nueva solicitud y el botón de Bold anterior ya no sirve.
   function reiniciar() {
@@ -64,9 +68,9 @@ export function FormularioPedido({ directo, pagoEnLinea, transferencia }: Props)
     setBold(null);
     setPagoTransf(null);
   }
-  function cambiarCantidad(slug: string, n: number) {
+  function cambiarCantidad(slug: string, variante: string | undefined, n: number) {
     if (directo) setCantidadDirecta(Math.max(1, Math.min(10, n)));
-    else tienda.cambiarCantidad(slug, n);
+    else tienda.cambiarCantidad(slug, variante, n);
     reiniciar();
   }
 
@@ -78,7 +82,7 @@ export function FormularioPedido({ directo, pagoEnLinea, transferencia }: Props)
     const fd = new FormData(e.currentTarget);
     const datos = {
       idSolicitud: idSolicitud.current,
-      items: lineas.map((l) => ({ producto: l.slug, cantidad: l.cantidad })),
+      items: lineas.map((l) => ({ producto: l.slug, variante: l.variante?.id, cantidad: l.cantidad })),
       nombre: fd.get("nombre"),
       telefono: String(fd.get("telefono") ?? "").replace(/\D/g, ""),
       departamento: fd.get("departamento"),
@@ -385,18 +389,24 @@ export function FormularioPedido({ directo, pagoEnLinea, transferencia }: Props)
           <h2 className="text-lg font-bold text-ink">Tu pedido</h2>
           <ul className="mt-2 divide-y divide-hairline">
             {lineas.map((l) => (
-              <li key={l.slug} className="flex gap-3 py-4">
-                <ImagenProducto src={l.imagen} alt={l.nombre} className="h-16 w-16 shrink-0" />
+              <li key={`${l.slug}|${l.variante?.id ?? ""}`} className="flex gap-3 py-4">
+                <ImagenProducto src={l.variante?.imagen ?? l.imagen} alt={l.nombre} className="h-16 w-16 shrink-0" />
                 <div className="min-w-0 flex-1">
                   <p className="text-base font-semibold leading-tight text-ink">{l.nombre}</p>
+                  {l.variante && <p className="mt-0.5 text-sm text-body">{l.variante.nombre}</p>}
+                  {l.variantes && !l.variante && (
+                    <Link href={`/producto/${l.slug}`} className="mt-0.5 block text-sm font-medium text-error underline">
+                      Falta elegir {l.variantes.etiqueta.toLowerCase()}
+                    </Link>
+                  )}
                   <p className="mt-0.5 text-sm text-muted">{formatoCOP(l.precio)} por unidad</p>
                   <div className="mt-2 flex items-center justify-between gap-2">
-                    <SelectorCantidad cantidad={l.cantidad} alCambiar={(n) => cambiarCantidad(l.slug, n)} nombre={l.nombre} />
+                    <SelectorCantidad cantidad={l.cantidad} alCambiar={(n) => cambiarCantidad(l.slug, l.variante?.id, n)} nombre={l.nombre} />
                     {!directo && (
                       <button
                         type="button"
                         onClick={() => {
-                          tienda.quitar(l.slug);
+                          tienda.quitar(l.slug, l.variante?.id);
                           reiniciar();
                         }}
                         className="text-sm font-medium text-muted underline hover:text-error"

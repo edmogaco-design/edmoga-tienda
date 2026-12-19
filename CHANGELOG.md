@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2026-12-19 — Elección de color, existencias y 15 fragancias Vidan ocultas [agente: Claude]
+- El cliente elige el color antes de comprar en 5 productos: soporte de celular, neceser, mug térmico, botilito Plivi y set de cuchillos. El color aparece en el carrito, el checkout, el mensaje de WhatsApp, el registro y las notas de Dropi. Dos colores del mismo producto son dos renglones (dos paquetes).
+- Soporte y neceser piden a Dropi el producto propio de cada color. En los otros tres Dropi no separa los colores: se confirma por WhatsApp. El código admite tallas, pero ningún producto del catálogo tiene tallas hoy.
+- `src/lib/existencias.ts`: unidades en Dropi consultadas a mano (Boreal 14, Praia 21 y los productos con color). Con 0 se muestra "Agotado", y no se puede pedir más de lo que hay. La sincronización automática sigue esperando que Dropi acepte el token (401).
+- 15 body mist Vidan Dreams cargados pero ocultos: su notificación sanitaria (NSOC93781-19CO) venció el 2026-06-20. No se publican imitaciones de otras marcas.
+- La ficha ya no se sale del ancho del celular cuando hay 5 fotos o más.
+
 ## 2026-12-18 — Mínimo 30 productos por sección y sección Perfumes [agente: Claude]
 - 166 productos nuevos de Dropi. A la venta quedan 279: Cocina 34, Casa 30, Skincare y belleza 31, Perfumes 30, Cafeteros 30, Niños 31, Mascotas 30, Gimnasio 31 y Tecnología 32.
 - Sección nueva Perfumes (`/categoria/perfumes`): 23 fragancias de marca (Ésika, Cyzone, Trendy, Milagros, Mariana Zapata, La Poción y Click Hair) con su notificación sanitaria INVIMA en la ficha, y 7 ambientadores en spray para carro y casa, marcados como "no para la piel". No se publican réplicas ni imitaciones.

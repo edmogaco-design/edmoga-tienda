@@ -1,7 +1,8 @@
 import { z } from "zod";
-import { PRODUCTOS, type Producto } from "./catalogo";
+import { PRODUCTOS, type Producto, type Variante } from "./catalogo";
 import { formatoCOP } from "./config";
 import { DEPARTAMENTOS } from "./departamentos";
+import { unidadesDe } from "./existencias";
 
 const slugs = PRODUCTOS.map((p) => p.slug) as [string, ...string[]];
 
@@ -10,8 +11,13 @@ export const MAX_PRODUCTOS = 10;
 
 const itemSchema = z.object({
   producto: z.enum(slugs),
+  // Opción elegida (color, talla). Se valida contra el catálogo en `lineasDe`.
+  variante: z.string().max(40).optional(),
   cantidad: z.coerce.number().int().min(1, "Mínimo 1").max(MAX_UNIDADES, `Máximo ${MAX_UNIDADES} por producto`),
 });
+
+/** El mismo producto en dos colores son dos renglones: cada combinación tiene su clave. */
+export const claveItem = (producto: string, variante?: string) => (variante ? `${producto}|${variante}` : producto);
 
 /**
  * Pedidos con la forma anterior ({ producto, cantidad }): un cliente que pagó con Bold justo antes
@@ -36,7 +42,10 @@ function pedidoBase() {
     .array(itemSchema)
     .min(1, "Tu carrito está vacío")
     .max(MAX_PRODUCTOS, `Máximo ${MAX_PRODUCTOS} productos distintos por pedido`)
-    .refine((items) => new Set(items.map((i) => i.producto)).size === items.length, "Hay un producto repetido"),
+    .refine(
+      (items) => new Set(items.map((i) => claveItem(i.producto, i.variante))).size === items.length,
+      "Hay un producto repetido",
+    ),
   nombre: z.string().trim().min(3, "Escribe tu nombre completo").max(80),
   telefono: z
     .string()
@@ -58,20 +67,53 @@ export type Pedido = z.infer<ReturnType<typeof pedidoBase>>;
 export type ItemPedido = Pedido["items"][number];
 
 /** Un renglón del pedido ya con su producto (precio vigente) y su valor. */
-export type Linea = { producto: Producto; cantidad: number; subtotal: number };
+export type Linea = { producto: Producto; variante?: Variante; cantidad: number; subtotal: number };
 
 /**
  * Convierte los items del pedido en renglones con el precio de `productos` (el catálogo vigente).
- * Devuelve null si algún producto no está a la venta.
+ * Devuelve null si algún producto no está a la venta o la opción elegida no existe.
+ * Si falta la opción no falla: un cliente que ya pagó debe poder confirmar (ver `problemaLineas`).
  */
 export function lineasDe(items: ItemPedido[], productos: Producto[]): Linea[] | null {
   const lineas: Linea[] = [];
   for (const item of items) {
     const producto = productos.find((p) => p.slug === item.producto);
     if (!producto) return null;
-    lineas.push({ producto, cantidad: item.cantidad, subtotal: producto.precio * item.cantidad });
+    const variante = item.variante ? producto.variantes?.opciones.find((v) => v.id === item.variante) : undefined;
+    if (item.variante && !variante) return null;
+    lineas.push({
+      producto,
+      ...(variante ? { variante } : {}),
+      cantidad: item.cantidad,
+      subtotal: producto.precio * item.cantidad,
+    });
   }
   return lineas;
+}
+
+/**
+ * Lo que impide hacer un pedido nuevo: falta elegir color o talla, o no hay unidades suficientes.
+ * null si está bien. Se revisa antes de pedir o pagar, nunca al confirmar un pago ya hecho.
+ */
+export function problemaLineas(lineas: Linea[]): string | null {
+  // Varios colores pueden salir del mismo producto de Dropi: las unidades se suman.
+  const pedidas = new Map<number, number>();
+  for (const l of lineas) {
+    const { variantes, nombre, dropiId } = l.producto;
+    if (variantes && !l.variante) return `Elige ${variantes.etiqueta.toLowerCase()} para: ${nombre}`;
+    const id = l.variante?.dropiId ?? dropiId;
+    const total = (pedidas.get(id) ?? 0) + l.cantidad;
+    pedidas.set(id, total);
+    const hay = unidadesDe(l.producto, l.variante);
+    if (hay === 0) return `${nombreLinea(l)} está agotado`;
+    if (hay !== undefined && total > hay) return `Solo quedan ${hay} unidades de ${nombreLinea(l)}`;
+  }
+  return null;
+}
+
+/** "Soporte plegable (Negro)". */
+export function nombreLinea(l: Pick<Linea, "producto" | "variante">): string {
+  return l.variante ? `${l.producto.nombre} (${l.variante.nombre})` : l.producto.nombre;
 }
 
 export function subtotalDe(lineas: Linea[]): number {
@@ -80,7 +122,7 @@ export function subtotalDe(lineas: Linea[]): number {
 
 /** "Picadora x2 + Cafetera x1": texto corto para el registro de ventas y la descripción del pago. */
 export function resumenLineas(lineas: Linea[]): string {
-  return lineas.map((l) => `${l.producto.nombre} x${l.cantidad}`).join(" + ");
+  return lineas.map((l) => `${nombreLinea(l)} x${l.cantidad}`).join(" + ");
 }
 
 /** Código visible del pedido: EDM-XXXXXXXX (derivado de idSolicitud). */
@@ -89,7 +131,7 @@ export function codigoDesde(idSolicitud: string): string {
 }
 
 const renglones = (lineas: Linea[]) =>
-  lineas.map((l) => `• ${l.producto.nombre} x${l.cantidad} — ${formatoCOP(l.subtotal)}`);
+  lineas.map((l) => `• ${nombreLinea(l)} x${l.cantidad} — ${formatoCOP(l.subtotal)}`);
 
 export function mensajePedidoPagado(
   p: Pedido,
