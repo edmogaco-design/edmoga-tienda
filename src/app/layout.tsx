@@ -8,6 +8,7 @@ import { BotonWhatsApp } from "@/components/BotonWhatsApp";
 import { TiendaProvider } from "@/components/TiendaProvider";
 import { PanelCarrito } from "@/components/Carrito";
 import { aTarjeta } from "@/components/TarjetaProducto";
+import { envioGratisActivo } from "@/lib/pagos";
 import { catalogoVigente } from "@/lib/precios";
 
 // Texto: Atkinson Hyperlegible, pensada para leerse fácil en celular y por cualquier persona.
@@ -22,13 +23,13 @@ const titulos = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["l
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: "EDMOGA — Cocina, belleza, gimnasio y tecnología", template: "%s | EDMOGA" },
+  title: { default: "EDMOGA — Tienda en línea con pago contra entrega", template: "%s | EDMOGA" },
   description: SITE.descripcion,
   openGraph: {
     type: "website",
     locale: "es_CO",
     siteName: "EDMOGA",
-    title: "EDMOGA — Cocina, belleza, gimnasio y tecnología",
+    title: "EDMOGA — Tienda en línea con pago contra entrega",
     description: SITE.descripcion,
     url: SITE.url,
   },
@@ -39,12 +40,16 @@ export const viewport: Viewport = { themeColor: "#162944" };
 
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const productos = (await catalogoVigente()).map(aTarjeta);
+  // Las letras van en <html>: globals.css las lee desde :root para el texto y los títulos.
   return (
-    <html lang="es-CO">
-      <body className={`${texto.variable} ${titulos.variable} flex min-h-screen flex-col bg-fondo text-ink`}>
-        <TiendaProvider productos={productos}>
+    <html lang="es-CO" className={`${texto.variable} ${titulos.variable}`}>
+      <body className="flex min-h-screen flex-col bg-fondo text-ink">
+        <TiendaProvider productos={productos} envioGratis={envioGratisActivo()}>
+          <a href="#contenido" className="salto">
+            Saltar al contenido
+          </a>
           <Encabezado />
-          <main className="flex-1">{children}</main>
+          <main id="contenido" tabIndex={-1} className="flex-1 outline-none">{children}</main>
           <PiePagina />
           <BotonWhatsApp />
           <PanelCarrito />

@@ -25,14 +25,14 @@ export default async function Checkout({ searchParams }: Props) {
     <div className="pagina-checkout mx-auto max-w-[1080px] px-4 pb-16 pt-6 sm:px-6">
       <Link
         href={directo ? `/producto/${directo.slug}` : "/#productos"}
-        className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-surface-strong text-ink"
+        className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-surface-strong text-ink"
         aria-label={directo ? "Volver al producto" : "Seguir comprando"}
       >
         <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
           <path d="M15 18l-6-6 6-6" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       </Link>
-      <h1 className="mt-4 text-[28px] font-bold leading-tight text-ink">Finalizar pedido</h1>
+      <h1 className="mt-3 text-[28px] font-bold leading-tight text-ink">Finalizar pedido</h1>
       <p className="mt-1 max-w-2xl text-base text-muted">
         {pagoAnticipado
           ? "Paga contra entrega o por adelantado (envío gratis). Una persona de EDMOGA confirma tu pedido por WhatsApp."

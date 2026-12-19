@@ -38,7 +38,7 @@ export function PiePagina() {
             <LogoCompleto ancho={104} />
           </span>
           <p className="mt-3 max-w-[220px] text-sm text-white/75">
-            Cocina, belleza, gimnasio y tecnología con pago contra entrega en toda Colombia.
+            Productos para tu casa y tu día a día, con pago contra entrega en toda Colombia.
           </p>
         </div>
         {columnas.map((c) => (

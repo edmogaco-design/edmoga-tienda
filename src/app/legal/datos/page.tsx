@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PaginaLegal } from "@/components/PaginaLegal";
 import { SITE } from "@/lib/config";
 
-export const metadata: Metadata = { title: "Política de tratamiento de datos personales" };
+export const metadata: Metadata = { title: "Política de tratamiento de datos personales", description: "Cómo EDMOGA usa y protege tus datos personales (Ley 1581 de 2012).", alternates: { canonical: "/legal/datos" } };
 
 export default function Datos() {
   return (

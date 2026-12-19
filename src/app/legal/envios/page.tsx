@@ -3,7 +3,7 @@ import { PaginaLegal } from "@/components/PaginaLegal";
 import { formatoCOP } from "@/lib/config";
 import { ZONAS } from "@/lib/envios";
 
-export const metadata: Metadata = { title: "Política de envíos" };
+export const metadata: Metadata = { title: "Política de envíos", description: "Cuánto vale el envío, cuánto tarda y cómo funciona el pago contra entrega en EDMOGA.", alternates: { canonical: "/legal/envios" } };
 
 export default function Envios() {
   return (

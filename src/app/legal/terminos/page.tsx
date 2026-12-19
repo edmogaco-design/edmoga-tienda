@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PaginaLegal } from "@/components/PaginaLegal";
 
-export const metadata: Metadata = { title: "Términos y condiciones" };
+export const metadata: Metadata = { title: "Términos y condiciones", description: "Cómo funcionan los pedidos, los precios, los pagos y la garantía en EDMOGA.", alternates: { canonical: "/legal/terminos" } };
 
 export default function Terminos() {
   return (
