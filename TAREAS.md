@@ -40,7 +40,7 @@
 | Fotos adicionales de productos Trendy (7 con galería; tónico, exfoliante, primer, paleta Kitty y lápiz de cejas solo tienen 1 foto en Dropi) | Claude | hecho | 2026-11-10 |
 | Aprobar precio de la cafetera Chemex ($69.900) | Dueño | hecho | 2026-11-10 |
 | Pago por transferencia con llave Bre-B (código) | Claude | hecho | 2026-11-10 |
-| Poner `TRANSFERENCIA_LLAVE_BREB` y `TRANSFERENCIA_TITULAR` en Vercel y volver a correr `supabase/esquema.sql` | Dueño | pendiente | |
+| Poner `TRANSFERENCIA_LLAVE_BREB` y `TRANSFERENCIA_TITULAR` en Vercel y volver a correr `supabase/esquema.sql` | Dueño | hecho | 2026-12-18 |
 | Buscador de productos (`/buscar` y encabezado) | Claude | hecho | 2026-11-13 |
 | Fotos propias de los productos | Grok / Dueño | pendiente | |
 | Revisión legal de textos | Dueño | pendiente | |
@@ -52,7 +52,7 @@
 | Portada sin la foto de la picadora | Claude | hecho | 2026-11-12 |
 | Modo administrador en /admin para cambiar precios (código) | Claude | hecho | 2026-11-12 |
 | Sección Audífonos con 4 productos de Dropi | Claude | hecho | 2026-11-12 |
-| Crear `ADMIN_CLAVE` en Vercel (10 caracteres o más) y volver a desplegar | Dueño | pendiente | |
+| Crear `ADMIN_CLAVE` en Vercel (10 caracteres o más) y volver a desplegar | Dueño | hecho | 2026-12-18 |
 | Crear la tabla `precios` en Supabase | Dueño + Claude | hecho | 2026-11-12 |
 | Aprobar precios de los 4 audífonos | Dueño | hecho | 2026-11-12 |
 | Probar en preview un pedido de 2 productos contra entrega (EDM-D170AA73, fila de prueba por borrar) | Claude | hecho | 2026-11-12 |
@@ -66,4 +66,4 @@
 | Sección Perfumes: conseguir proveedor de originales | Dueño | pendiente | |
 | Filtros Chemex x40 en Cafeteros | Claude | hecho | 2026-12-18 |
 | Aprobar precio de los filtros Chemex x40 ($54.900) | Dueño | hecho | 2026-11-10 |
-| Confirmar existencias de los filtros Chemex x40 (el proveedor tenía 3 unidades en noviembre) | Dueño | pendiente | |
+| Confirmar existencias de los filtros Chemex x40 (el proveedor tenía 3 unidades en noviembre) para dejar de ocultarlos | Dueño | pendiente | |
