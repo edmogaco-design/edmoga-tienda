@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2026-12-19 — Primera tanda: 5 productos nuevos de Dropi [agente: Claude]
+- Almohada cervical (981415, costo $24.000) a $54.900, cepillo eléctrico de limpieza (2119743, $36.000) a $64.900, máquina patillera T9 (2219496, $10.000) a $34.900, pistola de masaje (2130445, $27.000) a $59.900 y repetidor wifi (2220315, $23.500) a $54.900.
+- Textos con los datos del proveedor en Dropi. La ficha del repetidor avisa que la clavija es de pines redondos.
+- Se descartó la patillera WAER (2383865): la caja imita a la marca Wahl.
+
 ## 2026-12-19 — Filtros de papel tipo V60 x100 en Cafeteros [agente: Claude]
 - Producto nuevo (Dropi 2340912, costo $17.000) a $34.900, el precio de los demás productos con ese costo. 300 unidades en Dropi.
 - Dos fotos del proveedor, sin los textos en inglés ni los logos de otras marcas.
