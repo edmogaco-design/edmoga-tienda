@@ -2,7 +2,8 @@
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 
-import type { Variante, Variantes } from "@/lib/catalogo";
+import type { Variantes } from "@/lib/catalogo";
+import { MAX_PRODUCTOS, carritoVisible, limitar, limpiarCarrito, limpiarFavoritos, mismo, type ItemCarrito } from "@/lib/carritoGuardado";
 
 /** Lo que el navegador necesita saber de cada producto. Los precios llegan del servidor. */
 export type ProductoResumen = {
@@ -14,16 +15,7 @@ export type ProductoResumen = {
   variantes?: Variantes;
   agotado?: boolean;
 };
-/** `variante` falta en carritos guardados antes de existir las opciones: el carrito pide elegirla. */
-export type ItemCarrito = { slug: string; variante?: string; cantidad: number };
 
-export function varianteDe(p: ProductoResumen | undefined, id?: string): Variante | undefined {
-  return id ? p?.variantes?.opciones.find((v) => v.id === id) : undefined;
-}
-const mismo = (i: ItemCarrito, slug: string, variante?: string) => i.slug === slug && i.variante === variante;
-
-const MAX_UNIDADES = 10; // igual que en lib/pedido.ts
-const MAX_PRODUCTOS = 10;
 const CLAVE_CARRITO = "edmoga-carrito";
 const CLAVE_FAVORITOS = "edmoga-favoritos";
 
@@ -56,12 +48,11 @@ export function useTienda(): Tienda {
   return t;
 }
 
-function leer<T>(clave: string, porDefecto: T): T {
+function leer(clave: string): unknown {
   try {
-    const v = localStorage.getItem(clave);
-    return v ? (JSON.parse(v) as T) : porDefecto;
+    return JSON.parse(localStorage.getItem(clave) ?? "null");
   } catch {
-    return porDefecto;
+    return null;
   }
 }
 
@@ -73,59 +64,46 @@ function guardar(clave: string, valor: unknown) {
   }
 }
 
-const limitar = (n: number) => Math.max(1, Math.min(MAX_UNIDADES, Math.floor(n) || 1));
-
-/** Carrito guardado, sin lo que ya no está a la venta, lo repetido ni lo dañado. */
-function leerCarrito(catalogo: Record<string, ProductoResumen>): ItemCarrito[] {
-  const c = leer<unknown>(CLAVE_CARRITO, []);
-  const limpio: ItemCarrito[] = [];
-  for (const i of Array.isArray(c) ? c : []) {
-    const p = typeof i?.slug === "string" ? catalogo[i.slug] : undefined;
-    if (!p) continue;
-    const variante = varianteDe(p, i.variante)?.id;
-    if (limpio.some((x) => mismo(x, p.slug, variante))) continue;
-    limpio.push({ slug: p.slug, ...(variante ? { variante } : {}), cantidad: limitar(Number(i.cantidad)) });
-  }
-  return limpio.slice(0, MAX_PRODUCTOS);
-}
-
 export function TiendaProvider({ productos, envioGratis, children }: { productos: ProductoResumen[]; envioGratis: boolean; children: React.ReactNode }) {
   const catalogo = useMemo(() => Object.fromEntries(productos.map((p) => [p.slug, p])), [productos]);
   const [listo, setListo] = useState(false);
-  const [carrito, setCarrito] = useState<ItemCarrito[]>([]);
-  const [favoritos, setFavoritos] = useState<string[]>([]);
+  // Lo guardado puede traer productos que esta pestaña no conoce; se conservan pero no se muestran.
+  const [guardados, setCarrito] = useState<ItemCarrito[]>([]);
+  const [favoritosGuardados, setFavoritos] = useState<string[]>([]);
+  const carrito = useMemo(() => carritoVisible(guardados, catalogo), [guardados, catalogo]);
+  const favoritos = useMemo(() => favoritosGuardados.filter((s) => catalogo[s]), [favoritosGuardados, catalogo]);
   const [panelAbierto, setPanelAbierto] = useState(false);
 
   // Carga lo guardado y descarta lo que ya no está a la venta o viene dañado.
   useEffect(() => {
-    const f = leer<unknown>(CLAVE_FAVORITOS, []);
-    setCarrito(leerCarrito(catalogo));
-    setFavoritos([...new Set((Array.isArray(f) ? f : []).filter((s): s is string => typeof s === "string" && Boolean(catalogo[s])))]);
+    setCarrito(limpiarCarrito(leer(CLAVE_CARRITO), catalogo));
+    setFavoritos(limpiarFavoritos(leer(CLAVE_FAVORITOS), catalogo));
     setListo(true);
   }, [catalogo]);
 
   useEffect(() => {
-    if (listo) guardar(CLAVE_CARRITO, carrito);
-  }, [listo, carrito]);
+    if (listo) guardar(CLAVE_CARRITO, guardados);
+  }, [listo, guardados]);
   useEffect(() => {
-    if (listo) guardar(CLAVE_FAVORITOS, favoritos);
-  }, [listo, favoritos]);
+    if (listo) guardar(CLAVE_FAVORITOS, favoritosGuardados);
+  }, [listo, favoritosGuardados]);
 
-  // Otra pestaña cambió el carrito o los favoritos: se sincroniza.
+  // Otra pestaña cambió el carrito o los favoritos: se sincroniza sin filtrar, para no borrarle
+  // un producto publicado después de abrir esta.
   useEffect(() => {
     const alCambiar = (e: StorageEvent) => {
-      if (e.key === CLAVE_CARRITO) setCarrito(leerCarrito(catalogo));
-      if (e.key === CLAVE_FAVORITOS) setFavoritos(leer<string[]>(CLAVE_FAVORITOS, []).filter((s) => catalogo[s]));
+      if (e.key === CLAVE_CARRITO) setCarrito(limpiarCarrito(leer(CLAVE_CARRITO)));
+      if (e.key === CLAVE_FAVORITOS) setFavoritos(limpiarFavoritos(leer(CLAVE_FAVORITOS)));
     };
     window.addEventListener("storage", alCambiar);
     return () => window.removeEventListener("storage", alCambiar);
-  }, [catalogo]);
+  }, []);
 
   const agregar = useCallback(
     (slug: string, variante?: string) => {
       if (!catalogo[slug]) return false;
-      const existe = carrito.some((i) => mismo(i, slug, variante));
-      if (!existe && carrito.length >= MAX_PRODUCTOS) return false;
+      const existe = guardados.some((i) => mismo(i, slug, variante));
+      if (!existe && guardados.length >= MAX_PRODUCTOS) return false;
       setCarrito((actual) =>
         actual.some((i) => mismo(i, slug, variante))
           ? actual.map((i) => (mismo(i, slug, variante) ? { ...i, cantidad: limitar(i.cantidad + 1) } : i))
@@ -133,7 +111,7 @@ export function TiendaProvider({ productos, envioGratis, children }: { productos
       );
       return true;
     },
-    [catalogo, carrito],
+    [catalogo, guardados],
   );
   const cambiarCantidad = useCallback((slug: string, variante: string | undefined, cantidad: number) => {
     setCarrito((actual) => actual.map((i) => (mismo(i, slug, variante) ? { ...i, cantidad: limitar(cantidad) } : i)));

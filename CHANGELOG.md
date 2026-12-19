@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 2026-12-19 — El carrito ya no pierde productos nuevos con dos pestañas abiertas [agente: Claude]
+- Una pestaña abierta antes de publicar un producto lo borraba del carrito compartido cuando se agregaba en otra. Ahora conserva lo que no conoce (productos, opciones y favoritos) sin mostrarlo.
+- Al abrir la página se sigue quitando lo que ya no está a la venta. La lógica pasa a `src/lib/carritoGuardado.ts`, con pruebas.
+
 ## 2026-12-19 — Ciudad o municipio de una lista en el checkout [agente: Claude]
 - Al elegir departamento, el cliente elige la ciudad de una lista con los municipios de ese departamento (la capital va de primera). Antes de eso el campo está apagado y lo explica. Al cambiar de departamento se borra la ciudad. En Bogotá D.C. queda elegida sola.
 - `src/lib/ciudades.ts`: 1.106 municipios que reconoce Dropi, cruzados con la DIVIPOLA del DANE. Hay 16 lugares que Dropi no tiene y no se ofrecen. Fuentes y diferencias en `docs/ciudades-dropi.md`.

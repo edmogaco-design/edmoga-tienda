@@ -10,7 +10,8 @@ import { costoEnvioPedido } from "@/lib/envios";
 import { BotonBold, type ParametrosBold } from "@/components/BotonBold";
 import { ImagenProducto } from "@/components/ImagenProducto";
 import { SelectorCantidad } from "@/components/Carrito";
-import { useTienda, varianteDe } from "@/components/TiendaProvider";
+import { varianteDe } from "@/lib/carritoGuardado";
+import { useTienda } from "@/components/TiendaProvider";
 
 type Props = {
   /** Compra directa de un producto ("Comprar ahora"). Sin esto, se pide lo que hay en el carrito. */

@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { formatoCOP } from "@/lib/config";
 import { ImagenProducto } from "./ImagenProducto";
-import { useTienda, varianteDe } from "./TiendaProvider";
+import { varianteDe } from "@/lib/carritoGuardado";
+import { useTienda } from "./TiendaProvider";
 import { useVariante } from "./Variantes";
 
 /** − cantidad +, compartido por el panel del carrito y el resumen del checkout. */

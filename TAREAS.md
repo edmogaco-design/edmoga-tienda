@@ -78,3 +78,4 @@
 | Ciudad o municipio de una lista según el departamento en el checkout | Claude | hecho | 2026-12-19 |
 | Aprobar en el preview las mejoras de interfaz y pasarlas a producción | Dueño | pendiente | |
 | Filtros de papel tipo V60 x100 en Cafeteros (Dropi 2340912) | Claude | hecho | 2026-12-19 |
+| Carrito: una pestaña vieja borraba los productos recién publicados | Claude | en revisión | 2026-12-19 |
