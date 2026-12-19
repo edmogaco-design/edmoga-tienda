@@ -6410,6 +6410,122 @@ const CATALOGO: Producto[] = [
     categoria: "Perfumes",
     imagenes: ["/productos/body-mist-vidan-shine-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949095/1759507943shine.webp"],
   },
+  // Primera tanda de la investigación de 200 productos (2026-12-19).
+  {
+    // Dropi: $24.000. Agregado el 2026-12-19.
+    slug: "almohada-cervical-ergonomica",
+    dropiId: 981415,
+    nombre: "Almohada cervical ergonómica de 74 x 48 cm",
+    resumen: "Almohada con forma curva que acompaña el cuello y la cabeza mientras duermes.",
+    descripcion:
+      "Su centro más bajo recibe la cabeza y los bordes dan apoyo al cuello. La funda es de tejido suave y el relleno es de fibra de poliéster. Mide 74 x 48 cm. Es un producto de descanso: no reemplaza un tratamiento médico.",
+    precio: 54900,
+    beneficios: [
+      "Forma curva para cabeza y cuello",
+      "Mide 74 x 48 cm",
+      "Relleno suave de fibra",
+      "Tejido agradable al tacto",
+    ],
+    incluye: ["1 almohada cervical"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: [
+      "/productos/almohada-cervical-ergonomica.webp",
+      "/productos/galeria/almohada-cervical-ergonomica-1.webp",
+      "/productos/galeria/almohada-cervical-ergonomica-2.webp",
+    ],
+  },
+  {
+    // Dropi: $36.000. Agregado el 2026-12-19.
+    slug: "cepillo-electrico-de-limpieza-3-cabezales",
+    dropiId: 2119743,
+    nombre: "Cepillo eléctrico de limpieza con 3 cabezales",
+    resumen: "Gira solo para que limpies baño y cocina con menos esfuerzo.",
+    descripcion:
+      "Cepillo inalámbrico que se enciende con un botón y se recarga por USB. Trae tres cabezales que se cambian fácil: cerdas de nailon para baldosas, lavamanos y baños; esponja para superficies lisas, y pulidor suave para dar brillo. Prueba primero en un rincón si la superficie es delicada.",
+    precio: 64900,
+    beneficios: [
+      "3 cabezales intercambiables",
+      "Sin cables al limpiar",
+      "Se recarga por USB",
+      "Encendido con un botón",
+    ],
+    incluye: ["1 cepillo eléctrico", "3 cabezales", "1 cable USB"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: [
+      "/productos/cepillo-electrico-de-limpieza-3-cabezales.webp",
+      "/productos/galeria/cepillo-electrico-de-limpieza-3-cabezales-1.webp",
+      "/productos/galeria/cepillo-electrico-de-limpieza-3-cabezales-2.webp",
+    ],
+  },
+  {
+    // Dropi: $10.000. Agregado el 2026-12-19.
+    slug: "maquina-patillera-t9-recargable",
+    dropiId: 2219496,
+    nombre: "Máquina patillera T9 recargable",
+    resumen: "Para marcar barba, patillas y contornos en casa.",
+    descripcion:
+      "Máquina de mano con cuchilla en forma de T para perfilar barba, patillas y cuello. Se recarga por USB y trae cuatro peines guía para elegir el largo del corte. Después de usarla, limpia la cuchilla con el cepillito incluido.",
+    precio: 34900,
+    beneficios: [
+      "Cuchilla en T para contornos",
+      "4 peines guía",
+      "Se recarga por USB",
+      "Cabe en el neceser",
+    ],
+    incluye: ["1 máquina patillera T9", "4 peines guía", "1 cable USB", "1 cepillo de limpieza"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Skincare y belleza",
+    imagenes: [
+      "/productos/maquina-patillera-t9-recargable.webp",
+    ],
+  },
+  {
+    // Dropi: $27.000. Agregado el 2026-12-19.
+    slug: "pistola-de-masaje-muscular-4-cabezales",
+    dropiId: 2130445,
+    nombre: "Pistola de masaje muscular con 4 cabezales",
+    resumen: "Masaje localizado para relajarte después de entrenar o al final del día.",
+    descripcion:
+      "Masajeador de mano con regulador de velocidad y cuatro cabezales para distintas zonas del cuerpo. Úsalo sobre músculos, nunca sobre huesos, heridas o la parte delantera del cuello. No es un dispositivo médico: si tienes una lesión, marcapasos o estás en embarazo, consulta antes con tu médico. El color puede variar.",
+    precio: 59900,
+    beneficios: [
+      "Velocidad regulable",
+      "4 cabezales para distintas zonas",
+      "Fácil de manejar",
+      "Para antes o después de entrenar",
+    ],
+    incluye: ["1 pistola de masaje", "4 cabezales"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: [
+      "/productos/pistola-de-masaje-muscular-4-cabezales.webp",
+    ],
+  },
+  {
+    // Dropi: $23.500. Agregado el 2026-12-19.
+    slug: "repetidor-de-senal-wifi-300-mbps",
+    dropiId: 2220315,
+    nombre: "Repetidor de señal wifi de 300 Mbps",
+    resumen: "Lleva el wifi a los cuartos donde la señal llega débil.",
+    descripcion:
+      "Conéctalo a un tomacorriente entre el router y la zona con mala señal para ampliar la cobertura. Trabaja en redes de 2,4 GHz, hasta 300 Mbps, y también sirve como punto de acceso con cable de red. El alcance depende de las paredes y de la distancia. La clavija es de pines redondos: si tu toma es de pines planos, necesitas un adaptador, que no viene incluido.",
+    precio: 54900,
+    beneficios: [
+      "Amplía la señal en casa",
+      "Para redes de 2,4 GHz",
+      "Botón WPS y puerto de red",
+      "Incluye manual de uso",
+    ],
+    incluye: ["1 repetidor wifi", "1 manual de uso"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: [
+      "/productos/repetidor-de-senal-wifi-300-mbps.webp",
+      "/productos/galeria/repetidor-de-senal-wifi-300-mbps-1.webp",
+    ],
+  },
 ];
 
 /** Productos a la venta: todo el catálogo menos los ocultos. */
