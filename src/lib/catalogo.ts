@@ -131,7 +131,7 @@ const CATALOGO: Producto[] = [
     nombre: "Contenedor de alimentos",
     resumen: "Guarda granos, cereales y alimentos secos ordenados y protegidos en tu cocina.",
     descripcion:
-      "Mantén tu despensa organizada y los alimentos lejos de la humedad y los insectos. Ves de un vistazo cuánto te queda y sirves sin regar.",
+      "Mantén la despensa organizada y los alimentos lejos de la humedad y los insectos. Sirve para granos, cereales, pastas, harinas o comida de mascota: ves de un vistazo cuánto te queda y sirves sin regar. Se lava con agua y jabón suave.",
     precio: 79900,
     beneficios: [
       "Despensa ordenada",
@@ -154,7 +154,7 @@ const CATALOGO: Producto[] = [
     nombre: "Dispensador de aceite y vinagre x2",
     resumen: "Dos dispensadores para servir aceite de oliva y vinagre en la medida justa.",
     descripcion:
-      "Sirve aceite y vinagre sin derrames y sin gastar de más. Se ven bien en la mesa o junto a la estufa y se rellenan fácil.",
+      "Juego de dos dispensadores de vidrio de 500 ml con boquilla que controla la salida, para servir aceite y vinagre sin derrames y sin gastar de más. También puedes agregarles hierbas o especias para darles sabor. Se ven bien en la mesa o junto a la estufa y se rellenan fácil.",
     precio: 49900,
     beneficios: [
       "Sirves la cantidad justa",
@@ -179,7 +179,7 @@ const CATALOGO: Producto[] = [
     nombre: "Calentador de taza eléctrico",
     resumen: "Mantiene caliente tu café, té o chocolate mientras trabajas o estudias.",
     descripcion:
-      "Pon tu taza encima y tu bebida se mantiene tibia por más tiempo, sin volver al microondas. Ideal para el escritorio de la casa o la oficina.",
+      "Pon tu taza encima y la bebida se mantiene tibia por más tiempo, sin volver al microondas. Tiene tres niveles de temperatura (55, 65 y 75 °C) y apagado automático. Funciona con tazas de fondo plano en cerámica, vidrio o metal y ocupa poco espacio en el escritorio.",
     precio: 64900,
     beneficios: [
       "Tu bebida caliente por más tiempo",
@@ -204,7 +204,7 @@ const CATALOGO: Producto[] = [
     nombre: "Afilador de cuchillos eléctrico",
     resumen: "Deja tus cuchillos de cocina con filo de nuevo en pocos segundos.",
     descripcion:
-      "Pasa el cuchillo por la ranura y el afilador hace el trabajo por ti. Cortar carne, verduras y frutas vuelve a ser fácil y más seguro.",
+      "Pasa el cuchillo por la ranura y el afilador hace el trabajo, sin agua ni aceite. Se alimenta por USB (5 V, 2 A), mide 23,5 x 9 x 6,5 cm y se guarda en cualquier cajón. Cortar carne, verduras y frutas vuelve a ser fácil; úsalo despacio y lejos de los niños.",
     precio: 44900,
     beneficios: [
       "Filo en segundos",
@@ -231,7 +231,7 @@ const CATALOGO: Producto[] = [
     nombre: "Molino de café manual",
     resumen: "Muele tu café en grano justo antes de prepararlo, sin electricidad.",
     descripcion:
-      "El café recién molido tiene más aroma y sabor. Gira la manivela y muele la cantidad que necesitas para cada preparación.",
+      "El café recién molido tiene más aroma y sabor. Gira la manivela y muele solo la cantidad que necesitas; la rosca interior te permite ajustar la molienda de fina a gruesa según tu cafetera. Es compacto y liviano, práctico para la casa o para llevar de viaje.",
     precio: 41900,
     beneficios: [
       "Café con más aroma",
@@ -258,7 +258,7 @@ const CATALOGO: Producto[] = [
     nombre: "Caldero arrocera de 29 cm",
     resumen: "Caldero número 10 para el arroz y las preparaciones de toda la familia.",
     descripcion:
-      "Un caldero amplio de 29 cm, del tamaño ideal para cocinar arroz, sudados y guisos para varias personas.",
+      "Caldero de aluminio fundido con tapa y asas laterales, de 29 cm de diámetro, 10 cm de alto y 5,5 litros de capacidad. Es el tamaño ideal para arroz, sopas, sudados y guisos para toda la familia, y la tapa ayuda a conservar el calor durante la cocción.",
     precio: 79900,
     beneficios: [
       "Tamaño familiar (olla número 10)",
@@ -283,7 +283,7 @@ const CATALOGO: Producto[] = [
     nombre: "Cafetera moka de 12 tazas",
     resumen: "Cafetera italiana en acero inoxidable para preparar hasta 12 tazas en la estufa.",
     descripcion:
-      "Prepara café fuerte y aromático como en Italia, directo en tu estufa. En acero inoxidable, sin filtros de papel y fácil de limpiar.",
+      "Prepara café fuerte y aromático al estilo italiano, directo en tu estufa y sin filtros de papel. Es de acero inoxidable brillante, con mango resistente al calor, tapa abatible y válvula de seguridad. Rinde 12 tazas pequeñas, se desarma para lavarla y viene en caja de presentación.",
     precio: 69900,
     beneficios: [
       "Hasta 12 tazas por preparación",
@@ -334,7 +334,7 @@ const CATALOGO: Producto[] = [
     nombre: "Cepillo secador voluminizador",
     resumen: "Seca tu cabello con volumen y movimiento, como recién salida de la peluquería.",
     descripcion:
-      "Cepillo redondo con aire caliente para secar desde la raíz y dar volumen. Ideal para cabello liso o con ondas suaves.",
+      "Cepillo redondo con aire caliente que seca, alisa, ondula y da volumen desde la raíz en una sola pasada. Sirve para todo tipo de cabello y reemplaza el secador y el cepillo por separado. Úsalo con el cabello húmedo, no empapado, y aplica protector térmico.",
     precio: 39900,
     beneficios: [
       "Volumen desde la raíz",
@@ -359,7 +359,7 @@ const CATALOGO: Producto[] = [
     nombre: "Plancha de cabello de placa delgada",
     resumen: "Placas delgadas para alisar, hacer ondas y llegar a los mechones cortos.",
     descripcion:
-      "Su placa delgada te permite alisar cerca de la raíz, arreglar el flequillo y también hacer ondas. Se calienta rápido y es fácil de guardar.",
+      "Su placa delgada te permite alisar cerca de la raíz, arreglar el flequillo y también hacer ondas. Se calienta rápido, llega a mechones pequeños que una plancha ancha no alcanza y es fácil de guardar. Aplica siempre protector térmico y úsala con el cabello seco.",
     precio: 64900,
     beneficios: [
       "Alisa y hace ondas",
@@ -383,7 +383,7 @@ const CATALOGO: Producto[] = [
     nombre: "Depiladora femenina mini recargable",
     resumen: "Retira el vello de cara, axilas y piernas sin dolor, donde estés.",
     descripcion:
-      "Pequeña, recargable y discreta para llevar en el bolso. Retira el vello suavemente, sin cremas ni cera.",
+      "Depiladora eléctrica pequeña con cabezales intercambiables para piernas, axilas, rostro y línea del bikini. Se recarga por USB, es liviana y discreta para llevar en el bolso o de viaje. Úsala sobre la piel limpia y seca, sin cremas ni cera.",
     precio: 34900,
     beneficios: [
       "Sin dolor",
@@ -408,7 +408,7 @@ const CATALOGO: Producto[] = [
     nombre: "Depiladora de cejas recargable",
     resumen: "Da forma a tus cejas y retira vellos finos con precisión.",
     descripcion:
-      "Punta delgada para perfilar las cejas y retirar vellos de la cara sin pinzas. Recargable y fácil de llevar.",
+      "Punta delgada con microcuchillas para perfilar las cejas y retirar vellos del rostro sin tirones ni pinzas. La luz LED ayuda a ver los vellos más finos. Es recargable y tiene el tamaño de un lápiz labial, así que cabe en cualquier cosmetiquera.",
     precio: 29900,
     beneficios: [
       "Precisión en las cejas",
@@ -433,7 +433,7 @@ const CATALOGO: Producto[] = [
     nombre: "Depiladora de cristal",
     resumen: "Retira el vello frotando suavemente, sin cuchillas ni electricidad.",
     descripcion:
-      "Frota el cristal en círculos sobre la piel y el vello se desprende. Se lava con agua y se reutiliza muchas veces.",
+      "Frota el cristal en círculos sobre la piel limpia y el vello se desprende mientras exfolia suavemente. Funciona mejor después del baño, se lava con agua y se reutiliza muchas veces. No se recomienda en rostro, zonas delicadas o piel muy sensible: pruébalo primero en un área pequeña.",
     precio: 29900,
     beneficios: [
       "Sin cuchillas",
@@ -486,7 +486,7 @@ const CATALOGO: Producto[] = [
     nombre: "Espejo de maquillaje LED con ventilador",
     resumen: "Espejo con luz LED y ventilador para maquillarte con buena luz y sin calor.",
     descripcion:
-      "La luz LED te muestra cada detalle para un maquillaje parejo, y el ventilador ayuda a que se seque y a que no sudes mientras te arreglas.",
+      "La luz LED muestra cada detalle para un maquillaje parejo y el ventilador te mantiene fresca mientras te arreglas. Incluye un espejo pequeño desmontable con aumento 5x, el cabezal se inclina al ángulo que necesites y la base sirve de bandeja. El color se envía según disponibilidad.",
     precio: 74900,
     beneficios: [
       "Luz LED para ver cada detalle",
@@ -511,7 +511,7 @@ const CATALOGO: Producto[] = [
     nombre: "Cosmetiquera con espejo y divisiones",
     resumen: "Lleva tu maquillaje ordenado, con espejo y divisiones ajustables.",
     descripcion:
-      "Organiza bases, brochas y paletas en divisiones que puedes mover a tu gusto. Trae espejo para retocarte donde estés.",
+      "Organiza bases, brochas, labiales y paletas en divisiones que mueves a tu gusto, así nada se golpea ni se riega dentro del bolso. Trae espejo para retocarte donde estés, ideal para viajar o tener el tocador en orden.",
     precio: 74900,
     beneficios: [
       "Todo ordenado y a la mano",
@@ -536,7 +536,7 @@ const CATALOGO: Producto[] = [
     nombre: "Kit de 9 brochas Trendy con cosmetiquera",
     resumen: "Nueve brochas para base, polvo, rubor y sombras, con su cosmetiquera.",
     descripcion:
-      "Todo lo que necesitas para maquillarte: brochas suaves para rostro y ojos, y una cosmetiquera para guardarlas limpias y ordenadas.",
+      "Nueve brochas Trendy en tono coral para todo el maquillaje: base, polvos, rubor, sombras y detalles. Sus cerdas suaves difuminan sin dejar parches y la cosmetiquera las mantiene limpias y ordenadas. Lávalas cada semana con jabón suave y sécalas acostadas.",
     precio: 89900,
     beneficios: [
       "9 brochas para rostro y ojos",
@@ -561,7 +561,7 @@ const CATALOGO: Producto[] = [
     nombre: "Limpiador de brochas eléctrico",
     resumen: "Lava y seca tus brochas de maquillaje en segundos.",
     descripcion:
-      "Pon la brocha, enciende y el limpiador la gira dentro del agua con jabón y luego la seca. Brochas limpias, maquillaje más parejo y piel más sana.",
+      "Pon la brocha, enciende y el motor la gira dentro del agua con jabón para sacar residuos de maquillaje y grasa; luego la gira en seco para escurrirla. Limpia sin maltratar las cerdas y en segundos, para que tu maquillaje quede más parejo.",
     precio: 44900,
     beneficios: [
       "Lava y seca en segundos",
@@ -586,7 +586,7 @@ const CATALOGO: Producto[] = [
     nombre: "Organizador de brochas y maquillaje",
     resumen: "Ten brochas, labiales y cosméticos ordenados en tu tocador.",
     descripcion:
-      "Organizador con compartimentos para brochas, labiales y productos de maquillaje. Ves todo de un vistazo y tu tocador se mantiene ordenado.",
+      "Organizador con compartimentos para brochas, labiales, lápices y productos de maquillaje. Ves todo de un vistazo, encuentras rápido lo que buscas y el tocador se mantiene despejado. Se limpia con un paño húmedo y también sirve para el baño o el escritorio.",
     precio: 64900,
     beneficios: [
       "Tocador ordenado",
@@ -613,7 +613,7 @@ const CATALOGO: Producto[] = [
     nombre: "Lámpara de uñas UV/LED 48 W",
     resumen: "Seca el esmalte semipermanente en casa, como en el salón.",
     descripcion:
-      "Lámpara de 48 W para secar esmalte en gel o semipermanente en pocos segundos. Tus uñas listas en casa, sin pagar cada visita al salón.",
+      "Lámpara de 48 W para secar esmalte en gel o semipermanente en pocos segundos. Avanzas más rápido y logras un acabado parejo en casa. Aplica capas delgadas y sigue los tiempos que indica tu esmalte.",
     precio: 59900,
     beneficios: [
       "Secado rápido",
@@ -637,7 +637,7 @@ const CATALOGO: Producto[] = [
     nombre: "Lámpara de uñas mini USB",
     resumen: "Lámpara pequeña para secar esmalte en gel, se conecta por USB.",
     descripcion:
-      "Ideal para retoques y para llevar de viaje: se conecta a un cargador o al computador por USB y seca el esmalte en gel uña por uña.",
+      "Ideal para retoques y para llevar de viaje: se conecta por USB a un cargador, al computador o a una batería portátil y seca el esmalte en gel uña por uña. Por su tamaño cabe en la cosmetiquera y es perfecta si apenas estás empezando con el semipermanente.",
     precio: 39900,
     beneficios: [
       "Tamaño mini",
@@ -662,7 +662,7 @@ const CATALOGO: Producto[] = [
     nombre: "Masajeador facial",
     resumen: "Masajea tu rostro en casa para una piel que se siente más firme y descansada.",
     descripcion:
-      "Úsalo unos minutos al día con tu crema o sérum: el masaje relaja el rostro y ayuda a que la piel se vea más descansada.",
+      "Úsalo unos minutos al día con tu crema o sérum: el masaje relaja el rostro, ayuda a distribuir el producto y hace que la piel se vea más descansada. Muévelo con suavidad del centro del rostro hacia afuera y límpialo después de cada uso.",
     precio: 44900,
     beneficios: [
       "Masaje facial en casa",
@@ -686,7 +686,7 @@ const CATALOGO: Producto[] = [
     nombre: "Masajeador facial en V",
     resumen: "Masaje para el contorno del rostro, mandíbula y cuello.",
     descripcion:
-      "Su forma en V recorre la línea de la mandíbula y el cuello para relajar la zona. Un momento de cuidado en tu rutina diaria.",
+      "Su forma en V recorre la línea de la mandíbula y el cuello para relajar la zona después de un día largo. Aplica primero tu crema o aceite para que deslice mejor y haz movimientos suaves hacia arriba. Un momento de cuidado que cabe en tu rutina diaria.",
     precio: 42900,
     beneficios: [
       "Masaje de mandíbula y cuello",
@@ -713,7 +713,7 @@ const CATALOGO: Producto[] = [
     nombre: "Rodillo de jade facial",
     resumen: "Rodillo de piedra para masajear el rostro y relajar la piel.",
     descripcion:
-      "Pásalo por el rostro con tu sérum o crema: la piedra fresca se siente bien en la piel y hace de tu rutina un momento de relajación.",
+      "Rodillo de piedra de jade con dos cabezales: el grande para mejillas, frente y cuello, y el pequeño para el contorno de ojos y la nariz. Pásalo con tu sérum o crema; la piedra se siente fresca y hace de tu rutina un momento de relajación. Puedes enfriarlo antes en la nevera.",
     precio: 36900,
     beneficios: [
       "Piedra fresca al tacto",
@@ -740,7 +740,7 @@ const CATALOGO: Producto[] = [
     nombre: "Rodillo de hielo facial",
     resumen: "Rodillo frío para despertar la piel y desinflamar en las mañanas.",
     descripcion:
-      "Guárdalo en el congelador y pásalo por el rostro al levantarte: el frío refresca y ayuda a que la cara se vea menos hinchada.",
+      "Guárdalo en el congelador y pásalo por el rostro limpio al levantarte: el frío refresca y ayuda a que la cara se vea menos hinchada. Úsalo con tu sérum o crema y en movimientos continuos, sin dejarlo quieto en un solo punto. Se lava con agua y jabón suave.",
     precio: 32900,
     beneficios: [
       "Frío que refresca",
@@ -766,7 +766,7 @@ const CATALOGO: Producto[] = [
     nombre: "Globos de hielo faciales",
     resumen: "Esferas frías para masajear y refrescar el rostro.",
     descripcion:
-      "Dos globos que se enfrían en la nevera y se deslizan por el rostro para refrescar la piel y relajar después de un día largo.",
+      "Dos globos que se enfrían en la nevera o en hielo entre 20 y 30 minutos y se deslizan por el rostro limpio para refrescar la piel y relajar después de un día largo. Úsalos con crema, gel o sérum. No los guardes en el congelador, porque el vidrio se puede dañar.",
     precio: 44900,
     beneficios: [
       "Refrescan la piel",
@@ -1018,7 +1018,7 @@ const CATALOGO: Producto[] = [
     nombre: "Primer Aqua Serum Trendy",
     resumen: "Prebase hidratante que prepara la piel para que el maquillaje dure más.",
     descripcion:
-      "Aplica una pequeña cantidad antes de la base: hidrata, suaviza la textura de la piel y ayuda a que el maquillaje se vea uniforme por más tiempo.",
+      "Prebase ligera a base de agua que hidrata, suaviza la textura de la piel y se absorbe rápido sin dejar sensación grasa. Aplica una pequeña cantidad antes de la base para que el maquillaje se vea uniforme y luminoso por más tiempo, o úsala sola en tu rutina diaria.",
     precio: 39900,
     beneficios: [
       "Maquillaje que dura más",
@@ -1091,7 +1091,7 @@ const CATALOGO: Producto[] = [
     nombre: "Iluminador Lovely Glowy Trendy",
     resumen: "Iluminador en polvo para dar brillo a pómulos, nariz y arco de cupido.",
     descripcion:
-      "Aplícalo en los puntos altos del rostro para un acabado luminoso. Se puede usar suave para el día o intenso para la noche.",
+      "Iluminador de textura ligera que se difumina con facilidad y deja un brillo uniforme, sin parches. Aplícalo en pómulos, nariz y arco de cupido para un acabado luminoso: una capa para el día o varias para la noche. Combina con cualquier maquillaje.",
     precio: 64900,
     beneficios: [
       "Acabado luminoso",
@@ -1141,7 +1141,7 @@ const CATALOGO: Producto[] = [
     nombre: "Paleta de sombras Dreams Pro Trendy",
     resumen: "Paleta con muchos tonos mate y brillantes para looks de día y de noche.",
     descripcion:
-      "Combina tonos neutros para el día y colores intensos para la noche en una sola paleta. Pigmentos que se difuminan fácil y duran.",
+      "Combina tonos neutros para el día y colores intensos para la noche en una sola paleta. Sus pigmentos se difuminan fácil y permiten construir la intensidad por capas. Para que las sombras duren más, aplica antes una prebase o un poco de corrector.",
     precio: 89900,
     beneficios: [
       "Muchos tonos en una paleta",
@@ -1165,7 +1165,7 @@ const CATALOGO: Producto[] = [
     nombre: "Paleta de sombras Kitty Trendy",
     resumen: "Paleta compacta de sombras con tonos fáciles de combinar.",
     descripcion:
-      "Tonos pensados para el día a día en una paleta pequeña que cabe en cualquier cosmetiquera. Ideal para empezar o para llevar de viaje.",
+      "Paleta pequeña con tonos mate y brillantes para maquillajes suaves del día a día o looks más marcados. Cabe en cualquier cosmetiquera, así que es ideal para empezar, para retocarte o para llevar de viaje. Los colores se mezclan entre sí con facilidad.",
     precio: 34900,
     beneficios: [
       "Tonos fáciles de combinar",
@@ -1188,7 +1188,7 @@ const CATALOGO: Producto[] = [
     nombre: "Delineador en gel Trendy",
     resumen: "Delineador en gel a prueba de agua para un trazo intenso que dura todo el día.",
     descripcion:
-      "Traza líneas finas o gruesas con precisión. Su fórmula en gel a prueba de agua no se corre con el calor ni la humedad.",
+      "Delineador de textura cremosa que se desliza con suavidad para trazar líneas finas o marcadas con precisión. Seca rápido y su fórmula resistente al agua ayuda a que no se corra con el calor ni la humedad. Retíralo con desmaquillante bifásico o en aceite.",
     precio: 24900,
     beneficios: [
       "A prueba de agua",
@@ -1236,7 +1236,7 @@ const CATALOGO: Producto[] = [
     nombre: "Kit pestañina y fortalecedor Trendy",
     resumen: "Dúo de pestañina para dar volumen y gel fortalecedor para cuidar tus pestañas.",
     descripcion:
-      "Usa el fortalecedor como base o de noche para cuidar tus pestañas, y la pestañina para darles volumen y longitud durante el día.",
+      "Kit Gold Eyes con dos productos: el fortalecedor, que usas como base o de noche para cuidar la apariencia de tus pestañas, y la pestañina, que les da volumen y longitud durante el día. Aplica en zigzag desde la raíz y retira siempre el maquillaje antes de dormir.",
     precio: 26900,
     beneficios: [
       "Dos productos en un kit",
@@ -1352,7 +1352,7 @@ const CATALOGO: Producto[] = [
     nombre: "Barra de ejercicios para puerta",
     resumen: "Haz dominadas en casa: se instala en el marco de la puerta.",
     descripcion:
-      "Convierte cualquier puerta en tu estación de dominadas. Fortalece espalda, brazos y abdomen todos los días sin pagar mensualidad ni salir de casa.",
+      "Convierte el marco de una puerta en tu estación de dominadas: la barra se extiende de 62 a 100 cm y se ajusta a presión en segundos. Tiene topes de goma que cuidan el marco y agarres de espuma. Trabaja espalda, brazos y abdomen, y verifica que esté firme antes de cada uso.",
     precio: 69900,
     beneficios: [
       "Dominadas y colgadas en casa",
@@ -1421,7 +1421,7 @@ const CATALOGO: Producto[] = [
     nombre: "Smartwatch C60 Ultra 3",
     resumen: "Reloj inteligente con pantalla grande para ver la hora y tus notificaciones en la muñeca.",
     descripcion:
-      "Mira la hora y tus mensajes con solo girar la muñeca. Un reloj deportivo de diseño moderno que se conecta a tu celular por Bluetooth.",
+      "Reloj de pantalla de 2,19 pulgadas que se conecta al celular por Bluetooth y muestra llamadas, mensajes y notificaciones de redes. Cuenta pasos y registra el pulso como referencia, no como dato médico. Trae 7 correas de distintos colores, estuche protector y carga inalámbrica.",
     precio: 79900,
     beneficios: [
       "Notificaciones del celular en la muñeca",
@@ -1704,7 +1704,7 @@ const CATALOGO: Producto[] = [
     nombre: "Organizador de zapatos diez niveles",
     resumen: "Zapatero vertical de 10 niveles con cubierta.",
     descripcion:
-      "Organiza los zapatos a lo alto y mantenlos cubiertos. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Zapatera vertical de 10 niveles para organizar los zapatos a lo alto y liberar piso en la habitación o la entrada. Mantenerlos juntos y cubiertos los protege del polvo y te deja encontrar el par que buscas sin desordenar. Una solución práctica para espacios pequeños.",
     precio: 108900,
     beneficios: [
       "10 niveles según el proveedor",
@@ -1799,7 +1799,7 @@ const CATALOGO: Producto[] = [
     nombre: "Lámpara LED de pared recargable",
     resumen: "Lámpara LED de pared recargable con control remoto.",
     descripcion:
-      "Luz para la alcoba, el pasillo o un rincón de lectura. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Aplique LED recargable que alumbra hacia arriba y hacia abajo, perfecto para la alcoba, el pasillo o un rincón de lectura. Se maneja al tacto o con control remoto, con brillo y tono regulables y temporizador. No necesita instalación eléctrica.",
     precio: 50900,
     beneficios: [
       "Recargable",
@@ -1875,7 +1875,7 @@ const CATALOGO: Producto[] = [
     nombre: "Humidificador lámpara antigravedad con reloj",
     resumen: "Humidificador con efecto de gotas antigravedad, luz y reloj.",
     descripcion:
-      "Gotas que parecen subir, luz y reloj en un solo aparato. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Humidificador, reloj LED y lámpara decorativa en un solo aparato. Su luz crea el efecto de gotas que parecen subir mientras suelta una niebla fría y silenciosa, ideal para la mesa de noche o el escritorio. Tiene apagado automático. Usa agua limpia y cámbiala a diario.",
     precio: 108900,
     beneficios: [
       "Efecto de gotas antigravedad",
@@ -1894,7 +1894,7 @@ const CATALOGO: Producto[] = [
     nombre: "Lámpara LED 60 cm recargable",
     resumen: "Barra de luz LED recargable de 60 cm.",
     descripcion:
-      "Ilumina clósets, repisas o el mesón de la cocina. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Barra de luz LED de 60 cm, recargable, con sensor de movimiento y control remoto. Ofrece luz cálida, fría o tenue para clósets, repisas, pasillos, escaleras o el mesón de la cocina. Se enciende sola al detectar movimiento y no necesita cables a la vista.",
     precio: 40900,
     beneficios: [
       "60 cm de largo",
@@ -2293,7 +2293,7 @@ const CATALOGO: Producto[] = [
     nombre: "Set de tijeras para mascotas",
     resumen: "Set de tijeras para el arreglo del pelo de tu mascota.",
     descripcion:
-      "Tijeras y accesorios para retocar el pelo en casa. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Set CH01 para arreglar el pelo de perros y gatos en casa: tijera de corte recto, tijera de entresacar, peine metálico y estuche. Las cuchillas de acero inoxidable hacen cortes precisos. Trabaja con el pelo seco y desenredado, y con calma alrededor de orejas y patas.",
     precio: 46900,
     beneficios: [
       "Varias tijeras",
@@ -2312,7 +2312,7 @@ const CATALOGO: Producto[] = [
     nombre: "Pala recogedora de desechos para mascotas",
     resumen: "Pala para recoger los desechos de tu mascota.",
     descripcion:
-      "Recoge los desechos en el paseo sin tocarlos directamente. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Recoge los desechos en el paseo o en el patio sin tocarlos ni agacharte de más. Es liviana, resistente y se lava con agua, así que sirve a diario en la casa y el parque. Combínala con bolsas para botar todo de forma higiénica.",
     precio: 37900,
     beneficios: [
       "De mano",
@@ -2350,7 +2350,7 @@ const CATALOGO: Producto[] = [
     nombre: "Cortaúñas eléctrico con lima para mascotas",
     resumen: "Cortaúñas eléctrico con lima para mascotas.",
     descripcion:
-      "Para arreglar y limar las uñas de tu mascota en casa. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Lima eléctrica recargable con dos velocidades (5.000 y 7.000 rpm) para acortar y suavizar las uñas de tu mascota en casa. El protector transparente cuida la piel y la luz LED muestra por dónde vas. Avanza de a poco y deja que se acostumbre al sonido.",
     precio: 90900,
     beneficios: [
       "Eléctrico",
@@ -2388,7 +2388,7 @@ const CATALOGO: Producto[] = [
     nombre: "Cepillo removedor de pelo para mascotas",
     resumen: "Cepillo para retirar el pelo suelto de tu mascota.",
     descripcion:
-      "Cepilla a tu perro o gato y retira el pelo suelto. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Cepilla a tu perro o gato, retira el pelo suelto y presiona el botón para expulsarlo del cepillo. Las púas de acero inoxidable llegan al pelo profundo sin lastimar la piel y el mango es cómodo. Mide 19,5 x 8,4 x 6,6 cm. Menos pelo en sofás, ropa y pisos.",
     precio: 34900,
     beneficios: [
       "Para perros y gatos",
@@ -2407,7 +2407,7 @@ const CATALOGO: Producto[] = [
     nombre: "Pulidor de uñas para mascotas",
     resumen: "Pulidor para limar las uñas de tu mascota.",
     descripcion:
-      "Lima poco a poco las uñas de tu perro o gato. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Lima poco a poco las uñas de tu perro o gato y evita los cortes bruscos del cortaúñas tradicional. Empieza con sesiones cortas para que se acostumbre al sonido y la vibración, y lima en pequeños toques sin presionar. Deja bordes lisos que no rayan pisos ni muebles.",
     precio: 34900,
     beneficios: [
       "Para perros y gatos",
@@ -2445,7 +2445,7 @@ const CATALOGO: Producto[] = [
     nombre: "Dispensador de agua para mascotas",
     resumen: "Dispensador de agua con tanque y plato.",
     descripcion:
-      "El tanque surte el plato para que tu mascota tenga agua. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Bebedero automático de 2 litros: el tanque va surtiendo el plato a medida que tu perro o gato toma agua. La base antideslizante le da estabilidad y evita regueros. Práctico para los días en que pasas varias horas fuera. Lávalo y cambia el agua con frecuencia.",
     precio: 90900,
     beneficios: [
       "Con tanque",
@@ -2464,7 +2464,7 @@ const CATALOGO: Producto[] = [
     nombre: "Juguete de entretenimiento para mascota",
     resumen: "Pelota con cuerda para jugar con tu mascota.",
     descripcion:
-      "Lánzala o jálala de la cuerda para jugar juntos. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Lánzala, escóndela o jálala de la cuerda para jugar juntos y gastar energía dentro o fuera de la casa. El juego diario ayuda a que tu mascota se aburra menos y deje en paz zapatos y muebles. Supervisa siempre y cámbialo cuando tenga partes sueltas.",
     precio: 34900,
     beneficios: [
       "Pelota con cuerda",
@@ -2483,7 +2483,7 @@ const CATALOGO: Producto[] = [
     nombre: "Pájaro interactivo con sonido para mascotas",
     resumen: "Pájaro de juguete con sonido para tu mascota.",
     descripcion:
-      "Un pájaro con sonido que invita a tu mascota a jugar. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Un pájaro de juguete con sonido que despierta el instinto de caza de tu gato o la curiosidad de tu perro. Es un buen plan para los ratos en que se queda solo contigo en casa: déjalo en el piso y míralo perseguirlo. Úsalo con supervisión.",
     precio: 37900,
     beneficios: [
       "Con sonido",
@@ -2521,7 +2521,7 @@ const CATALOGO: Producto[] = [
     nombre: "Secador portátil para mascotas",
     resumen: "Secador con cepillo para el pelo de tu mascota.",
     descripcion:
-      "Seca y cepilla el pelo de tu mascota después del baño. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Seca y cepilla a tu mascota al mismo tiempo después del baño. El aire llega al pelo mientras el cepillo desenreda y retira lo suelto. Mantenlo en movimiento y a cierta distancia para no calentar la piel.",
     precio: 51900,
     beneficios: [
       "Secador con cepillo",
@@ -2540,7 +2540,7 @@ const CATALOGO: Producto[] = [
     nombre: "Gorra con visera para mascotas",
     resumen: "Gorra con visera para los paseos de tu mascota.",
     descripcion:
-      "Un accesorio divertido que da sombra en los paseos. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Gorra hecha por manos colombianas que da sombra a los ojos de tu perro en los paseos y lo deja listo para la foto. Se ajusta a distintos tamaños y razas y se lava con facilidad. Déjasela puesta por ratos cortos al principio para que se acostumbre.",
     precio: 34900,
     beneficios: [
       "Con visera",
@@ -2559,7 +2559,7 @@ const CATALOGO: Producto[] = [
     nombre: "Cama de algodón tejida para gatos",
     resumen: "Cama tejida en algodón con orejitas de gato.",
     descripcion:
-      "Un lugar tejido y redondo para que tu gato descanse. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Cama redonda tejida en algodón para que tu gato se enrosque, duerma o se esconda. Su textura suave invita a amasar y descansar, y combina con la sala o la habitación. Ponla en un rincón tranquilo, lejos de corrientes de aire, con su cobija favorita.",
     precio: 68900,
     beneficios: [
       "Tejida en algodón",
@@ -2578,7 +2578,7 @@ const CATALOGO: Producto[] = [
     nombre: "Cama antiestrés 60 cm rosa",
     resumen: "Cama peluda de 60 cm en color rosa.",
     descripcion:
-      "Cama suave para que tu perro pequeño o gato descanse. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Cama tipo nido de 60 cm en peluche rosa, acolchada y con bordes elevados para que perros pequeños y gatos se sientan abrigados. Es lavable, suave al tacto y fácil de mover por la casa. Ubícala en un lugar tranquilo para que la adopte rápido.",
     precio: 69900,
     beneficios: [
       "60 cm",
@@ -2616,7 +2616,7 @@ const CATALOGO: Producto[] = [
     nombre: "Fuente de agua para gatos",
     resumen: "Fuente de agua en movimiento para tu gato.",
     descripcion:
-      "Mantiene el agua en movimiento e invita a tu gato a beber. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Mantiene el agua en movimiento e invita a tu gato a beber más durante el día. Tiene surtidor en la parte superior y depósito transparente para ver el nivel de agua. Lávala antes del primer uso, llénala con agua limpia y límpiala con frecuencia.",
     precio: 77900,
     beneficios: [
       "Agua en movimiento",
@@ -2666,13 +2666,3363 @@ const CATALOGO: Producto[] = [
     categoria: "Mascotas",
     imagenes: ["/productos/juguete-rascador-con-pelota-para-gato.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1953983/1781729233ChatGPT%20Image%2017%20jun%202026,%2003_46_46%20p.m.%20(3).png"],
   },
+  // Ampliación a 30 productos por sección y sección Perfumes, 2026-12-18. Costo en Dropi en el comentario de cada uno.
+  {
+    // Dropi: $12.000
+    slug: "prensa-para-hamburguesas-en-aluminio",
+    dropiId: 170239,
+    nombre: "Prensa para hamburguesas en aluminio",
+    resumen: "Forma hamburguesas parejas y rellenas en segundos.",
+    descripcion:
+      "Molde de aluminio con mango de madera para dar a la carne la misma forma y grosor cada vez. La base acanalada ayuda a que la mezcla no se pegue y también permite preparar hamburguesas rellenas. Se lava a mano en un momento.",
+    precio: 34900,
+    beneficios: [
+      "Hamburguesas del mismo tamaño",
+      "Mango de madera cómodo",
+      "Sirve para hamburguesas rellenas",
+      "Fácil de lavar a mano",
+    ],
+    incluye: ["1 prensa para hamburguesas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/prensa-para-hamburguesas-en-aluminio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/170239/1702305634170230563410000963_10354178_1161952.png"],
+  },
+  {
+    // Dropi: $51.000
+    slug: "canasta-de-frutas-de-2-niveles",
+    dropiId: 1163675,
+    nombre: "Canasta de frutas de 2 niveles",
+    resumen: "Frutas y verduras a la vista, ordenadas y bien ventiladas.",
+    descripcion:
+      "Frutero de dos niveles en acero al carbono con acabado resistente al agua y al óxido. Su diseño de alambre abierto deja circular el aire entre las frutas, y se puede separar en dos canastas independientes para usarlas donde las necesites.",
+    precio: 91900,
+    beneficios: [
+      "Dos niveles que ahorran mesón",
+      "Alambre abierto para mejor ventilación",
+      "Se separa en 2 canastas",
+      "Acero con recubrimiento antióxido",
+    ],
+    incluye: ["1 canasta de 2 niveles"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/canasta-de-frutas-de-2-niveles.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1163675/1725486912D_NQ_NP_983527-MLU74052804366_012024-O.webp"],
+  },
+  {
+    // Dropi: $27.500
+    slug: "centrifugador-de-verduras-con-manivela",
+    dropiId: 1577881,
+    nombre: "Centrifugador de verduras con manivela",
+    resumen: "Lava y seca lechugas y verduras girando la manivela.",
+    descripcion:
+      "Pon las hojas en la canastilla, gira la manivela y la fuerza centrífuga saca el exceso de agua. Está hecho en polipropileno de grado alimenticio, mide 22 x 20 x 15,5 cm y el escurridor se desmonta para lavarlo. También es apto para lavavajillas.",
+    precio: 49900,
+    beneficios: [
+      "Verduras secas en segundos",
+      "Escurridor desmontable",
+      "Polipropileno de grado alimenticio",
+      "Apto para lavavajillas",
+    ],
+    incluye: ["1 centrifugador con escurridor y tapa"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/centrifugador-de-verduras-con-manivela.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1577881/1735062902centrifugador%20de%20verduras%2018.jpg"],
+  },
+  {
+    // Dropi: $39.900
+    slug: "picador-y-rallador-multifuncional-de-22-piezas",
+    dropiId: 1624928,
+    nombre: "Picador y rallador multifuncional de 22 piezas",
+    resumen: "Corta en cubos, rodajas o tiras y ralla con un solo equipo.",
+    descripcion:
+      "Set de 22 piezas para cortar en cubos, sextos y rodajas finas o gruesas. Trae 3 tipos de ralladores, 2 rebanadoras, pelador, separador de yemas y colador. La cuchilla es de acero inoxidable, el área de corte es de 7 x 7 cm y el recipiente tiene asas engomadas para moverlo con facilidad.",
+    precio: 71900,
+    beneficios: [
+      "22 piezas en un solo set",
+      "Corta cubos, sextos y rodajas",
+      "Recipiente con asas engomadas",
+      "Cuchillas de acero inoxidable",
+    ],
+    incluye: ["1 picador con recipiente y accesorios (22 piezas en total)"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/picador-y-rallador-multifuncional-de-22-piezas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1624928/1736875363rayador%20pica%20todo%2022%20piezas.jpg"],
+  },
+  {
+    // Dropi: $35.000
+    slug: "sarten-antiadherente-3-en-1",
+    dropiId: 1719105,
+    nombre: "Sartén antiadherente 3 en 1",
+    resumen: "Prepara el huevo, la arepa y la proteína al mismo tiempo.",
+    descripcion:
+      "Sartén con tres secciones separadas para cocinar tres alimentos distintos sin que se mezclen y ensuciando una sola pieza. Es liviana, tiene mango de madera y funciona en estufas de gas y eléctricas. Muy práctica para desayunos completos.",
+    precio: 63900,
+    beneficios: [
+      "Tres preparaciones a la vez",
+      "Superficie antiadherente",
+      "Mango de madera",
+      "Para estufa de gas o eléctrica",
+    ],
+    incluye: ["1 sartén de 3 secciones"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/sarten-antiadherente-3-en-1.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1719105/1741970508WhatsApp%20Image%202025-03-08%20at%203.29.33%20PM.jpeg"],
+  },
+  {
+    // Dropi: $13.000
+    slug: "tapete-escurridor-de-silicona-para-lavaplatos",
+    dropiId: 1736235,
+    nombre: "Tapete escurridor de silicona para lavaplatos",
+    resumen: "Evita charcos alrededor de la llave del lavaplatos.",
+    descripcion:
+      "Se ajusta alrededor del grifo y recoge las salpicaduras para que el mesón se mantenga seco. Es antideslizante, resistente al calor y también sirve para apoyar el jabón, la esponja o los cepillos. Mide aproximadamente 37 x 14 cm.",
+    precio: 34900,
+    beneficios: [
+      "Mantiene seco el mesón",
+      "Se ajusta alrededor del grifo",
+      "Antideslizante",
+      "Se enjuaga y queda listo",
+    ],
+    incluye: ["1 tapete escurridor de silicona"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/tapete-escurridor-de-silicona-para-lavaplatos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1736235/17456733651000267348.jpg"],
+  },
+  {
+    // Dropi: $13.000
+    slug: "organizador-de-huevos-para-nevera-de-2-niveles",
+    dropiId: 1737664,
+    nombre: "Organizador de huevos para nevera de 2 niveles",
+    resumen: "Guarda hasta 14 huevos y salen rodando uno por uno.",
+    descripcion:
+      "Organizador inclinado de dos pisos: al sacar un huevo, los demás ruedan hacia adelante y siempre usas primero los que llevan más tiempo. Está hecho en polipropileno libre de BPA, mide 8,7 x 11,5 x 36 cm y no necesita armado.",
+    precio: 34900,
+    beneficios: [
+      "Espacio para 12 a 14 huevos",
+      "Los huevos avanzan solos",
+      "Ocupa poco en la nevera",
+      "Libre de BPA",
+    ],
+    incluye: ["1 organizador de huevos"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/organizador-de-huevos-para-nevera-de-2-niveles.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1737664/fdac7397-6da2-40f6-9908-141556bdaa77.webp"],
+  },
+  {
+    // Dropi: $16.000
+    slug: "organizador-giratorio-de-cocina-de-3-niveles",
+    dropiId: 1831681,
+    nombre: "Organizador giratorio de cocina de 3 niveles",
+    resumen: "Gira y encuentra especias, salsas y enlatados sin desordenar.",
+    descripcion:
+      "Organizador de tres niveles con giro de 360° para tener especias, salsas, enlatados o frutas siempre a la mano. Mide 35 cm de alto por 25 cm de diámetro, con 14 cm entre cada nivel. Funciona en la alacena, la nevera o el mesón.",
+    precio: 34900,
+    beneficios: [
+      "Giro de 360°",
+      "Tres niveles de almacenamiento",
+      "14 cm libres entre niveles",
+      "Para alacena, nevera o mesón",
+    ],
+    incluye: ["1 organizador giratorio"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/organizador-giratorio-de-cocina-de-3-niveles.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1831681/176590594126.jpg"],
+  },
+  {
+    // Dropi: $71.999
+    slug: "exprimidor-de-naranja-manual-en-acero-inoxidable",
+    dropiId: 1912532,
+    nombre: "Exprimidor de naranja manual en acero inoxidable",
+    resumen: "Jugo natural con palanca, sin cables y con poco esfuerzo.",
+    descripcion:
+      "Exprimidor de palanca en acero inoxidable que extrae el jugo de naranjas y otros cítricos con un solo movimiento. El colador integrado separa pulpa y semillas. Es resistente, no guarda olores y sirve para la casa o un negocio pequeño.",
+    precio: 129900,
+    beneficios: [
+      "Mecanismo de palanca",
+      "Colador integrado",
+      "Acero inoxidable",
+      "No necesita electricidad",
+    ],
+    incluye: ["1 exprimidor de naranja con colador"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/exprimidor-de-naranja-manual-en-acero-inoxidable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1912532/1756669641554f96c7-cc0e-41e1-80f3-435895777aea.jpeg"],
+  },
+  {
+    // Dropi: $34.000
+    slug: "protectores-para-ollas-y-sartenes-x12",
+    dropiId: 1951714,
+    nombre: "Protectores para ollas y sartenes x12",
+    resumen: "Guarda tus ollas apiladas sin que se rayen.",
+    descripcion:
+      "Set de 12 separadores de tela gruesa en varios tamaños para poner entre sartenes, ollas o refractarias al apilarlas. Cuidan el antiadherente de rayones y evitan el ruido al guardar.",
+    precio: 61900,
+    beneficios: [
+      "12 piezas de varios tamaños",
+      "Cuidan el antiadherente",
+      "También protegen refractarias",
+      "Se guardan planos",
+    ],
+    incluye: ["12 protectores para ollas y sartenes"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/protectores-para-ollas-y-sartenes-x12.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1951714/17597840121745946015pro1.png"],
+  },
+  {
+    // Dropi: $53.000
+    slug: "set-de-cuchillos-efecto-marmol-con-tabla-de-7-piezas",
+    dropiId: 2039871,
+    nombre: "Set de cuchillos efecto mármol con tabla de 7 piezas",
+    resumen: "Cuchillos, pelador, tabla y base en un mismo set.",
+    descripcion:
+      "Set de 7 piezas con cuchillos de recubrimiento antiadherente efecto mármol: los alimentos no se pegan a la hoja y se limpian fácil. Incluye tabla para picar, pelador y base organizadora. Viene en beige, rosado o morado según disponibilidad.",
+    precio: 95900,
+    beneficios: [
+      "7 piezas en un solo set",
+      "Recubrimiento antiadherente",
+      "Incluye tabla y pelador",
+      "Base para guardar todo",
+    ],
+    incluye: ["Set de 7 piezas con tabla, pelador y base organizadora"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/set-de-cuchillos-efecto-marmol-con-tabla-de-7-piezas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2039871/1768660505set-de-cuchillos-utensilios-cubiertos-tablas-cortar-cocina.webp"],
+  },
+  {
+    // Dropi: $30.000
+    slug: "grifo-flexible-de-cocina-con-doble-llave",
+    dropiId: 2090939,
+    nombre: "Grifo flexible de cocina con doble llave",
+    resumen: "Dirige el chorro a cada rincón del lavaplatos.",
+    descripcion:
+      "Grifería de doble llave con cuello flexible y giratorio que mantiene la posición en que lo dejas. Facilita lavar ollas grandes, frutas y las esquinas del lavaplatos. Tiene acabado cromado y aireador integrado que ayuda a reducir el consumo de agua.",
+    precio: 54900,
+    beneficios: [
+      "Cuello flexible y giratorio",
+      "Aireador integrado",
+      "Acabado cromado",
+      "Instalación estándar",
+    ],
+    incluye: ["1 grifo de cocina de doble llave con cuello flexible"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/grifo-flexible-de-cocina-con-doble-llave.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2090939/1771685144grifo.jpg"],
+  },
+  {
+    // Dropi: $46.000
+    slug: "picatodo-electrico-de-1-5-litros",
+    dropiId: 2103698,
+    nombre: "Picatodo eléctrico de 1,5 litros",
+    resumen: "Pica carne, verduras y frutas en segundos.",
+    descripcion:
+      "Procesador de 1,5 litros con motor de hasta 300 W y 4 cuchillas de acero inoxidable. Sirve para salsas, guisos, purés y carne molida: según el proveedor, pica 300 g de carne en unos 20 segundos. El vaso transparente te deja ver el punto exacto.",
+    precio: 82900,
+    beneficios: [
+      "Capacidad de 1,5 litros",
+      "4 cuchillas de acero inoxidable",
+      "Vaso transparente",
+      "Para carne, verduras y frutas",
+    ],
+    incluye: ["1 picatodo eléctrico con vaso y cuchillas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/picatodo-electrico-de-1-5-litros.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2103698/1773160527Picatodo%20El%C3%A9ctrico%20Triturador%20Carne%20Verdura%20Frutas%2010.png"],
+  },
+  {
+    // Dropi: $18.500
+    slug: "set-de-aceiteros-y-especieros-en-vidrio-x4",
+    dropiId: 2104638,
+    nombre: "Set de aceiteros y especieros en vidrio x4",
+    resumen: "Aceite, vinagre, sal y especias en una sola base.",
+    descripcion:
+      "Juego de vidrio con dos botellas dispensadoras para aceite, vinagre o salsas y dos frascos para especias, todo en su base. El vidrio transparente permite ver cuánto queda y el pico ayuda a servir sin derrames. El set mide aproximadamente 12 cm de ancho por 24 cm de alto.",
+    precio: 34900,
+    beneficios: [
+      "4 recipientes de vidrio",
+      "Pico dispensador",
+      "Base con agarradera",
+      "Todo a la vista en la mesa",
+    ],
+    incluye: ["2 botellas dispensadoras", "2 frascos para especias", "1 base"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/set-de-aceiteros-y-especieros-en-vidrio-x4.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2104638/1773206745descarga%20(4).jpg"],
+  },
+  {
+    // Dropi: $23.000
+    slug: "exprimidor-manual-de-frutas-en-aluminio",
+    dropiId: 2167737,
+    nombre: "Exprimidor manual de frutas en aluminio",
+    resumen: "Presiona la palanca y sirve el jugo directo al vaso.",
+    descripcion:
+      "Exprimidor de mano en aluminio para naranja, limón, mandarina y otras frutas. Corta la fruta, ponla en el vaso, cierra la palanca y el jugo sale por el pico. No usa electricidad y se enjuaga en segundos.",
+    precio: 41900,
+    beneficios: [
+      "Jugo directo al vaso",
+      "Cuerpo de aluminio",
+      "Sin cables ni pilas",
+      "Se lava fácil",
+    ],
+    incluye: ["1 exprimidor manual"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/exprimidor-manual-de-frutas-en-aluminio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2167737/17805037211765077806WhatsApp%20Image%202025-12-06%20at%209.03.49%20PM.jpeg"],
+  },
+  {
+    // Dropi: $112.000
+    slug: "platero-organizador-sobre-lavaplatos-de-85-cm",
+    dropiId: 2199387,
+    nombre: "Platero organizador sobre lavaplatos de 85 cm",
+    resumen: "Seca y guarda la loza encima del lavaplatos.",
+    descripcion:
+      "Escurridor con gabinete en acero esmaltado que se ubica sobre el lavaplatos para aprovechar el espacio vertical: el agua cae directo a la poceta. Tiene escurridor de cubiertos removible, accesorios ajustables y bases antideslizantes. Incluye instrucciones de armado.",
+    precio: 201900,
+    beneficios: [
+      "Aprovecha el espacio vertical",
+      "El agua cae al lavaplatos",
+      "Acero con acabado horneado",
+      "Accesorios removibles",
+    ],
+    incluye: ["1 platero de 85 cm con accesorios e instrucciones"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/platero-organizador-sobre-lavaplatos-de-85-cm.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2199387/1783716839D_NQ_NP_2X_661740-MLA110118785381_042026-F.webp"],
+  },
+  {
+    // Dropi: $12.000
+    slug: "set-de-cuchillos-de-colores-de-6-piezas",
+    dropiId: 2219677,
+    nombre: "Set de cuchillos de colores de 6 piezas",
+    resumen: "Lo básico para picar, pelar y cortar en cada color.",
+    descripcion:
+      "Juego de seis piezas para la cocina de todos los días: cuatro cuchillos de distintos tamaños, tijeras y pelador. Cada pieza tiene un color diferente para identificarla rápido.",
+    precio: 34900,
+    beneficios: [
+      "6 piezas para uso diario",
+      "Incluye tijeras y pelador",
+      "Colores fáciles de identificar",
+      "Buen regalo para casa nueva",
+    ],
+    incluye: ["4 cuchillos", "1 tijera", "1 pelador"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/set-de-cuchillos-de-colores-de-6-piezas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2219677/img_6a7000e7db1101.05865659_0.png"],
+  },
+  {
+    // Dropi: $19.400
+    slug: "organizador-de-utensilios-en-acero-inoxidable-304",
+    dropiId: 2287087,
+    nombre: "Organizador de utensilios en acero inoxidable 304",
+    resumen: "Cucharones, espátulas y palos siempre a la mano.",
+    descripcion:
+      "Organizador vertical en acero inoxidable 304 que aguanta calor y humedad sin oxidarse ni tomar olores. Guarda cucharones, espátulas, pinzas y cucharas de palo en un solo lugar, sin cajones revueltos.",
+    precio: 35900,
+    beneficios: [
+      "Acero inoxidable 304",
+      "Diseño vertical que ahorra espacio",
+      "No toma olores",
+      "Se lava fácil",
+    ],
+    incluye: ["1 organizador de utensilios"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/organizador-de-utensilios-en-acero-inoxidable-304.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2287087/35ab9757-22ff-4d7a-892f-7946f357d906.png"],
+  },
+  {
+    // Dropi: $48.000
+    slug: "especiero-giratorio-con-18-frascos-de-vidrio",
+    dropiId: 2355854,
+    nombre: "Especiero giratorio con 18 frascos de vidrio",
+    resumen: "18 especias ordenadas en una torre que gira 360°.",
+    descripcion:
+      "Torre giratoria con 18 frascos de vidrio de 100 ml para ver y alcanzar cada condimento sin mover los demás. La estructura es de ABS y PP y mide aproximadamente 23 x 26 x 34 cm.",
+    precio: 86900,
+    beneficios: [
+      "18 frascos de vidrio de 100 ml",
+      "Giro de 360°",
+      "Estructura compacta",
+      "Ves el contenido de cada frasco",
+    ],
+    incluye: ["1 base giratoria", "18 frascos de vidrio"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/especiero-giratorio-con-18-frascos-de-vidrio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2355854/5c2939e7-20f8-4be6-8293-5050d2a90224.jpeg"],
+  },
+  {
+    // Dropi: $17.000
+    slug: "organizador-extensible-de-tapas-y-sartenes",
+    dropiId: 2366713,
+    nombre: "Organizador extensible de tapas y sartenes",
+    resumen: "Tapas, sartenes y tablas de pie y sin pelear por espacio.",
+    descripcion:
+      "Base extensible con separadores metálicos en forma de U que se mueven según el tamaño de tus tapas, sartenes o refractarias. Guarda todo en vertical dentro del gabinete, el cajón o sobre el mesón. Se arma y desarma sin complicaciones.",
+    precio: 34900,
+    beneficios: [
+      "Largo ajustable",
+      "Separadores que se mueven",
+      "Guarda en vertical",
+      "Fácil de armar y limpiar",
+    ],
+    incluye: ["1 organizador extensible con separadores"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/organizador-extensible-de-tapas-y-sartenes.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2366713/d18b7b28-b8c5-4d94-a975-b33ec3ce5b60.png"],
+  },
+  {
+    // Dropi: $25.000
+    slug: "mini-licuadora-portatil-recargable-de-300-ml",
+    dropiId: 2266097,
+    nombre: "Mini licuadora portátil recargable de 300 ml",
+    resumen: "Batidos y jugos donde estés, con carga USB.",
+    descripcion:
+      "Licuadora portátil con 2 vasos de 300 ml, motor de 20 W y 6 cuchillas de acero inoxidable. Se recarga por USB y tiene cierre de seguridad: solo enciende si el vaso está bien puesto. Materiales libres de BPA y base antideslizante.",
+    precio: 45900,
+    beneficios: [
+      "Incluye 2 vasos de 300 ml",
+      "Recargable por USB",
+      "6 cuchillas de acero inoxidable",
+      "Cierre de seguridad",
+    ],
+    incluye: ["1 mini licuadora", "2 vasos de 300 ml", "1 cable de carga"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/mini-licuadora-portatil-recargable-de-300-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2266097/06ffb5a4-638d-4572-bbcd-cacc2bc66f1a.jpeg"],
+  },
+  {
+    // Dropi: $32.000
+    slug: "sarten-de-hierro-fundido-de-20-cm",
+    dropiId: 2267032,
+    nombre: "Sartén de hierro fundido de 20 cm",
+    resumen: "Sella carnes y mantiene el calor por más tiempo.",
+    descripcion:
+      "Sartén redonda de hierro fundido en una sola pieza, incluido el mango. Reparte bien el calor, sirve para estufa, horno y preparaciones al aire libre, y es ideal para porciones individuales. No es antiadherente: se cura con aceite y mejora con el uso.",
+    precio: 57900,
+    beneficios: [
+      "Hierro fundido en una pieza",
+      "Retiene el calor",
+      "Apta para horno",
+      "Tamaño individual de 20 cm",
+    ],
+    incluye: ["1 sartén de hierro fundido de 20 cm"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/sarten-de-hierro-fundido-de-20-cm.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2267032/022ece16-335d-4f5d-818c-b802d17a1976.png"],
+  },
+  {
+    // Dropi: $37.000
+    slug: "exprimidor-electrico-portatil-recargable",
+    dropiId: 2353062,
+    nombre: "Exprimidor eléctrico portátil recargable",
+    resumen: "Jugo de naranja o limón con solo presionar un botón.",
+    descripcion:
+      "Exprimidor compacto que funciona con batería recargable por USB. Pon media naranja, limón o lima, baja la tapa y presiona el botón: el jugo sale directo al vaso, sin hacer fuerza con la mano.",
+    precio: 66900,
+    beneficios: [
+      "Un solo botón",
+      "Recargable por USB",
+      "Para naranja, limón y lima",
+      "Compacto y liviano",
+    ],
+    incluye: ["1 exprimidor eléctrico recargable"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/exprimidor-electrico-portatil-recargable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2353062/a22b3116-e1b6-4a46-8800-e27e07f7cc92.jpeg"],
+  },
+  {
+    // Dropi: $135.520
+    slug: "cortadora-de-papas-a-la-francesa-en-aluminio",
+    dropiId: 2305197,
+    nombre: "Cortadora de papas a la francesa en aluminio",
+    resumen: "Papas parejas de 1 x 1 cm en un solo movimiento.",
+    descripcion:
+      "Máquina de palanca en aluminio con cuchillas de acero inoxidable que corta la papa en bastones de 1 x 1 cm. El marco de corte es de 12 x 12 cm y pesa 4 kg. Para casa o negocio de comidas: se recomienda fijarla a un mueble o muro y lubricar las varillas con vaselina.",
+    precio: 244900,
+    beneficios: [
+      "Corte parejo de 1 x 1 cm",
+      "Cuchillas de acero inoxidable",
+      "Estructura de aluminio",
+      "Para casa o negocio",
+    ],
+    incluye: ["1 cortadora de papas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/cortadora-de-papas-a-la-francesa-en-aluminio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2305197/7ee7186c-88d2-4323-9e0d-a9276e43ee25.png"],
+  },
+  {
+    // Dropi: $65.000
+    slug: "licuadora-de-inmersion-sokany-4-en-1-de-500-w",
+    dropiId: 2085618,
+    nombre: "Licuadora de inmersión Sokany 4 en 1 de 500 W",
+    resumen: "Licúa, pica y bate con un solo motor.",
+    descripcion:
+      "Equipo Sokany de 500 W con dos velocidades y cuatro accesorios: brazo triturador desmontable, picador con recipiente, batidor de acero inoxidable y vaso medidor. Sirve para jugos, cremas, purés, salsas y batidos.",
+    precio: 117900,
+    beneficios: [
+      "Motor de 500 W",
+      "Dos velocidades",
+      "4 accesorios",
+      "Brazo desmontable para lavar",
+    ],
+    incluye: ["1 licuadora de inmersión", "1 picador con recipiente", "1 batidor", "1 vaso medidor"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/licuadora-de-inmersion-sokany-4-en-1-de-500-w.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2085618/1771272363WK-1710-4.jpg"],
+  },
+  {
+    // Dropi: $22.900
+    slug: "batidor-recargable-usb-con-2-cabezales",
+    dropiId: 553004,
+    nombre: "Batidor recargable USB con 2 cabezales",
+    resumen: "Bate huevos y espuma leche sin cansarte.",
+    descripcion:
+      "Batidor de mano con batería recargable por USB y cabezales intercambiables: uno tipo globo para huevos y mezclas livianas y otro para espumar leche. Se maneja con un solo botón y los cabezales se retiran para lavarlos.",
+    precio: 41900,
+    beneficios: [
+      "Recargable por USB",
+      "Cabezal para batir y para espumar",
+      "Un solo botón",
+      "Accesorios fáciles de lavar",
+    ],
+    incluye: ["1 batidor recargable", "2 cabezales", "1 cable USB"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: ["/productos/batidor-recargable-usb-con-2-cabezales.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/553004/1702286667IMG_9561.jpeg"],
+  },
+  {
+    // Dropi: $28.800
+    slug: "hervidor-electrico-plegable-de-silicona",
+    dropiId: 1955917,
+    nombre: "Hervidor eléctrico plegable de silicona",
+    resumen: "Agua caliente para tu café en cualquier lugar.",
+    descripcion:
+      "Hervidor eléctrico de silicona que se pliega para guardarlo en la maleta o en un cajón. Calienta el agua para café, té o sopas en la oficina, el hotel o un viaje. El color se envía según disponibilidad.",
+    precio: 51900,
+    beneficios: [
+      "Se pliega para viajar",
+      "Cuerpo de silicona",
+      "Para café, té o sopas",
+      "Indicador luminoso",
+    ],
+    incluye: ["1 hervidor plegable", "1 cable de corriente"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/hervidor-electrico-plegable-de-silicona.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1955917/1779482194TET.jpg"],
+  },
+  {
+    // Dropi: $18.600
+    slug: "mug-termico-coffee-de-doble-pared",
+    dropiId: 261046,
+    nombre: "Mug térmico Coffee de doble pared",
+    resumen: "Tu café caliente mientras sales de casa.",
+    descripcion:
+      "Vaso de acero inoxidable con aislamiento de doble pared que ayuda a conservar bebidas calientes o frías. Tiene tapa abatible y base antideslizante. Mide 17 cm de alto por 9 cm de diámetro.",
+    precio: 34900,
+    beneficios: [
+      "Doble pared aislante",
+      "Acero inoxidable",
+      "Tapa abatible",
+      "Base antideslizante",
+    ],
+    incluye: ["1 mug térmico con tapa"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/mug-termico-coffee-de-doble-pared.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/261046/17018990421701899042mug-coffee%20(8).jpg"],
+  },
+  {
+    // Dropi: $24.000
+    slug: "molino-electrico-de-cafe-y-granos-de-200-w",
+    dropiId: 2051829,
+    nombre: "Molino eléctrico de café y granos de 200 W",
+    resumen: "Café recién molido en segundos.",
+    descripcion:
+      "Molino eléctrico de 200 W con cuchillas de acero inoxidable y capacidad de 100 g. Muele café, granos y especias; la tapa transparente te permite ver el punto de molienda. Entre más tiempo lo dejes, más fino queda.",
+    precio: 43900,
+    beneficios: [
+      "Potencia de 200 W",
+      "Capacidad de 100 g",
+      "Cuchillas de acero inoxidable",
+      "También para especias",
+    ],
+    incluye: ["1 molino eléctrico"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/molino-electrico-de-cafe-y-granos-de-200-w.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2051829/1769451119CAF90_10%20(1).jpg"],
+  },
+  {
+    // Dropi: $21.000
+    slug: "prensa-francesa-de-vidrio-de-350-ml",
+    dropiId: 1679905,
+    nombre: "Prensa francesa de vidrio de 350 ml",
+    resumen: "Café con cuerpo en 4 minutos, sin filtros de papel.",
+    descripcion:
+      "Prensa francesa en vidrio borosilicato de 350 ml con filtro y émbolo de acero inoxidable. Usa café de molienda gruesa y agua cercana a 90 °C, espera unos 4 minutos y baja el émbolo. Perfecta para una o dos tazas.",
+    precio: 37900,
+    beneficios: [
+      "Vidrio borosilicato",
+      "Filtro de acero inoxidable",
+      "Capacidad de 350 ml",
+      "No necesita filtros de papel",
+    ],
+    incluye: ["1 prensa francesa de 350 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/prensa-francesa-de-vidrio-de-350-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1679905/17762903311752444231images%20(5).jpeg"],
+  },
+  {
+    // Dropi: $40.900
+    slug: "cafetera-italiana-de-acero-para-6-tazas",
+    dropiId: 1749981,
+    nombre: "Cafetera italiana de acero para 6 tazas",
+    resumen: "Café intenso al estilo italiano en la estufa.",
+    descripcion:
+      "Cafetera tipo moka en acero inoxidable con capacidad para 6 tazas de espresso. Pon agua abajo, café en el filtro y en 3 a 4 minutos está listo. El mango de baquelita resiste el calor y no quema la mano.",
+    precio: 73900,
+    beneficios: [
+      "Rinde 6 tazas pequeñas",
+      "Acero inoxidable",
+      "Lista en 3 a 4 minutos",
+      "Mango resistente al calor",
+    ],
+    incluye: ["1 cafetera italiana de 6 tazas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/cafetera-italiana-de-acero-para-6-tazas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1749981/1744222220cafetera%20manual%20espreso%209%20tazas.jpg"],
+  },
+  {
+    // Dropi: $16.800
+    slug: "prensa-francesa-premium-de-600-ml",
+    dropiId: 1752725,
+    nombre: "Prensa francesa premium de 600 ml",
+    resumen: "Para compartir café recién hecho con alguien más.",
+    descripcion:
+      "Prensa francesa de 600 ml en vidrio borosilicato con estructura exterior de acero inoxidable. El filtro y el émbolo también son de acero. Se recomienda molienda gruesa, agua cercana a 90 °C y 4 minutos de espera antes de bajar el émbolo.",
+    precio: 34900,
+    beneficios: [
+      "Capacidad de 600 ml",
+      "Estructura de acero inoxidable",
+      "Vidrio borosilicato",
+      "Sirve también para té",
+    ],
+    incluye: ["1 prensa francesa de 600 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/prensa-francesa-premium-de-600-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1752725/17495871861744473068es%20una%20herramienta%20utilizada%20para%20cerrar%20y%20asegurar%20bolsas%20de%20pl%C3%A1stico,%20papel%20u%20otros%20materiales.%20Se%20utiliza%20com%C3%BAnmente%20en%20hogares,%20comercios%20y%20en%20la%20industria%20para%20preservar%20alimentos,%20productos%20%20(45).png"],
+  },
+  {
+    // Dropi: $35.900
+    slug: "dispensador-giratorio-para-40-capsulas-de-cafe",
+    dropiId: 1842535,
+    nombre: "Dispensador giratorio para 40 cápsulas de café",
+    resumen: "Tus cápsulas ordenadas y al lado de la cafetera.",
+    descripcion:
+      "Carrusel giratorio con espacio para 40 cápsulas compatibles con el formato Nespresso Original. Cuatro ranuras laterales las mantienen en su sitio y la base gira para elegir el sabor. Mide 11 x 11 x 36 cm. No incluye cápsulas.",
+    precio: 64900,
+    beneficios: [
+      "Capacidad para 40 cápsulas",
+      "Base giratoria",
+      "Ocupa solo 11 x 11 cm",
+      "Fácil de recargar por arriba",
+    ],
+    incluye: ["1 dispensador giratorio (sin cápsulas)"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/dispensador-giratorio-para-40-capsulas-de-cafe.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1842535/1749315409Dispensador%20Capsulas%20Giratorio%2017.jpg"],
+  },
+  {
+    // Dropi: $28.000
+    slug: "mug-termico-con-asa-y-pitillo-de-480-ml",
+    dropiId: 2034523,
+    nombre: "Mug térmico con asa y pitillo de 480 ml",
+    resumen: "Café caliente o frío, con asa cómoda y pitillo.",
+    descripcion:
+      "Mug de acero inoxidable de 480 ml con asa, tapa y pitillo metálico. Sirve para café, té o bebidas frías en la oficina o la casa. Viene en negro, rosado o café: escríbenos el color que prefieres; si no hay, se envía según disponibilidad.",
+    precio: 50900,
+    beneficios: [
+      "Capacidad de 480 ml",
+      "Incluye pitillo metálico",
+      "Asa cómoda",
+      "Acero inoxidable",
+    ],
+    incluye: ["1 mug térmico con tapa", "1 pitillo metálico"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/mug-termico-con-asa-y-pitillo-de-480-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2034523/78239816-3430-4498-a53a-72a017eb0cdd.png"],
+  },
+  {
+    // Dropi: $31.000
+    slug: "mug-mezclador-electrico-de-vidrio-de-400-ml",
+    dropiId: 2096234,
+    nombre: "Mug mezclador eléctrico de vidrio de 400 ml",
+    resumen: "Mezcla tu café o chocolate sin cuchara.",
+    descripcion:
+      "Taza de vidrio de 400 ml con mezclador automático en la tapa: presiona el botón y revuelve café, leche, chocolate o bebidas en polvo. Se recarga con el cable incluido y mide 10 x 13 cm.",
+    precio: 55900,
+    beneficios: [
+      "Mezcla con un botón",
+      "Vaso de vidrio de 400 ml",
+      "Recargable",
+      "Sin grumos ni cucharas",
+    ],
+    incluye: ["1 mug mezclador", "1 cable de carga"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/mug-mezclador-electrico-de-vidrio-de-400-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2096234/1772217493WhatsApp%20Image%202026-02-27%20at%201.20.02%20PM.jpeg"],
+  },
+  {
+    // Dropi: $24.000
+    slug: "molino-de-cafe-manual-con-molienda-ajustable",
+    dropiId: 2147438,
+    nombre: "Molino de café manual con molienda ajustable",
+    resumen: "Elige la molienda justa para cada método.",
+    descripcion:
+      "Molino manual con selector de más de 18 ajustes, de fino a grueso, para adaptarlo a espresso, filtrado o prensa francesa. La manivela es extraíble y no usa pilas ni cables, así que es más silencioso que un molino eléctrico y fácil de llevar.",
+    precio: 43900,
+    beneficios: [
+      "Más de 18 ajustes de molienda",
+      "Manivela extraíble",
+      "Silencioso",
+      "No usa pilas ni cables",
+    ],
+    incluye: ["1 molino de café manual"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/molino-de-cafe-manual-con-molienda-ajustable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2147438/1778269054Captura%20de%20pantalla%202026-04-30%20154127.png"],
+  },
+  {
+    // Dropi: $19.000
+    slug: "termo-de-500-ml-con-3-tazas-en-caja-de-regalo",
+    dropiId: 2150292,
+    nombre: "Termo de 500 ml con 3 tazas en caja de regalo",
+    resumen: "Para llevar café caliente y compartirlo.",
+    descripcion:
+      "Set de termo de 500 ml en acero inoxidable con tres tapas que se usan como tazas. Según el proveedor conserva la temperatura hasta por 12 horas. Es liviano, no gotea y su presentación lo hace un buen regalo.",
+    precio: 34900,
+    beneficios: [
+      "3 tazas incluidas",
+      "Acero inoxidable",
+      "Capacidad de 500 ml",
+      "Listo para regalar",
+    ],
+    incluye: ["1 termo de 500 ml", "3 tazas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/termo-de-500-ml-con-3-tazas-en-caja-de-regalo.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2150292/1778693610D_NQ_NP_653833-MLA94037795826_102025-F.jpg"],
+  },
+  {
+    // Dropi: $21.000
+    slug: "espumador-de-leche-electrico-con-base",
+    dropiId: 2153706,
+    nombre: "Espumador de leche eléctrico con base",
+    resumen: "Espuma cremosa para capuchinos en casa.",
+    descripcion:
+      "Espumador de mano con cabezal de acero inoxidable y base metálica para guardarlo de pie. Funciona con baterías, es liviano y silencioso, y hace espuma para capuchino, latte o chocolate en pocos segundos.",
+    precio: 37900,
+    beneficios: [
+      "Cabezal de acero inoxidable",
+      "Incluye base",
+      "Liviano y silencioso",
+      "Se limpia en agua corriente",
+    ],
+    incluye: ["1 espumador de leche", "1 base"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/espumador-de-leche-electrico-con-base.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2153706/177915368619915fd43fe-electrohogarcyc-nli999n43n-uy9995asixb.jpeg"],
+  },
+  {
+    // Dropi: $120.000
+    slug: "cafetera-electrica-onoff-de-12-tazas",
+    dropiId: 2157308,
+    nombre: "Cafetera eléctrica Onoff de 12 tazas",
+    resumen: "Café para toda la familia con una sola preparación.",
+    descripcion:
+      "Cafetera de goteo Onoff de 1,2 litros con jarra de vidrio, filtro lavable y medidor de agua. Tiene interruptor con indicador de luz y apagado automático. No la enciendas sin agua ni dejes la jarra vacía sobre la base caliente.",
+    precio: 216900,
+    beneficios: [
+      "Rinde hasta 12 tazas",
+      "Filtro lavable",
+      "Apagado automático",
+      "Medidor de nivel de agua",
+    ],
+    incluye: ["1 cafetera eléctrica", "1 jarra de vidrio", "1 filtro lavable"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/cafetera-electrica-onoff-de-12-tazas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2157308/1779476552onnn.PNG"],
+  },
+  {
+    // Dropi: $10.000
+    slug: "soporte-de-6-ganchos-para-colgar-tazas",
+    dropiId: 2161850,
+    nombre: "Soporte de 6 ganchos para colgar tazas",
+    resumen: "Cuelga tus mugs bajo el gabinete, sin taladrar.",
+    descripcion:
+      "Barra con ganchos que se encaja en la repisa del gabinete para colgar tazas, cucharas o utensilios y liberar espacio. No necesita tornillos ni perforaciones. Mide aproximadamente 26,5 cm de largo.",
+    precio: 34900,
+    beneficios: [
+      "Instalación sin perforar",
+      "6 ganchos",
+      "Libera espacio en el mesón",
+      "Para tazas y utensilios",
+    ],
+    incluye: ["1 soporte con ganchos"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/soporte-de-6-ganchos-para-colgar-tazas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2161850/1779983192WhatsApp%20Image%202026-05-27%20at%206.09.33%20PM%20(1).jpeg"],
+  },
+  {
+    // Dropi: $24.900
+    slug: "molinillo-de-cafe-manual-con-frasco-de-vidrio",
+    dropiId: 2245260,
+    nombre: "Molinillo de café manual con frasco de vidrio",
+    resumen: "Aroma de café recién molido cada mañana.",
+    descripcion:
+      "Molinillo manual con muelas de cerámica, que se mantienen frías al moler y cuidan el sabor del grano. Ajusta la molienda desde gruesa para filtrado hasta fina para espresso. El frasco de vidrio recibe el café molido.",
+    precio: 44900,
+    beneficios: [
+      "Muelas de cerámica",
+      "Molienda ajustable",
+      "Frasco de vidrio",
+      "Sirve también para especias",
+    ],
+    incluye: ["1 molinillo manual con frasco"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/molinillo-de-cafe-manual-con-frasco-de-vidrio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2245260/5990db8f-e3b7-4877-9650-91e1d1509005.jpg"],
+  },
+  {
+    // Dropi: $49.900
+    slug: "cafetera-de-goteo-manual-con-jarra-de-vidrio",
+    dropiId: 2252953,
+    nombre: "Cafetera de goteo manual con jarra de vidrio",
+    resumen: "El ritual del café filtrado, a tu ritmo.",
+    descripcion:
+      "Set para café filtrado con jarra de vidrio resistente al calor, cono con soporte de madera y filtro. Viertes el agua poco a poco y controlas la intensidad de cada taza. También luce muy bien en la mesa.",
+    precio: 89900,
+    beneficios: [
+      "Vidrio resistente al calor",
+      "Soporte de madera",
+      "Filtro tipo cono",
+      "Control total de la extracción",
+    ],
+    incluye: ["1 jarra de vidrio", "1 cono con soporte", "1 filtro"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/cafetera-de-goteo-manual-con-jarra-de-vidrio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2252953/36e3cad8-fbfe-4168-bb68-91943c77006a.webp"],
+  },
+  {
+    // Dropi: $13.000
+    slug: "batidor-espumador-recargable-con-2-cabezales",
+    dropiId: 2286260,
+    nombre: "Batidor espumador recargable con 2 cabezales",
+    resumen: "Capuchinos, chocolates y batidos con espuma.",
+    descripcion:
+      "Batidor eléctrico recargable por USB con velocidades ajustables y dos cabezales de acero inoxidable: uno para espumar leche y otro para batir. Compacto, liviano y sin gasto en pilas.",
+    precio: 34900,
+    beneficios: [
+      "Recargable por USB",
+      "Velocidades ajustables",
+      "2 cabezales",
+      "No usa pilas",
+    ],
+    incluye: ["1 batidor espumador", "2 cabezales", "1 cable USB"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/batidor-espumador-recargable-con-2-cabezales.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2286260/540748cb-5a23-4c0b-8eec-09e170f9341e.jpeg"],
+  },
+  {
+    // Dropi: $95.000
+    slug: "cafetera-hervidora-home-elements-2-en-1-de-1-8-l",
+    dropiId: 2305447,
+    nombre: "Cafetera hervidora Home Elements 2 en 1 de 1,8 L",
+    resumen: "Hierve agua y prepara café en la misma jarra.",
+    descripcion:
+      "Jarra eléctrica Home Elements de 1,8 litros que funciona como hervidor y como cafetera. Tiene pico vertedor con filtro, tapa con cierre de seguridad y botón automático de encendido y apagado.",
+    precio: 171900,
+    beneficios: [
+      "Capacidad de 1,8 litros",
+      "Pico con filtro",
+      "Tapa con cierre de seguridad",
+      "Encendido y apagado automático",
+    ],
+    incluye: ["1 cafetera hervidora 2 en 1"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/cafetera-hervidora-home-elements-2-en-1-de-1-8-l.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2305447/a6d9fe21-a704-4eb9-8670-6f378f59cbe6.webp"],
+  },
+  {
+    // Dropi: $32.900
+    slug: "molinillo-de-cafe-portatil-con-manija-de-madera",
+    dropiId: 2309315,
+    nombre: "Molinillo de café portátil con manija de madera",
+    resumen: "Muele fresco en casa, la oficina o de camping.",
+    descripcion:
+      "Molinillo manual con núcleo de cerámica y selector de grosor, para pasar de una molienda fina para espresso a una gruesa para prensa francesa. Cuerpo metálico compacto, silencioso y sin pilas.",
+    precio: 59900,
+    beneficios: [
+      "Núcleo de cerámica",
+      "Grosor ajustable",
+      "Compacto para viajar",
+      "No usa pilas",
+    ],
+    incluye: ["1 molinillo manual portátil"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/molinillo-de-cafe-portatil-con-manija-de-madera.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2309315/6a51444f-a612-4bf4-be99-f189af479b8f.png"],
+  },
+  {
+    // Dropi: $41.000
+    slug: "jarra-cuello-de-cisne-de-600-ml-para-cafe-filtrado",
+    dropiId: 2322316,
+    nombre: "Jarra cuello de cisne de 600 ml para café filtrado",
+    resumen: "Vierte el agua con precisión en tu V60 o Chemex.",
+    descripcion:
+      "Jarra de acero inoxidable de 600 ml con boquilla fina y alargada que controla el flujo del agua. Logra un vertido suave y parejo para V60, Chemex y otros métodos de goteo. Mide unos 13,5 cm de alto.",
+    precio: 73900,
+    beneficios: [
+      "Vertido preciso",
+      "Acero inoxidable",
+      "Capacidad de 600 ml",
+      "Ideal para métodos filtrados",
+    ],
+    incluye: ["1 jarra cuello de cisne"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/jarra-cuello-de-cisne-de-600-ml-para-cafe-filtrado.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2322316/957d1339-84fc-41dd-8eac-6f50b9f206b7.png"],
+  },
+  {
+    // Dropi: $39.600
+    slug: "proteina-hyper-elite-max-de-2-libras",
+    dropiId: 963016,
+    nombre: "Proteína Hyper Elite Max de 2 libras",
+    resumen: "Mezcla en polvo con avena, proteína de suero y albúmina, sabor vainilla.",
+    descripcion:
+      "Alimento en polvo a base de avena con proteína de suero y albúmina de huevo, de alto aporte calórico. Cada porción de 210 g aporta 56 g de proteína y 800 calorías; el proveedor indica que también trae 3,5 g de creatina monohidratada, vitaminas y minerales. Se disuelve en 400 ml de agua y se puede repartir en dos o tres batidos al día. Contiene edulcorantes. Es un alimento, no un medicamento, y no reemplaza una alimentación balanceada.",
+    precio: 71900,
+    beneficios: [
+      "56 g de proteína por porción",
+      "Sabor vainilla",
+      "Contenido neto de 908 g",
+      "Registro sanitario INVIMA vigente",
+    ],
+    incluye: ["1 bolsa de 908 g (2 libras)"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "RSA-0009856-2020",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/proteina-hyper-elite-max-de-2-libras.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/963016/1781643260HYPER%202LB.png"],
+  },
+  {
+    // Dropi: $93.000
+    slug: "proteina-hyper-elite-max-de-6-libras",
+    dropiId: 963157,
+    nombre: "Proteína Hyper Elite Max de 6 libras",
+    resumen: "La presentación grande de la mezcla con avena, suero y albúmina.",
+    descripcion:
+      "Alimento en polvo a base de avena con proteína de suero y albúmina de huevo, sabor vainilla. Cada porción de 210 g aporta 56 g de proteína y 800 calorías; el proveedor indica que también trae 3,5 g de creatina monohidratada, vitaminas y minerales. Se disuelve en 400 ml de agua y se puede dividir en dos o tres batidos. La foto es de referencia: recibes la presentación de 6 libras. Contiene edulcorantes. Es un alimento, no un medicamento.",
+    precio: 167900,
+    beneficios: [
+      "56 g de proteína por porción",
+      "Presentación grande de 6 libras",
+      "Sabor vainilla",
+      "Registro sanitario INVIMA vigente",
+    ],
+    incluye: ["1 empaque de 6 libras"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "RSA-0009856-2020",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/proteina-hyper-elite-max-de-6-libras.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/963157/2bcc8280-ca9d-4af4-ace6-b9c5807e26cd.png"],
+  },
+  {
+    // Dropi: $73.195
+    slug: "proteina-iso-hidrolizada-elite-max-de-1-libra",
+    dropiId: 962676,
+    nombre: "Proteína Iso Hidrolizada Elite Max de 1 libra",
+    resumen: "Proteína de suero hidrolizada y aislada, sabor vainilla.",
+    descripcion:
+      "Alimento en polvo con proteína de suero aislada e hidrolizada. Cada porción de 35 g aporta 25 g de proteína y 110 calorías, sin azúcares adicionados. Disuelve una medida en 300 ml de agua y mezcla bien; con hielo queda más cremosa. Contiene edulcorantes. Es un alimento, no un medicamento, y no reemplaza una alimentación balanceada.",
+    precio: 131900,
+    beneficios: [
+      "25 g de proteína por porción",
+      "Sin azúcares adicionados",
+      "Rinde 13 porciones aproximadamente",
+      "Registro sanitario INVIMA vigente",
+    ],
+    incluye: ["1 bolsa de 454 g con cuchara dosificadora"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "RSA-0025708-2023",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/proteina-iso-hidrolizada-elite-max-de-1-libra.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/962676/0bd79721-9ea7-43ef-8dd4-4eaef241bc4c.png"],
+  },
+  {
+    // Dropi: $215.940
+    slug: "proteina-iso-hidrolizada-elite-max-de-3-libras",
+    dropiId: 962712,
+    nombre: "Proteína Iso Hidrolizada Elite Max de 3 libras",
+    resumen: "Proteína de suero hidrolizada en tarro grande, sabor vainilla.",
+    descripcion:
+      "Alimento en polvo con proteína de suero aislada e hidrolizada en presentación de 3 libras. Cada porción de 35 g aporta 25 g de proteína y 110 calorías, sin azúcares adicionados. Disuelve una medida en 300 ml de agua y mezcla bien. Contiene edulcorantes. Es un alimento, no un medicamento, y no reemplaza una alimentación balanceada.",
+    precio: 388900,
+    beneficios: [
+      "25 g de proteína por porción",
+      "Sin azúcares adicionados",
+      "Rinde para más de un mes a una porción diaria",
+      "Registro sanitario INVIMA vigente",
+    ],
+    incluye: ["1 tarro de 3 libras"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "RSA-0025708-2023",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/proteina-iso-hidrolizada-elite-max-de-3-libras.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/962712/175044653913.png"],
+  },
+  {
+    // Dropi: $138.000
+    slug: "proteina-clean-elite-max-sin-sabor-de-908-g",
+    dropiId: 982485,
+    nombre: "Proteína Clean Elite Max sin sabor de 908 g",
+    resumen: "Proteína de suero sin sabor ni edulcorantes para tus recetas.",
+    descripcion:
+      "Alimento en polvo con proteína de suero aislada, sin sabores ni edulcorantes adicionados, por eso se puede mezclar con batidos, avena, pancakes o bebidas sin cambiarles el gusto. Cada porción de 30 g aporta cerca de 25 g de proteína y 118 calorías. Rinde unas 30 porciones. Es un alimento, no un medicamento, y no reemplaza una alimentación balanceada.",
+    precio: 248900,
+    beneficios: [
+      "Sin sabor ni edulcorantes",
+      "Unos 25 g de proteína por porción",
+      "Rinde 30 porciones aproximadamente",
+      "Registro sanitario INVIMA vigente",
+    ],
+    incluye: ["1 bolsa de 908 g"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "RSA-0025708-2023",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/proteina-clean-elite-max-sin-sabor-de-908-g.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/982485/b0bd7de3-3c42-4aa8-85e7-7ffcc44fb319.png"],
+  },
+  {
+    // Dropi: $60.000
+    slug: "proteina-whey-complex-elite-max-de-454-g",
+    dropiId: 2292601,
+    nombre: "Proteína Whey Complex Elite Max de 454 g",
+    resumen: "Proteína de suero y de levadura con sabor a vainilla.",
+    descripcion:
+      "Alimento en polvo con proteína de suero aislada y proteína de levadura fermentada. Cada porción de 30 g aporta 25 g de proteína y 115 calorías, sin azúcares añadidos y endulzada con estevia. Se disuelve en 300 ml de agua y también se puede agregar a bebidas o recetas. Contiene edulcorantes. Es un alimento, no un medicamento, y no reemplaza una alimentación balanceada.",
+    precio: 108900,
+    beneficios: [
+      "25 g de proteína por porción",
+      "Sin azúcares añadidos",
+      "Rinde 15 porciones aproximadamente",
+      "Registro sanitario INVIMA vigente",
+    ],
+    incluye: ["1 bolsa de 454 g con cuchara dosificadora"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "RSA-0025708-2023",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/proteina-whey-complex-elite-max-de-454-g.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2292601/7b46475d-b207-4c31-9d75-67848393b1dd.png"],
+  },
+  {
+    // Dropi: $22.000
+    slug: "correa-de-estiramiento-para-yoga-y-piernas",
+    dropiId: 985123,
+    nombre: "Correa de estiramiento para yoga y piernas",
+    resumen: "Estira piernas y pantorrillas con apoyo y control.",
+    descripcion:
+      "Correa de poliéster y algodón de alta resistencia con soporte para el pie, pensada para estiramientos en yoga, pilates, danza y gimnasia. Te ayuda a mantener la postura y regular la intensidad a tu ritmo. Se dobla y se guarda en su bolsa.",
+    precio: 39900,
+    beneficios: [
+      "Soporte acolchado para el pie",
+      "Material resistente",
+      "Para yoga, pilates y danza",
+      "Fácil de guardar",
+    ],
+    incluye: ["1 correa de estiramiento", "1 bolsa"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/correa-de-estiramiento-para-yoga-y-piernas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/985123/1721233635Dise%C3%B1o%20sin%20t%C3%ADtulo%20-%202024-06-22T101254.608.png"],
+  },
+  {
+    // Dropi: $29.000
+    slug: "tapete-de-yoga-y-pilates-en-nbr",
+    dropiId: 1917317,
+    nombre: "Tapete de yoga y pilates en NBR",
+    resumen: "Una superficie cómoda para entrenar en casa.",
+    descripcion:
+      "Tapete en espuma NBR acolchada y antideslizante para yoga, pilates, estiramientos y ejercicios de piso. Es liviano, se enrolla y se lleva fácil al parque o al gimnasio. El color se envía según disponibilidad.",
+    precio: 52900,
+    beneficios: [
+      "Espuma acolchada",
+      "Superficie antideslizante",
+      "Liviano y enrollable",
+      "Para casa o gimnasio",
+    ],
+    incluye: ["1 tapete de ejercicio"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/tapete-de-yoga-y-pilates-en-nbr.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1917317/1757020674D_NQ_NP_2X_719115-MCO91455483857.png"],
+  },
+  {
+    // Dropi: $27.000
+    slug: "hamaca-para-yoga-aereo-con-anclaje-de-puerta",
+    dropiId: 2133354,
+    nombre: "Hamaca para yoga aéreo con anclaje de puerta",
+    resumen: "Estira espalda y piernas sin perforar el techo.",
+    descripcion:
+      "Hamaca de tela resistente con correas ajustables que se asegura en el marco de una puerta con anclajes acolchados. Sirve para estiramientos, flexibilidad e inversiones asistidas. Revisa siempre que la puerta esté firme y empieza con movimientos suaves; si eres principiante, hazlo con acompañamiento.",
+    precio: 48900,
+    beneficios: [
+      "Se instala sin taladrar",
+      "Altura ajustable",
+      "Tela suave y resistente",
+      "Se guarda en poco espacio",
+    ],
+    incluye: ["1 hamaca con correas", "Anclajes para puerta"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/hamaca-para-yoga-aereo-con-anclaje-de-puerta.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2133354/1776709987descarga%20-%202026-04-20T133038.772.jpg"],
+  },
+  {
+    // Dropi: $12.900
+    slug: "medias-antideslizantes-para-yoga-y-pilates",
+    dropiId: 2168993,
+    nombre: "Medias antideslizantes para yoga y pilates",
+    resumen: "Agarre firme en cada postura, sin resbalones.",
+    descripcion:
+      "Medias de algodón con puntos de silicona en la planta y correas cruzadas sobre el empeine para que no se muevan. Dan estabilidad en yoga, pilates, barre, ballet y danza, y evitan el contacto directo con el piso. El color se envía según disponibilidad.",
+    precio: 34900,
+    beneficios: [
+      "Puntos de silicona en la planta",
+      "Correas cruzadas",
+      "Algodón transpirable",
+      "Para yoga, pilates y danza",
+    ],
+    incluye: ["1 par de medias"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/medias-antideslizantes-para-yoga-y-pilates.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2168993/1780582695Media%20antideslizantes%20para%20yoga%20y%20pilates%2014.JPG"],
+  },
+  {
+    // Dropi: $90.000
+    slug: "set-de-mancuernas-ajustables-de-20-kg",
+    dropiId: 2195405,
+    nombre: "Set de mancuernas ajustables de 20 kg",
+    resumen: "Cambia el peso agregando o quitando discos.",
+    descripcion:
+      "Mancuernas con sistema de rosca y discos intercambiables para subir o bajar la carga según el ejercicio. El set trae discos de 1,25, 1,5 y 2 kg, cuatro seguros y un extensor para unir las dos barras y entrenar como barra larga.",
+    precio: 162900,
+    beneficios: [
+      "20 kg en total",
+      "Discos intercambiables",
+      "Extensor para armar barra",
+      "Un solo set para todo el cuerpo",
+    ],
+    incluye: ["2 barras cortas", "12 discos", "4 seguros", "1 extensor de barra"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/set-de-mancuernas-ajustables-de-20-kg.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2195405/1783524185WhatsApp%20Image%202026-07-08%20at%2010.21.15%20AM.jpeg"],
+  },
+  {
+    // Dropi: $35.000
+    slug: "rueda-abdominal-doble-con-mangos",
+    dropiId: 2217742,
+    nombre: "Rueda abdominal doble con mangos",
+    resumen: "Trabaja abdomen, brazos y espalda en poco espacio.",
+    descripcion:
+      "Rueda doble con buen agarre al piso y mangos antideslizantes para hacer el ejercicio clásico de rodillo. La rueda ancha da más estabilidad, así que sirve tanto si estás empezando como si ya tienes práctica. Mide unos 25 cm de ancho.",
+    precio: 63900,
+    beneficios: [
+      "Rueda doble más estable",
+      "Mangos antideslizantes",
+      "Ocupa muy poco espacio",
+      "Para principiantes y avanzados",
+    ],
+    incluye: ["1 rueda abdominal con mangos"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/rueda-abdominal-doble-con-mangos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2217742/52551cca-1dc6-4a44-a599-86e220ffd7b1.jpeg"],
+  },
+  {
+    // Dropi: $28.900
+    slug: "barra-de-dominadas-ajustable-para-puerta",
+    dropiId: 2263591,
+    nombre: "Barra de dominadas ajustable para puerta",
+    resumen: "Dominadas y ejercicios de espalda en casa.",
+    descripcion:
+      "Barra de acero que se ajusta entre 62 cm y 1 m para fijarla en el marco de la puerta. Tiene agarres de espuma y soporta hasta 120 kg según el fabricante. Antes de cada uso, verifica que esté bien apretada y nivelada.",
+    precio: 52900,
+    beneficios: [
+      "Se ajusta de 62 cm a 1 m",
+      "Soporta hasta 120 kg",
+      "Agarres de espuma",
+      "Incluye kit de montaje",
+    ],
+    incluye: ["1 barra ajustable", "1 kit de montaje"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/barra-de-dominadas-ajustable-para-puerta.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2263591/128a2699-dc82-45f2-bd9c-5994c01267e1.jpg"],
+  },
+  {
+    // Dropi: $45.000
+    slug: "colchoneta-de-yoga-de-183-x-61-cm",
+    dropiId: 2264776,
+    nombre: "Colchoneta de yoga de 183 x 61 cm",
+    resumen: "Amortiguación y agarre para yoga, pilates y piso.",
+    descripcion:
+      "Tapete de 183 x 61 cm y 0,8 cm de grosor que amortigua rodillas y espalda durante los ejercicios de piso. Es antideslizante, liviano y trae correa para cargarlo. El color se envía según disponibilidad.",
+    precio: 81900,
+    beneficios: [
+      "Grosor de 0,8 cm",
+      "Mide 183 x 61 cm",
+      "Antideslizante",
+      "Con correa de transporte",
+    ],
+    incluye: ["1 colchoneta", "1 correa"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/colchoneta-de-yoga-de-183-x-61-cm.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2264776/1502545e-ee1d-4949-bf5e-16e9c7ca1e96.png"],
+  },
+  {
+    // Dropi: $47.900
+    slug: "pesa-rusa-ajustable-de-10-kg",
+    dropiId: 655496,
+    nombre: "Pesa rusa ajustable de 10 kg",
+    resumen: "De mancuerna a pesa rusa, con discos intercambiables.",
+    descripcion:
+      "Kit de pesa rusa ajustable con mango, barra, seguro y 4 discos de 2,5 kg en PVC. Agrega o quita discos según el ejercicio y progresa a tu ritmo en sentadillas, balanceos y trabajo de brazos.",
+    precio: 86900,
+    beneficios: [
+      "Peso ajustable hasta 10 kg",
+      "4 discos de 2,5 kg",
+      "Mango ancho",
+      "Se desarma para guardarla",
+    ],
+    incluye: ["1 mango", "1 barra", "1 seguro", "4 discos de 2,5 kg"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/pesa-rusa-ajustable-de-10-kg.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/655496/1771271433FONDO%20BLANCO%20JOHA.png"],
+  },
+  {
+    // Dropi: $43.900
+    slug: "tabla-de-flexiones-plegable-con-guia-de-colores",
+    dropiId: 1896908,
+    nombre: "Tabla de flexiones plegable con guía de colores",
+    resumen: "Cada color te muestra qué músculos estás trabajando.",
+    descripcion:
+      "Tabla multifunción con posiciones marcadas por color para enfocar pecho, hombros, espalda o brazos en cada flexión. Los mangos son antideslizantes y reparten mejor el peso de las muñecas. Se pliega para guardarla.",
+    precio: 79900,
+    beneficios: [
+      "Guía por colores",
+      "Mangos antideslizantes",
+      "Plegable",
+      "Varias posiciones de agarre",
+    ],
+    incluye: ["1 tabla de flexiones", "2 mangos"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/tabla-de-flexiones-plegable-con-guia-de-colores.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1896908/175492288394ad11ed-42b2-44b8-8666-b328d0852c0f.jpg"],
+  },
+  {
+    // Dropi: $115.000
+    slug: "kit-de-mancuernas-de-6-kg-con-maletin",
+    dropiId: 2140890,
+    nombre: "Kit de mancuernas de 6 kg con maletín",
+    resumen: "Tres pares de pesas listos para entrenar y guardar.",
+    descripcion:
+      "Set de mancuernas de hierro recubiertas en caucho con tres pares de distinto peso para tonificar, calentar o progresar poco a poco. Todo va en un maletín para guardarlo sin reguero.",
+    precio: 207900,
+    beneficios: [
+      "3 pares de distinto peso",
+      "Recubiertas en caucho",
+      "Maletín de almacenamiento",
+      "Compacto",
+    ],
+    incluye: ["2 mancuernas de 0,5 kg", "2 de 1 kg", "2 de 1,5 kg", "1 maletín"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/kit-de-mancuernas-de-6-kg-con-maletin.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2140890/1777431119Gemini_Generated_Image_cj44rlcj44rlcj44.png"],
+  },
+  {
+    // Dropi: $15.000
+    slug: "banda-de-ejercicio-con-pedales-y-barra",
+    dropiId: 2329029,
+    nombre: "Banda de ejercicio con pedales y barra",
+    resumen: "Entrena piernas, brazos y abdomen sentado o acostado.",
+    descripcion:
+      "Banda elástica con barra de agarre acolchada y dos pedales con correas para apoyar los pies. Permite hacer movimientos de resistencia en casa y se guarda en cualquier cajón. No incluye tapete.",
+    precio: 34900,
+    beneficios: [
+      "Barra con agarre acolchado",
+      "Pedales con correas",
+      "Resistencia elástica",
+      "Compacta y liviana",
+    ],
+    incluye: ["1 banda con barra y pedales"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/banda-de-ejercicio-con-pedales-y-barra.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2329029/40a31c93-783a-40ef-9936-3a492a1299ef.png"],
+  },
+  {
+    // Dropi: $168.000
+    slug: "maquina-ab-tomic-para-abdomen",
+    dropiId: 1827454,
+    nombre: "Máquina AB Tomic para abdomen",
+    resumen: "Rutinas cortas de abdomen con rebote asistido.",
+    descripcion:
+      "Equipo para trabajar abdomen alto, bajo y oblicuos con sistema de rebote asistido y 3 niveles de resistencia que se cambian con un botón. También permite ejercicios de brazos y piernas. Los resultados dependen de tu constancia y alimentación.",
+    precio: 302900,
+    beneficios: [
+      "3 niveles de resistencia",
+      "Rebote asistido",
+      "Cambio de nivel con un botón",
+      "Varios ejercicios en un equipo",
+    ],
+    incluye: ["1 máquina AB Tomic"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/maquina-ab-tomic-para-abdomen.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1827454/1747930463ab%20tomic%20(2).png"],
+  },
+  {
+    // Dropi: $64.990
+    slug: "colchoneta-deportiva-negra-de-1-cm-de-grosor",
+    dropiId: 1966752,
+    nombre: "Colchoneta deportiva negra de 1 cm de grosor",
+    resumen: "Más acolchada, con estuche para llevarla.",
+    descripcion:
+      "Colchoneta de 180 x 60 cm y 1 cm de grosor, con superficie texturizada que evita deslizamientos. Es impermeable, resiste el sudor y se limpia con un paño. Incluye estuche con correa para cargarla.",
+    precio: 117900,
+    beneficios: [
+      "1 cm de grosor",
+      "Superficie texturizada",
+      "Impermeable y fácil de limpiar",
+      "Incluye estuche",
+    ],
+    incluye: ["1 colchoneta de 180 x 60 cm", "1 estuche"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/colchoneta-deportiva-negra-de-1-cm-de-grosor.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1966752/176141058801.%20Portada%201.jpg"],
+  },
+  {
+    // Dropi: $19.990
+    slug: "bandas-elasticas-en-tela-x3-resistencias",
+    dropiId: 746648,
+    nombre: "Bandas elásticas en tela x3 resistencias",
+    resumen: "Para glúteos y piernas, sin enrollarse.",
+    descripcion:
+      "Set de 3 bandas de tela de 76 x 8 cm con distinta resistencia: baja (15 a 25 lb), media (25 a 35 lb) y alta (40 a 50 lb). Son cómodas sobre la piel o la ropa y no se enrollan al hacer sentadillas o puentes. Trae bolsa para guardarlas.",
+    precio: 36900,
+    beneficios: [
+      "3 niveles de resistencia",
+      "Tela cómoda de 8 cm de ancho",
+      "No se enrollan",
+      "Incluye bolsa",
+    ],
+    incluye: ["3 bandas de tela", "1 bolsa"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/bandas-elasticas-en-tela-x3-resistencias.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/746648/1712163385amatec_bandas_elasticas_de_resistencia_1.jpg"],
+  },
+  {
+    // Dropi: $70.000
+    slug: "rodillo-abdominal-con-rebote-y-apoyo-para-codos",
+    dropiId: 916352,
+    nombre: "Rodillo abdominal con rebote y apoyo para codos",
+    resumen: "Apoya los codos y controla mejor el movimiento.",
+    descripcion:
+      "Rueda abdominal ancha con rebote automático y soportes acolchados para los codos, que reparten mejor el esfuerzo que una rueda tradicional. Incluye contador en pantalla para llevar el registro de tu entrenamiento.",
+    precio: 126900,
+    beneficios: [
+      "Rebote automático",
+      "Apoyo para codos",
+      "Rueda ancha antideslizante",
+      "Contador en pantalla",
+    ],
+    incluye: ["1 rodillo abdominal", "1 tapete para rodillas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/rodillo-abdominal-con-rebote-y-apoyo-para-codos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/916352/1718470238Tech%20toyz%20ld%20-%202024-06-15T112728.585.jpg"],
+  },
+  {
+    // Dropi: $42.800
+    slug: "colchoneta-wonder-fitness-de-173-x-61-cm",
+    dropiId: 2183407,
+    nombre: "Colchoneta Wonder Fitness de 173 x 61 cm",
+    resumen: "Para yoga y estiramientos, con tula de transporte.",
+    descripcion:
+      "Colchoneta en PVC de 173 x 61 cm y 5 mm de espesor, antideslizante y resistente al agua. Se enrolla con facilidad e incluye tula para llevarla al gimnasio o al parque.",
+    precio: 77900,
+    beneficios: [
+      "PVC resistente de 5 mm",
+      "Antideslizante",
+      "Resistente al agua",
+      "Incluye tula",
+    ],
+    incluye: ["1 colchoneta", "1 tula de transporte"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/colchoneta-wonder-fitness-de-173-x-61-cm.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2183407/1782164742COLCHON1.jpg"],
+  },
+  {
+    // Dropi: $7.000
+    slug: "kit-de-5-bandas-elasticas-cerradas",
+    dropiId: 2183759,
+    nombre: "Kit de 5 bandas elásticas cerradas",
+    resumen: "Cinco intensidades para avanzar a tu ritmo.",
+    descripcion:
+      "Juego de 5 bandas cerradas con resistencia progresiva identificada por color, de muy suave a muy fuerte. Sirven para activar glúteos, piernas, hombros y brazos en casa, en el gimnasio o de viaje.",
+    precio: 34900,
+    beneficios: [
+      "5 niveles de resistencia",
+      "Identificadas por color",
+      "Livianas para viajar",
+      "Para todo el cuerpo",
+    ],
+    incluye: ["5 bandas elásticas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/kit-de-5-bandas-elasticas-cerradas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2183759/17822279961703859749Bandas%20belt2.webp"],
+  },
+  {
+    // Dropi: $12.000
+    slug: "tobillera-deportiva-con-correa-ajustable",
+    dropiId: 2184717,
+    nombre: "Tobillera deportiva con correa ajustable",
+    resumen: "Soporte cómodo para entrenar y caminar.",
+    descripcion:
+      "Tobillera en tejido elástico transpirable con correas cruzadas de velcro para ajustar la compresión. Es talla única, unisex y sirve para el pie izquierdo o derecho. Es un accesorio deportivo: si tienes una lesión, consulta a tu médico.",
+    precio: 34900,
+    beneficios: [
+      "Compresión ajustable",
+      "Tejido transpirable",
+      "Talla única unisex",
+      "Para pie izquierdo o derecho",
+    ],
+    incluye: ["1 tobillera"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/tobillera-deportiva-con-correa-ajustable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2184717/1782320941tobillera%203.png"],
+  },
+  {
+    // Dropi: $66.916
+    slug: "botilito-metalico-plivi-de-660-ml",
+    dropiId: 2154899,
+    nombre: "Botilito metálico Plivi de 660 ml",
+    resumen: "Agua fría durante horas de entrenamiento.",
+    descripcion:
+      "Botilito en acero inoxidable con doble pared al vacío. Mantiene las bebidas frías entre 8 y 10 horas y calientes entre 3 y 4 horas, según el proveedor. Tiene tapa de rosca con asa y mide 24 cm de alto por 6,8 cm de diámetro. El color se envía según disponibilidad.",
+    precio: 120900,
+    beneficios: [
+      "Doble pared al vacío",
+      "Acero inoxidable",
+      "Capacidad de 660 ml",
+      "Tapa con asa",
+    ],
+    incluye: ["1 botilito metálico en caja"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: ["/productos/botilito-metalico-plivi-de-660-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2154899/1779295510MU-433-2.jpg"],
+  },
+  {
+    // Dropi: $46.900
+    slug: "aro-de-luz-de-26-cm-con-tripode-de-2-metros",
+    dropiId: 1475489,
+    nombre: "Aro de luz de 26 cm con trípode de 2 metros",
+    resumen: "Videos y fotos con buena luz en cualquier espacio.",
+    descripcion:
+      "Aro de luz blanca de 26 cm de diámetro con control de intensidad y de temperatura de color. El trípode llega hasta 2 metros y trae soporte para el celular. Ideal para transmisiones, maquillaje, fotos de producto o clases en línea.",
+    precio: 84900,
+    beneficios: [
+      "Aro de 26 cm",
+      "Trípode de hasta 2 m",
+      "Intensidad y tono regulables",
+      "Incluye soporte para celular",
+    ],
+    incluye: ["1 aro de luz", "1 trípode", "1 soporte para celular"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/aro-de-luz-de-26-cm-con-tripode-de-2-metros.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1475489/1732286375D_925514-MCO45016227190_022021-F.jpg"],
+  },
+  {
+    // Dropi: $55.000
+    slug: "power-bank-de-10-000-mah-con-carga-rapida-de-22-5-w",
+    dropiId: 1724433,
+    nombre: "Power bank de 10.000 mAh con carga rápida de 22,5 W",
+    resumen: "Batería extra con pantalla y cables integrados.",
+    descripcion:
+      "Batería portátil de 10.000 mAh con carga rápida de hasta 22,5 W y salidas USB, USB-C, Lightning y Micro USB para conectar varios equipos a la vez. La pantalla muestra el porcentaje restante y cuenta con protección contra sobrecarga y cortocircuito.",
+    precio: 99900,
+    beneficios: [
+      "10.000 mAh",
+      "Carga rápida de hasta 22,5 W",
+      "Pantalla con porcentaje",
+      "Varios equipos a la vez",
+    ],
+    incluye: ["1 power bank"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/power-bank-de-10-000-mah-con-carga-rapida-de-22-5-w.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1724433/1744669076Photoroom_002_20250312_104043.png"],
+  },
+  {
+    // Dropi: $50.000
+    slug: "audifonos-bluetooth-f50-tipo-clip",
+    dropiId: 1934652,
+    nombre: "Audífonos Bluetooth F50 tipo clip",
+    resumen: "Escucha tu música sin tapar el oído.",
+    descripcion:
+      "Audífonos de diseño abierto que se sujetan como un clip y dejan oír el entorno, útiles para montar bicicleta, correr o trabajar. Ofrecen de 4 a 5 horas por carga y hasta 24 horas con el estuche, micrófono para llamadas y controles táctiles. Carga tipo C y compatibles con iOS y Android.",
+    precio: 90900,
+    beneficios: [
+      "Diseño abierto tipo clip",
+      "Hasta 24 horas con estuche",
+      "Controles táctiles",
+      "Resistentes al sudor",
+    ],
+    incluye: ["2 audífonos", "1 estuche de carga"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/audifonos-bluetooth-f50-tipo-clip.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1934652/1758580144ddf03984-d878-4762-aa09-aaface4b2f3b.jpg"],
+  },
+  {
+    // Dropi: $48.000
+    slug: "aro-de-luz-rectangular-ym200-con-agarre",
+    dropiId: 2110925,
+    nombre: "Aro de luz rectangular YM200 con agarre",
+    resumen: "Luz portátil para grabar con el celular en la mano.",
+    descripcion:
+      "Luz LED rectangular con asas laterales y soporte central para el celular. Cambia entre luz fría, neutra y cálida para videos, retratos o transmisiones, y se lleva con comodidad a cualquier lugar.",
+    precio: 86900,
+    beneficios: [
+      "Asas para grabar en movimiento",
+      "Soporte para celular",
+      "Tres tonos de luz",
+      "Liviano y portátil",
+    ],
+    incluye: ["1 aro de luz rectangular", "1 soporte para celular"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/aro-de-luz-rectangular-ym200-con-agarre.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2110925/1773955459er1.jpg"],
+  },
+  {
+    // Dropi: $55.000
+    slug: "tira-led-neon-ritmica-rgb-de-10-metros",
+    dropiId: 2135485,
+    nombre: "Tira LED neón rítmica RGB de 10 metros",
+    resumen: "Luces que siguen tu música, con control y app.",
+    descripcion:
+      "Tira neón flexible de silicona de 10 metros que cambia de color, brillo y velocidad desde el control remoto o la aplicación. Se sincroniza con la música y se dobla con facilidad para decorar habitaciones, estudios, locales o fiestas.",
+    precio: 99900,
+    beneficios: [
+      "10 metros de largo",
+      "Se sincroniza con la música",
+      "Control remoto y app",
+      "Silicona flexible",
+    ],
+    incluye: ["1 tira LED neón de 10 m", "1 control remoto", "1 adaptador"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/tira-led-neon-ritmica-rgb-de-10-metros.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2135485/1776885242WhatsApp%20Image%202026-04-22%20at%202.04.04%20PM.jpeg"],
+  },
+  {
+    // Dropi: $87.900
+    slug: "parlante-bluetooth-movisun-fk65-de-20-w",
+    dropiId: 2158057,
+    nombre: "Parlante Bluetooth Movisun FK65 de 20 W",
+    resumen: "Música y radio FM para llevar a todas partes.",
+    descripcion:
+      "Parlante portátil Movisun con 20 W de potencia, batería recargable de hasta 4 horas y radio FM. Se conecta por Bluetooth y es cómodo para la playa, un picnic o una reunión en casa.",
+    precio: 158900,
+    beneficios: [
+      "Potencia de 20 W",
+      "Hasta 4 horas de batería",
+      "Radio FM",
+      "Conexión Bluetooth",
+    ],
+    incluye: ["1 parlante Movisun FK65"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/parlante-bluetooth-movisun-fk65-de-20-w.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2158057/1779556704WhatsApp%20Image%202026-05-20%20at%2011.40.28%20AM%20(1).jpeg"],
+  },
+  {
+    // Dropi: $69.999
+    slug: "power-bank-solar-de-20-000-mah-con-linterna",
+    dropiId: 2160940,
+    nombre: "Power bank solar de 20.000 mAh con linterna",
+    resumen: "Energía de respaldo para viajes, camping y apagones.",
+    descripcion:
+      "Batería portátil con capacidad anunciada de 20.000 mAh, panel solar de apoyo y linterna LED. El panel ayuda a recuperar carga en exteriores; para cargarla completa se recomienda usar corriente. Tiene pantalla con el nivel de batería y correa para llevarla.",
+    precio: 126900,
+    beneficios: [
+      "20.000 mAh anunciados",
+      "Panel solar de respaldo",
+      "Linterna LED integrada",
+      "Pantalla de carga",
+    ],
+    incluye: ["1 power bank solar"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/power-bank-solar-de-20-000-mah-con-linterna.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2160940/1779895589ChatGPT%20Image%2027%20may%202026,%2010_24_26%20a.m..png"],
+  },
+  {
+    // Dropi: $25.900
+    slug: "soporte-magnetico-para-celular-con-ventosa-al-vacio",
+    dropiId: 2183004,
+    nombre: "Soporte magnético para celular con ventosa al vacío",
+    resumen: "Fija el celular en el carro, la cocina o el escritorio.",
+    descripcion:
+      "Soporte con imanes N52 y ventosa de vacío que se bloquea al girar, para superficies lisas como vidrio, baldosa o madera lacada. Es plegable, gira 360° y deja el celular en el ángulo justo para usar el GPS, grabar o ver videos.",
+    precio: 46900,
+    beneficios: [
+      "Imanes N52",
+      "Ventosa con bloqueo",
+      "Giro de 360°",
+      "Plegable",
+    ],
+    incluye: ["1 soporte magnético"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/soporte-magnetico-para-celular-con-ventosa-al-vacio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2183004/1782146792SOPORTE%20DE%20TELEFONO%20DE%20SUCCION%204.jpeg"],
+  },
+  {
+    // Dropi: $15.700
+    slug: "tripode-y-palo-selfie-con-control-bluetooth",
+    dropiId: 2186089,
+    nombre: "Trípode y palo selfie con control Bluetooth",
+    resumen: "Toma la foto sin estirar el brazo ni pedir ayuda.",
+    descripcion:
+      "Palo extensible que se convierte en trípode y trae control Bluetooth para disparar a distancia. Se adapta a la mayoría de celulares y plegado mide unos 19 cm, así que cabe en cualquier bolso.",
+    precio: 34900,
+    beneficios: [
+      "Palo selfie y trípode en uno",
+      "Control Bluetooth",
+      "Plegado mide unos 19 cm",
+      "Para la mayoría de celulares",
+    ],
+    incluye: ["1 trípode selfie", "1 control Bluetooth"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/tripode-y-palo-selfie-con-control-bluetooth.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2186089/17824282552645656.png"],
+  },
+  {
+    // Dropi: $32.000
+    slug: "hub-usb-c-multipuerto-8-en-1",
+    dropiId: 2204704,
+    nombre: "Hub USB-C multipuerto 8 en 1",
+    resumen: "Más puertos para tu portátil con una sola conexión.",
+    descripcion:
+      "Adaptador USB-C que agrega ocho conexiones a tu computador: red, HDMI, USB, USB-C y lectores de memoria SD y microSD. Útil para portátiles con pocos puertos. Confirma que el USB-C de tu equipo transmita video si vas a usar el HDMI.",
+    precio: 57900,
+    beneficios: [
+      "8 conexiones en un solo equipo",
+      "Salida HDMI y puerto de red",
+      "Lector SD y microSD",
+      "Compacto",
+    ],
+    incluye: ["1 hub USB-C 8 en 1"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/hub-usb-c-multipuerto-8-en-1.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2204704/1784234517D_NQ_NP_2X_867513-MCO99790401710_122025-F.webp"],
+  },
+  {
+    // Dropi: $26.999
+    slug: "audifonos-bluetooth-air39-con-estuche-transparente",
+    dropiId: 2217726,
+    nombre: "Audífonos Bluetooth Air39 con estuche transparente",
+    resumen: "Estuche luminoso con nivel de batería a la vista.",
+    descripcion:
+      "Audífonos inalámbricos con Bluetooth 5.3 que se conectan al abrir el estuche. La pantalla LED muestra la carga de los audífonos y del estuche, y se recargan por USB-C. El color se envía según disponibilidad.",
+    precio: 48900,
+    beneficios: [
+      "Bluetooth 5.3",
+      "Pantalla LED de batería",
+      "Conexión automática",
+      "Carga USB-C",
+    ],
+    incluye: ["2 audífonos", "1 estuche de carga"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/audifonos-bluetooth-air39-con-estuche-transparente.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2217726/99454f3a-e9b4-41b7-91d8-80976f069f3f.webp"],
+  },
+  {
+    // Dropi: $20.500
+    slug: "cargador-de-pared-con-6-puertos-pkg105",
+    dropiId: 2237739,
+    nombre: "Cargador de pared con 6 puertos PKG105",
+    resumen: "Carga celular, tablet y reloj desde un solo tomacorriente.",
+    descripcion:
+      "Cargador de pared con 3 puertos USB-A y 3 tipo C, con potencia combinada de hasta 200 W según el fabricante, que se reparte entre los equipos conectados. Tiene protección contra sobrecarga y sobrecalentamiento y funciona con 110 a 240 V. No incluye cables.",
+    precio: 36900,
+    beneficios: [
+      "3 puertos USB-A y 3 tipo C",
+      "Carga varios equipos a la vez",
+      "Protección contra sobrecarga",
+      "Compacto para viajar",
+    ],
+    incluye: ["1 cargador PKG105 (sin cables)"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/cargador-de-pared-con-6-puertos-pkg105.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2237739/4dfd2ac1-4704-4534-9c09-fe2348b21972.jpg"],
+  },
+  {
+    // Dropi: $135.000
+    slug: "camara-wifi-solar-giratoria-ql01-para-exterior",
+    dropiId: 2247371,
+    nombre: "Cámara WiFi solar giratoria QL01 para exterior",
+    resumen: "Vigila tu casa con ayuda de la energía solar.",
+    descripcion:
+      "Cámara de seguridad para exterior con panel solar, conexión WiFi, cabezal giratorio y luces LED integradas. Ves la imagen desde el celular y la ubicas donde no llega fácil un tomacorriente. Antes de instalarla, revisa que la señal WiFi llegue bien al sitio.",
+    precio: 243900,
+    beneficios: [
+      "Panel solar incluido",
+      "Conexión WiFi",
+      "Cabezal giratorio",
+      "Luces LED integradas",
+    ],
+    incluye: ["1 cámara QL01", "1 panel solar"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/camara-wifi-solar-giratoria-ql01-para-exterior.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2247371/cd02922f-ceb3-44a6-bdf2-c7190dde6873.png"],
+  },
+  {
+    // Dropi: $65.900
+    slug: "cargador-rapido-para-carro-5-en-1-de-180-w",
+    dropiId: 2250502,
+    nombre: "Cargador rápido para carro 5 en 1 de 180 W",
+    resumen: "Cables retráctiles y puertos USB en un solo cargador.",
+    descripcion:
+      "Cargador para la toma de 12 V o 24 V del vehículo con cables retráctiles integrados y puertos USB adicionales, con potencia total de hasta 180 W según el fabricante. Mantiene cargados varios equipos sin cables regados en el carro.",
+    precio: 118900,
+    beneficios: [
+      "Cables retráctiles",
+      "Varios equipos a la vez",
+      "Para vehículos de 12 V y 24 V",
+      "Formato compacto",
+    ],
+    incluye: ["1 cargador para carro 5 en 1"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/cargador-rapido-para-carro-5-en-1-de-180-w.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2250502/cce85f59-d808-4fb6-a8f1-4db93aa9b7e8.png"],
+  },
+  {
+    // Dropi: $10.000
+    slug: "soporte-de-celular-para-bicicleta",
+    dropiId: 2268537,
+    nombre: "Soporte de celular para bicicleta",
+    resumen: "Lleva el GPS a la vista mientras pedaleas.",
+    descripcion:
+      "Soporte que se fija al manubrio de la bicicleta y sujeta el celular con mordazas acolchadas. Permite girarlo y acomodar el ángulo para ver la ruta sin soltar las manos del manubrio.",
+    precio: 34900,
+    beneficios: [
+      "Se fija al manubrio",
+      "Sujeción acolchada",
+      "Ángulo ajustable",
+      "Instalación sencilla",
+    ],
+    incluye: ["1 soporte para bicicleta"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/soporte-de-celular-para-bicicleta.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2268537/0a4c8d2e-a5c1-4e2d-bcbd-fd89b6026753.png"],
+  },
+  {
+    // Dropi: $13.600
+    slug: "soporte-de-celular-para-espejo-retrovisor",
+    dropiId: 2275606,
+    nombre: "Soporte de celular para espejo retrovisor",
+    resumen: "El GPS a la altura de los ojos, sin ocupar el tablero.",
+    descripcion:
+      "Soporte que se cuelga del brazo del retrovisor, sin herramientas ni ventosas. El brazo articulado ajusta altura y ángulo, y cuatro garras con goma sujetan el celular. Gira 360° y se pliega cuando no lo usas.",
+    precio: 34900,
+    beneficios: [
+      "No usa ventosa ni imán",
+      "4 garras con goma",
+      "Giro de 360°",
+      "Plegable",
+    ],
+    incluye: ["1 soporte para retrovisor"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/soporte-de-celular-para-espejo-retrovisor.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2275606/5475e918-23ff-4b48-9a39-a524889e44df.jpg"],
+  },
+  {
+    // Dropi: $14.500
+    slug: "cargador-rapido-mtf-mt-36-de-45-w-con-cable",
+    dropiId: 2279296,
+    nombre: "Cargador rápido MTF MT-36 de 45 W con cable",
+    resumen: "Carga rápida para celulares con entrada USB-C.",
+    descripcion:
+      "Cargador de pared MTF con potencia máxima indicada de 45 W y cable USB a tipo C. Su chip inteligente ajusta la carga según el equipo y protege contra fallas. La velocidad depende de la compatibilidad de tu celular.",
+    precio: 34900,
+    beneficios: [
+      "Hasta 45 W",
+      "Cable tipo C incluido",
+      "Ajuste inteligente de carga",
+      "Protección integrada",
+    ],
+    incluye: ["1 cargador MT-36", "1 cable USB a tipo C"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/cargador-rapido-mtf-mt-36-de-45-w-con-cable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2279296/ef6d1547-dcac-42c7-b810-8d9c6f06170a.png"],
+  },
+  {
+    // Dropi: $61.000
+    slug: "audifonos-deportivos-havit-ows915",
+    dropiId: 2279735,
+    nombre: "Audífonos deportivos Havit OWS915",
+    resumen: "Oreja abierta y hasta 64 horas con el estuche.",
+    descripcion:
+      "Audífonos Havit de diseño abierto con gancho para correr o entrenar sin dejar de oír el entorno. Dan hasta 8,5 horas por carga y 64 horas con el estuche, tienen Bluetooth 5.4, resistencia IPX5 al sudor y micrófono con reducción de ruido para llamadas.",
+    precio: 109900,
+    beneficios: [
+      "Hasta 64 horas con estuche",
+      "Bluetooth 5.4",
+      "Resistencia IPX5",
+      "Se conectan a dos equipos",
+    ],
+    incluye: ["2 audífonos Havit OWS915", "1 estuche de carga"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/audifonos-deportivos-havit-ows915.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2279735/6a2e7016-44bb-4725-87e7-dbc6528b1c11.webp"],
+  },
+  {
+    // Dropi: $15.000
+    slug: "hub-usb-3-0-de-4-puertos",
+    dropiId: 2280174,
+    nombre: "Hub USB 3.0 de 4 puertos",
+    resumen: "Cuatro puertos más para tu computador.",
+    descripcion:
+      "Adaptador que convierte un puerto USB en cuatro para conectar teclado, mouse, memorias, discos o impresora al mismo tiempo. Es USB 3.0, así que transfiere archivos más rápido que un hub 2.0, y no necesita programas.",
+    precio: 34900,
+    beneficios: [
+      "4 puertos adicionales",
+      "USB 3.0",
+      "Conectar y usar",
+      "Tamaño de bolsillo",
+    ],
+    incluye: ["1 hub USB 3.0"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/hub-usb-3-0-de-4-puertos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2280174/946aa7ac-63e7-40c7-bd78-2dde4399c0f3.webp"],
+  },
+  {
+    // Dropi: $89.900
+    slug: "power-bank-magnetico-movisun-i-1050",
+    dropiId: 2280228,
+    nombre: "Power bank magnético Movisun I-1050",
+    resumen: "10.000 mAh con cables integrados y carga magnética.",
+    descripcion:
+      "Batería Movisun de 10.000 mAh con salida de hasta 22,5 W y dos cables tipo C incorporados. Se pega a los celulares con carga magnética y también carga por cable los que no la tienen.",
+    precio: 161900,
+    beneficios: [
+      "10.000 mAh",
+      "Salida de hasta 22,5 W",
+      "2 cables incorporados",
+      "Carga magnética",
+    ],
+    incluye: ["1 power bank Movisun I-1050"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/power-bank-magnetico-movisun-i-1050.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2280228/b1a3641f-b8ec-45e0-b813-10d887dcae67.png"],
+  },
+  {
+    // Dropi: $104.000
+    slug: "camara-wifi-de-doble-lente-para-exterior",
+    dropiId: 2281038,
+    nombre: "Cámara WiFi de doble lente para exterior",
+    resumen: "Dos ángulos en una sola cámara, de día y de noche.",
+    descripcion:
+      "Cámara de seguridad con dos lentes que muestran dos imágenes a la vez en el celular, con la app V380. La lente inferior gira 355° en horizontal y 90° en vertical. Tiene visión nocturna de hasta 40 m, alertas por movimiento y carcasa IP66. Admite memoria de hasta 128 GB, que no está incluida.",
+    precio: 187900,
+    beneficios: [
+      "Doble lente",
+      "Gira 355°",
+      "Visión nocturna",
+      "Resistente al agua IP66",
+    ],
+    incluye: ["1 cámara WiFi de doble lente"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/camara-wifi-de-doble-lente-para-exterior.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2281038/img_6ab7199c7f6241.80766627_0.png"],
+  },
+  {
+    // Dropi: $74.900
+    slug: "power-bank-moxom-mx-pb156-de-30-000-mah",
+    dropiId: 2296441,
+    nombre: "Power bank Moxom MX-PB156 de 30.000 mAh",
+    resumen: "Para varios días fuera de casa, con cables incluidos.",
+    descripcion:
+      "Batería Moxom de 30.000 mAh con carga rápida de hasta 22,5 W por USB-A y 20 W por USB-C. Trae cables USB-C y Lightning integrados, pantalla con el porcentaje de batería y correa para cargarla.",
+    precio: 134900,
+    beneficios: [
+      "30.000 mAh",
+      "Cables USB-C y Lightning integrados",
+      "Pantalla digital",
+      "Hasta 4 salidas",
+    ],
+    incluye: ["1 power bank Moxom"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/power-bank-moxom-mx-pb156-de-30-000-mah.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2296441/img_6aca7e4d315dd7.94363990_0.png"],
+  },
+  {
+    // Dropi: $91.000
+    slug: "camara-wifi-tipo-bombillo-de-360",
+    dropiId: 2323635,
+    nombre: "Cámara WiFi tipo bombillo de 360°",
+    resumen: "Se enrosca como un bombillo y vigila toda la habitación.",
+    descripcion:
+      "Cámara OKEY A01-L para interiores que se instala en un portalámparas común. Ofrece vista panorámica de 360°, resolución anunciada de 3 MP, visión nocturna, detección de movimiento y audio en dos vías con la app V380 Pro. Funciona con WiFi de 2,4 GHz.",
+    precio: 163900,
+    beneficios: [
+      "Instalación tipo bombillo",
+      "Vista de 360°",
+      "Audio en dos vías",
+      "Detección de movimiento",
+    ],
+    incluye: ["1 cámara tipo bombillo"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/camara-wifi-tipo-bombillo-de-360.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2323635/5e12cec9-52be-4536-b162-4c98e2bdef63.png"],
+  },
+  {
+    // Dropi: $29.000
+    slug: "parlante-bluetooth-ms-t05-con-radio-fm",
+    dropiId: 2355492,
+    nombre: "Parlante Bluetooth MS-T05 con radio FM",
+    resumen: "Pequeño, con asa y muchas formas de escuchar.",
+    descripcion:
+      "Parlante portátil de 3 pulgadas con Bluetooth, radio FM, entrada USB, memoria TF y auxiliar. Batería recargable por tipo C, luz azul que se puede apagar y botones para cambiar canción o modo.",
+    precio: 52900,
+    beneficios: [
+      "Bluetooth, USB, TF y auxiliar",
+      "Radio FM",
+      "Batería recargable tipo C",
+      "Asa de transporte",
+    ],
+    incluye: ["1 parlante MS-T05"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/parlante-bluetooth-ms-t05-con-radio-fm.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2355492/c8dc6543-3a40-4256-9e52-7600d7399b66.webp"],
+  },
+  {
+    // Dropi: $10.900
+    slug: "soporte-plegable-de-celular-para-escritorio",
+    dropiId: 2357671,
+    nombre: "Soporte plegable de celular para escritorio",
+    resumen: "Videollamadas y clases con las manos libres.",
+    descripcion:
+      "Base liviana que sostiene el celular en un ángulo cómodo para trabajar, estudiar o ver videos. Se pliega para guardarla en el bolso. El color se envía según disponibilidad.",
+    precio: 34900,
+    beneficios: [
+      "Ángulo cómodo",
+      "Plegable",
+      "Liviano",
+      "Para escritorio o mesa de noche",
+    ],
+    incluye: ["1 soporte de escritorio"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: ["/productos/soporte-plegable-de-celular-para-escritorio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357671/b6cf3b6d-d3ea-4677-99b8-613f6fb98744.png"],
+  },
+  {
+    // Dropi: $45.000
+    slug: "organizador-acrilico-de-maquillaje-con-cajones",
+    dropiId: 1848982,
+    nombre: "Organizador acrílico de maquillaje con cajones",
+    resumen: "Labiales, brochas y cremas ordenados y a la vista.",
+    descripcion:
+      "Organizador transparente de varios niveles con cajones y compartimentos superiores para labiales, brochas, esmaltes y cremas. Al ver todo de una vez, encuentras rápido lo que buscas y no compras repetido.",
+    precio: 81900,
+    beneficios: [
+      "Acrílico transparente",
+      "Cajones y compartimentos",
+      "Ahorra espacio en el tocador",
+      "Fácil de limpiar",
+    ],
+    incluye: ["1 organizador acrílico"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Skincare y belleza",
+    imagenes: ["/productos/organizador-acrilico-de-maquillaje-con-cajones.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1848982/17499138501704244597WhatsApp%20Image%202024-01-02%20at%208.15.12%20PM.jpeg"],
+  },
+  {
+    // Dropi: $30.900
+    slug: "neceser-de-maquillaje-con-divisiones",
+    dropiId: 2370510,
+    nombre: "Neceser de maquillaje con divisiones",
+    resumen: "Tu maquillaje protegido en casa o de viaje.",
+    descripcion:
+      "Estuche rectangular en poliéster con asa, ranuras para brochas en la tapa y separadores internos para bases, polvos, labiales y frascos. Es fácil de cargar y cabe en la maleta. El color se envía según disponibilidad.",
+    precio: 55900,
+    beneficios: [
+      "Espacio para brochas",
+      "Divisiones internas",
+      "Asa superior",
+      "Tamaño de viaje",
+    ],
+    incluye: ["1 neceser organizador"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Skincare y belleza",
+    imagenes: ["/productos/neceser-de-maquillaje-con-divisiones.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2370510/d52f3d89-70d3-438a-8e4f-31bbbdcfff66.png"],
+  },
+  {
+    // Dropi: $15.900
+    slug: "tangram-de-madera-para-ninos",
+    dropiId: 1914050,
+    nombre: "Tangram de madera para niños",
+    resumen: "Siete piezas y cientos de figuras por armar.",
+    descripcion:
+      "Juego clásico de piezas geométricas de colores que se unen para formar animales, casas y figuras. Estimula la concentración, la creatividad y la percepción espacial. Es de madera, el tablero mide 19,5 x 19,5 cm y se recomienda desde los 3 años.",
+    precio: 34900,
+    beneficios: [
+      "Piezas de madera",
+      "Estimula la lógica",
+      "Para jugar solo o en familia",
+      "Desde los 3 años",
+    ],
+    incluye: ["1 tangram con tablero"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/tangram-de-madera-para-ninos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1914050/1756826862D_NQ_NP_2X_910525-MCO90304728668_082025-F.jpg"],
+  },
+  {
+    // Dropi: $19.900
+    slug: "rompecabezas-y-tablero-de-trazos-2-en-1",
+    dropiId: 1936176,
+    nombre: "Rompecabezas y tablero de trazos 2 en 1",
+    resumen: "Por un lado se arma, por el otro se escribe.",
+    descripcion:
+      "Tablero de madera de doble cara: un rompecabezas de piezas gruesas y, al girarlo, una pizarra blanca con abecedario, números y guías para practicar trazos. Trae marcador con borrador. Mide 23 x 18 cm y se recomienda desde los 3 años.",
+    precio: 35900,
+    beneficios: [
+      "Dos actividades en un juguete",
+      "Marcador con borrador",
+      "Piezas gruesas",
+      "Desde los 3 años",
+    ],
+    incluye: ["1 tablero con rompecabezas", "1 marcador"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/rompecabezas-y-tablero-de-trazos-2-en-1.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1936176/175871938720250916_132037.jpg"],
+  },
+  {
+    // Dropi: $15.900
+    slug: "rompecabezas-de-madera-de-animales-2-en-1",
+    dropiId: 1939071,
+    nombre: "Rompecabezas de madera de animales 2 en 1",
+    resumen: "Dos animalitos para armar en una sola tabla.",
+    descripcion:
+      "Tabla de madera con dos rompecabezas de animales y piezas de buen tamaño para manos pequeñas. Ayuda a ejercitar la coordinación y la paciencia. Mide 29 x 22 cm y se recomienda desde los 3 años. El diseño puede variar.",
+    precio: 34900,
+    beneficios: [
+      "Dos rompecabezas en uno",
+      "Madera colorida",
+      "Piezas fáciles de agarrar",
+      "Desde los 3 años",
+    ],
+    incluye: ["1 tabla con 2 rompecabezas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/rompecabezas-de-madera-de-animales-2-en-1.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1939071/175889925620250916_152345.jpg"],
+  },
+  {
+    // Dropi: $32.500
+    slug: "triqui-electronico-con-luces",
+    dropiId: 1943664,
+    nombre: "Triqui electrónico con luces",
+    resumen: "El clásico tres en línea, ahora con luces y botones.",
+    descripcion:
+      "Juego electrónico portátil de triqui para retar a familiares y amigos en casa o de viaje. Cada casilla se ilumina al presionarla y las partidas son rápidas. Funciona con pilas, que no vienen incluidas.",
+    precio: 58900,
+    beneficios: [
+      "Partidas rápidas",
+      "Casillas con luz",
+      "Portátil",
+      "Para todas las edades escolares",
+    ],
+    incluye: ["1 triqui electrónico", "1 manual (pilas no incluidas)"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/triqui-electronico-con-luces.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1943664/17591996011753983395D_NQ_NP_2X_666092-MCO88102765279.png"],
+  },
+  {
+    // Dropi: $71.900
+    slug: "carro-a-control-remoto-transparente-con-luces",
+    dropiId: 1984839,
+    nombre: "Carro a control remoto transparente con luces",
+    resumen: "Se ven los engranajes girar mientras corre.",
+    descripcion:
+      "Carro a control remoto en plástico ABS transparente que deja ver sus engranajes en movimiento y sus luces de colores. El carro usa batería recargable incluida y mide 20 x 9 x 5 cm. Recomendado desde los 3 años.",
+    precio: 129900,
+    beneficios: [
+      "Engranajes a la vista",
+      "Luces de colores",
+      "Batería recargable incluida",
+      "Desde los 3 años",
+    ],
+    incluye: ["1 carro", "1 control remoto", "Baterías"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/carro-a-control-remoto-transparente-con-luces.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1984839/17623084774.jpg"],
+  },
+  {
+    // Dropi: $23.900
+    slug: "tablero-magico-lcd-de-12-pulgadas",
+    dropiId: 1985444,
+    nombre: "Tablero mágico LCD de 12 pulgadas",
+    resumen: "Dibuja, borra y vuelve a empezar sin gastar papel.",
+    descripcion:
+      "Tableta de escritura LCD para dibujar, practicar letras o dejar notas. Se borra con un botón y tiene bloqueo para no perder el dibujo. Incluye lápiz y batería, mide 28 x 18 cm y se recomienda desde los 3 años.",
+    precio: 43900,
+    beneficios: [
+      "Sin papel ni tinta",
+      "Botón de borrado y bloqueo",
+      "Incluye lápiz y batería",
+      "Desde los 3 años",
+    ],
+    incluye: ["1 tablero LCD", "1 lápiz"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/tablero-magico-lcd-de-12-pulgadas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1985444/17623660636.jpg"],
+  },
+  {
+    // Dropi: $34.900
+    slug: "juego-de-mesa-de-bloques-y-patrones",
+    dropiId: 2227049,
+    nombre: "Juego de mesa de bloques y patrones",
+    resumen: "Gana quien arme primero el patrón de la tarjeta.",
+    descripcion:
+      "Juego de agilidad para hasta 4 jugadores: cada uno recibe cubos y debe completar el patrón de la tarjeta antes que los demás. Trabaja la memoria, la concentración y la coordinación en partidas cortas y divertidas.",
+    precio: 62900,
+    beneficios: [
+      "Hasta 4 jugadores",
+      "Partidas rápidas",
+      "Estimula memoria y agilidad",
+      "Plan para toda la familia",
+    ],
+    incluye: ["1 juego con cubos y tarjetas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/juego-de-mesa-de-bloques-y-patrones.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2227049/20eda783-e825-477c-948f-ee24685042a1.png"],
+  },
+  {
+    // Dropi: $285.900
+    slug: "mesa-didactica-de-bloques-de-88-piezas",
+    dropiId: 2279309,
+    nombre: "Mesa didáctica de bloques de 88 piezas",
+    resumen: "Construcción, pista de canicas y orden en una sola mesa.",
+    descripcion:
+      "Mesa de juego con superficie para armar bloques, pista de canicas y bandejas laterales para guardar las piezas. Sus 88 piezas invitan a construir y ejercitan la coordinación. Trae piezas pequeñas: úsala con supervisión de un adulto.",
+    precio: 514900,
+    beneficios: [
+      "88 piezas",
+      "Pista de canicas",
+      "Bandejas para organizar",
+      "Superficie para construir",
+    ],
+    incluye: ["1 mesa", "88 piezas de juego"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/mesa-didactica-de-bloques-de-88-piezas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2279309/3090e55c-615e-42cc-803c-9aa4c1df8df1.png"],
+  },
+  {
+    // Dropi: $42.000
+    slug: "bloques-magneticos-de-construccion-x56",
+    dropiId: 2336187,
+    nombre: "Bloques magnéticos de construcción x56",
+    resumen: "Castillos y torres que se unen con imanes.",
+    descripcion:
+      "Set de 56 mini piezas magnéticas de colores traslúcidos con bordes redondeados y estuche metálico para guardarlas. Recomendado de 3 a 8 años, siempre con supervisión de un adulto por contener imanes y piezas pequeñas.",
+    precio: 75900,
+    beneficios: [
+      "56 piezas magnéticas",
+      "Estuche metálico",
+      "Bordes redondeados",
+      "Estimula la creatividad",
+    ],
+    incluye: ["56 piezas magnéticas", "1 estuche metálico"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/bloques-magneticos-de-construccion-x56.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2336187/f9490591-63ab-46e9-b900-1c8a4f1fe273.jpeg"],
+  },
+  {
+    // Dropi: $35.000
+    slug: "tablero-didactico-de-madera-7-en-1",
+    dropiId: 2356961,
+    nombre: "Tablero didáctico de madera 7 en 1",
+    resumen: "Letras, números, figuras y pesca en un solo juguete.",
+    descripcion:
+      "Tablero de madera de inspiración Montessori con abecedario, números del 1 al 10, figuras geométricas, medios de transporte, aros para contar y juego de pesca. Enseña a reconocer, clasificar y encajar jugando. Trae piezas pequeñas: acompaña siempre el juego.",
+    precio: 63900,
+    beneficios: [
+      "7 actividades",
+      "Madera de colores",
+      "Letras, números y figuras",
+      "Incluye juego de pesca",
+    ],
+    incluye: ["1 tablero 7 en 1 con sus piezas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/tablero-didactico-de-madera-7-en-1.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2356961/04d90c73-468e-4c08-8f6a-de94a354efd1.png"],
+  },
+  {
+    // Dropi: $174.004
+    slug: "computador-didactico-infantil-con-mouse",
+    dropiId: 1475472,
+    nombre: "Computador didáctico infantil con mouse",
+    resumen: "Letras, matemáticas, música y juegos en español.",
+    descripcion:
+      "Computador de juguete con pantalla, teclado y mouse que trae actividades de letras, ortografía, sinónimos, sumas, restas, multiplicación y división, además de música y juegos. No se conecta a internet.",
+    precio: 313900,
+    beneficios: [
+      "Actividades de lenguaje y matemáticas",
+      "Música y juegos",
+      "Teclado y mouse",
+      "Sin conexión a internet",
+    ],
+    incluye: ["1 computador didáctico", "1 mouse"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/computador-didactico-infantil-con-mouse.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1475472/17419645093.jpg"],
+  },
+  {
+    // Dropi: $18.000
+    slug: "lampara-solar-led-con-sensor-de-movimiento",
+    dropiId: 1938048,
+    nombre: "Lámpara solar LED con sensor de movimiento",
+    resumen: "Se enciende sola cuando alguien se acerca.",
+    descripcion:
+      "Lámpara de pared para exterior que se carga con el sol durante el día y alumbra al detectar movimiento en la noche. Útil para patios, entradas, garajes y terrazas, sin cables ni consumo de energía.",
+    precio: 34900,
+    beneficios: [
+      "Carga solar",
+      "Sensor de movimiento",
+      "Sin cableado",
+      "Para exteriores",
+    ],
+    incluye: ["1 lámpara solar LED"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/lampara-solar-led-con-sensor-de-movimiento.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1938048/1758815517imgi_12_1722609281Sin%20ti%E2%95%A0%C3%BCtulo-6.jpg"],
+  },
+  {
+    // Dropi: $10.900
+    slug: "cepillo-de-limpieza-multifuncional",
+    dropiId: 2302920,
+    nombre: "Cepillo de limpieza multifuncional",
+    resumen: "Cerdas y escobilla para ranuras y ventanas.",
+    descripcion:
+      "Cepillo con mango cómodo y raspador en el borde para limpiar rieles de ventanas, juntas de baldosa, baños y rincones difíciles. Reemplaza varios utensilios de aseo en las tareas del día a día.",
+    precio: 34900,
+    beneficios: [
+      "Llega a ranuras y rincones",
+      "Mango cómodo",
+      "Cerdas resistentes",
+      "Para cocina, baño y ventanas",
+    ],
+    incluye: ["1 cepillo multifuncional"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/cepillo-de-limpieza-multifuncional.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2302920/88bea32f-5137-4531-871a-83da173c3116.png"],
+  },
+  {
+    // Dropi: $20.000
+    slug: "luz-nocturna-led-recargable-con-sensor",
+    dropiId: 2307431,
+    nombre: "Luz nocturna LED recargable con sensor",
+    resumen: "Ilumina pasillos y clósets sin buscar el interruptor.",
+    descripcion:
+      "Luz LED con sensor que se enciende al detectar movimiento, recargable por USB y con 3 tonos de luz. Se pega con adhesivo, sin perforar la pared. Ideal para clósets, escaleras, pasillos y habitaciones.",
+    precio: 36900,
+    beneficios: [
+      "Sensor de movimiento",
+      "3 tonos de luz",
+      "Recargable por USB",
+      "Instalación adhesiva",
+    ],
+    incluye: ["1 luz LED con sensor", "1 cable USB"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/luz-nocturna-led-recargable-con-sensor.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2307431/46be1f84-804c-470f-9bd9-07f215b103a8.webp"],
+  },
+  {
+    // Dropi: $25.000
+    slug: "tapetes-absorbentes-antideslizantes-para-cocina-x2",
+    dropiId: 2374755,
+    nombre: "Tapetes absorbentes antideslizantes para cocina x2",
+    resumen: "Piso seco frente al lavaplatos y la estufa.",
+    descripcion:
+      "Juego de dos tapetes, uno largo y uno corto, que absorben el agua y secan rápido. La base de goma se agarra al piso para evitar resbalones. El diseño se envía según disponibilidad.",
+    precio: 45900,
+    beneficios: [
+      "Juego de 2 tapetes",
+      "Absorben y secan rápido",
+      "Base antideslizante",
+      "Resistentes al uso diario",
+    ],
+    incluye: ["1 tapete largo", "1 tapete corto"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/tapetes-absorbentes-antideslizantes-para-cocina-x2.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2374755/5744f558-a0f5-4527-887e-cb7884e06e9b.jpeg"],
+  },
+  {
+    // Dropi: $55.000
+    slug: "organizador-esquinero-de-bano-con-4-estantes",
+    dropiId: 1734963,
+    nombre: "Organizador esquinero de baño con 4 estantes",
+    resumen: "Aprovecha la esquina de la ducha sin perforar.",
+    descripcion:
+      "Torre esquinera con 4 estantes plásticos y tubo que se ajusta por presión entre el piso y el techo. Resiste el agua y organiza champús, jabones y accesorios. Cada estante mide unos 30 cm de ancho y la estructura llega a 1,6 m o más según el ajuste.",
+    precio: 99900,
+    beneficios: [
+      "4 estantes",
+      "Aprovecha las esquinas",
+      "Resistente al agua",
+      "Se ajusta por presión",
+    ],
+    incluye: ["1 organizador esquinero"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/organizador-esquinero-de-bano-con-4-estantes.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1734963/1743116206D_NQ_NP_2X_933127-MLA81566779466_012025-F.png"],
+  },
+  {
+    // Dropi: $9.000
+    slug: "canasta-organizadora-para-colgar",
+    dropiId: 2383735,
+    nombre: "Canasta organizadora para colgar",
+    resumen: "Orden rápido en el baño, la cocina o la lavandería.",
+    descripcion:
+      "Canasta plástica con gancho para colgarla en la ducha, una barra o una puerta. Guarda jabones, cremas, esponjas o ganchos de ropa, y sus orificios dejan escurrir el agua. El color se envía según disponibilidad.",
+    precio: 34900,
+    beneficios: [
+      "Se cuelga donde la necesites",
+      "Deja escurrir el agua",
+      "Liviana y resistente",
+      "Muchos usos en casa",
+    ],
+    incluye: ["1 canasta organizadora"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/canasta-organizadora-para-colgar.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2383735/img_6b1da3a5f2aaf7.09475462_0.png"],
+  },
+  {
+    // Dropi: $13.300
+    slug: "correa-retractil-para-perro",
+    dropiId: 858784,
+    nombre: "Correa retráctil para perro",
+    resumen: "Paseos con libertad y control.",
+    descripcion:
+      "Correa de nailon que se extiende y se recoge según el paso de tu perro, con botón de freno y mosquetón metálico. Alcanza entre 3 y 5 metros según la referencia disponible. El color se envía según disponibilidad.",
+    precio: 34900,
+    beneficios: [
+      "Se extiende y recoge sola",
+      "Botón de freno",
+      "Mosquetón metálico",
+      "Mango ergonómico",
+    ],
+    incluye: ["1 correa retráctil"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/correa-retractil-para-perro.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/858784/1715698059SOGA-PARA-MASCOTA-RETRACTIL-5M-NEGRO.webp"],
+  },
+  {
+    // Dropi: $25.000
+    slug: "capa-impermeable-para-mascota-talla-s",
+    dropiId: 955138,
+    nombre: "Capa impermeable para mascota talla S",
+    resumen: "Paseos bajo la lluvia sin mojarse.",
+    descripcion:
+      "Impermeable con capucha para perros pequeños y gatos, en talla S. Protege el lomo y el pecho de la lluvia y se seca rápido. Mide a tu mascota antes de pedirlo. El color se envía según disponibilidad.",
+    precio: 45900,
+    beneficios: [
+      "Tela impermeable",
+      "Con capucha",
+      "Talla S",
+      "Fácil de poner",
+    ],
+    incluye: ["1 capa impermeable talla S"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/capa-impermeable-para-mascota-talla-s.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/955138/1720498427WhatsApp%20Image%202024-06-14%20at%207.38.34%20PM.jpeg"],
+  },
+  {
+    // Dropi: $13.900
+    slug: "plato-plegable-con-clip-para-mascotas",
+    dropiId: 1523255,
+    nombre: "Plato plegable con clip para mascotas",
+    resumen: "Agua y comida en cualquier paseo.",
+    descripcion:
+      "Tazón plegable de TPE con clip para colgarlo del morral o la correa. Abierto mide 17 cm de diámetro y 6,5 cm de alto; plegado casi no ocupa espacio. Se enjuaga después de cada uso.",
+    precio: 34900,
+    beneficios: [
+      "Se pliega por completo",
+      "Clip para colgar",
+      "Material resistente al agua",
+      "Fácil de lavar",
+    ],
+    incluye: ["1 plato plegable con clip"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/plato-plegable-con-clip-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1523255/1732401762404790429_6855915787832940_2117824518147536386_n%20(1).jpg"],
+  },
+  {
+    // Dropi: $20.000
+    slug: "tapete-recolector-de-arena-para-gatos",
+    dropiId: 2165253,
+    nombre: "Tapete recolector de arena para gatos",
+    resumen: "Menos arena regada por la casa.",
+    descripcion:
+      "Tapete de doble capa de 30 x 45 cm con superficie tipo panal: atrapa la arena de las patas al salir del arenero y la guarda adentro para devolverla a la caja. Es de EVA suave, impermeable y fácil de limpiar.",
+    precio: 36900,
+    beneficios: [
+      "Doble capa con panal",
+      "Permite reutilizar la arena",
+      "EVA impermeable",
+      "Mide 30 x 45 cm",
+    ],
+    incluye: ["1 tapete de 30 x 45 cm"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/tapete-recolector-de-arena-para-gatos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2165253/1780378585descarga%20-%202026-06-02T003320.026.jpg"],
+  },
+  {
+    // Dropi: $29.000
+    slug: "kit-de-peluqueria-inalambrico-para-mascotas",
+    dropiId: 2185075,
+    nombre: "Kit de peluquería inalámbrico para mascotas",
+    resumen: "Arregla el pelo de tu mascota en casa.",
+    descripcion:
+      "Máquina inalámbrica de bajo ruido con cuchilla intercambiable y accesorios para corte y aseo. Trae 4 peines guía para elegir el largo. Mantén las cuchillas limpias y avanza con calma para que tu mascota se acostumbre.",
+    precio: 52900,
+    beneficios: [
+      "Inalámbrica y silenciosa",
+      "4 peines guía",
+      "Incluye cortaúñas y tijeras",
+      "Recargable",
+    ],
+    incluye: ["1 máquina", "4 peines guía", "1 brocha", "1 lima", "1 cortaúñas", "1 peine", "1 tijeras", "1 cable de carga"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/kit-de-peluqueria-inalambrico-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2185075/17823353304ff81d51-a841-4588-ab16-386fd7fa9a3a.webp"],
+  },
+  {
+    // Dropi: $202.900
+    slug: "arbol-rascador-para-gatos-tipo-tronco",
+    dropiId: 2268924,
+    nombre: "Árbol rascador para gatos tipo tronco",
+    resumen: "Para trepar, esconderse y rascar sin dañar muebles.",
+    descripcion:
+      "Torre rascadora con forma de tronco, varios niveles y juguetes colgantes. Mide 92 cm de alto por 38 cm de ancho y su base amplia le da estabilidad. Ubícala sobre una superficie pareja dentro de casa.",
+    precio: 365900,
+    beneficios: [
+      "Varios niveles para explorar",
+      "Juguetes colgantes",
+      "92 cm de alto",
+      "Base amplia y estable",
+    ],
+    incluye: ["1 árbol rascador"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/arbol-rascador-para-gatos-tipo-tronco.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2268924/4131df4c-5341-4014-97c8-379bd87bc520.png"],
+  },
+  {
+    // Dropi: $54.900
+    slug: "rascador-protector-de-sofa-para-gatos",
+    dropiId: 2299025,
+    nombre: "Rascador protector de sofá para gatos",
+    resumen: "Tu gato rasca aquí y no en el brazo del sofá.",
+    descripcion:
+      "Superficie resistente que se coloca sobre el brazo o el costado del sofá para que tu gato afile sus uñas sin dañar el tapizado. Es portátil, discreta y la puedes mover de un mueble a otro.",
+    precio: 98900,
+    beneficios: [
+      "Protege sofás y sillones",
+      "Superficie resistente",
+      "Portátil",
+      "Incluye pelota de juego",
+    ],
+    incluye: ["1 rascador protector"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/rascador-protector-de-sofa-para-gatos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2299025/3aa60238-19dd-47c9-8240-5b3c5e3ba927.png"],
+  },
+  {
+    // Dropi: $40.000
+    slug: "bebedero-antiderrames-para-mascotas",
+    dropiId: 1849175,
+    nombre: "Bebedero antiderrames para mascotas",
+    resumen: "Piso seco y agua limpia por más tiempo.",
+    descripcion:
+      "Tazón con disco flotante que regula la cantidad de agua: tu mascota bebe despacio, sin mojarse el hocico ni regar el piso. El borde ancho evita derrames al moverlo y se desarma para lavarlo.",
+    precio: 72900,
+    beneficios: [
+      "Disco flotante",
+      "Evita regueros",
+      "Tu mascota bebe más despacio",
+      "Se desarma para lavar",
+    ],
+    incluye: ["1 bebedero antiderrames"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/bebedero-antiderrames-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1849175/174991810718.JPG"],
+  },
+  {
+    // Dropi: $22.366
+    slug: "cafetera-moka-de-aluminio-de-100-ml",
+    dropiId: 1089865,
+    nombre: "Cafetera moka de aluminio de 100 ml",
+    resumen: "Dos tintos recién hechos en la estufa.",
+    descripcion:
+      "Cafetera moka pequeña de 100 ml, ideal para preparar dos tintos cargados sin desperdiciar café. Es de aluminio y se separa en tres piezas para llenarla y lavarla fácil. Mide 14 cm de alto y funciona en estufa de gas, eléctrica o carbón.",
+    precio: 40900,
+    beneficios: [
+      "Rinde 2 tazas tinteras",
+      "Aluminio resistente",
+      "Tres piezas fáciles de lavar",
+      "Para gas, eléctrica o carbón",
+    ],
+    incluye: ["1 cafetera moka de 100 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/cafetera-moka-de-aluminio-de-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1089865/1723931502CAF11-17_2.jpg"],
+  },
+  {
+    // Dropi: $105.000
+    slug: "cafetera-kalley-de-10-tazas-k-cn10",
+    dropiId: 2157024,
+    nombre: "Cafetera Kalley de 10 tazas K-CN10",
+    resumen: "Café de goteo para toda la familia.",
+    descripcion:
+      "Cafetera de goteo Kalley de 750 W con jarra de vidrio para 10 tazas. El sistema antigoteo evita regueros al retirar la jarra y el filtro es extraíble y lavable, así que no dependes de filtros de papel. Trae cuchara medidora para acertar siempre con la cantidad.",
+    precio: 189900,
+    beneficios: [
+      "Hasta 10 tazas por preparación",
+      "Sistema antigoteo",
+      "Filtro extraíble y lavable",
+      "Potencia de 750 W",
+    ],
+    incluye: ["1 cafetera Kalley K-CN10", "1 cuchara medidora"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/cafetera-kalley-de-10-tazas-k-cn10.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2157024/1779470159bbbbb.PNG"],
+  },
+  {
+    // Dropi: $74.000
+    slug: "cafetera-electrica-sokany-sk-124-de-6-tazas",
+    dropiId: 2303866,
+    nombre: "Cafetera eléctrica Sokany SK-124 de 6 tazas",
+    resumen: "Seis tazas calientes con apagado automático.",
+    descripcion:
+      "Cafetera de goteo de 650 W con jarra de vidrio de borosilicato para 6 tazas. Su placa mantiene el café caliente, se apaga sola y detiene el goteo cuando retiras la jarra. El filtro es reutilizable y se lava fácil. Compacta para cocina u oficina.",
+    precio: 133900,
+    beneficios: [
+      "Jarra de vidrio de borosilicato",
+      "Apagado automático",
+      "Filtro reutilizable",
+      "Sistema antigoteo",
+    ],
+    incluye: ["1 cafetera con jarra y filtro"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/cafetera-electrica-sokany-sk-124-de-6-tazas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2303866/df3b81e1-c3cf-4ecd-a19f-9c117c0bd0a8.jpg"],
+  },
+  {
+    // Dropi: $62.900
+    slug: "cafetera-de-goteo-sokany-compacta",
+    dropiId: 2377072,
+    nombre: "Cafetera de goteo Sokany compacta",
+    resumen: "Café de goteo en poco espacio.",
+    descripcion:
+      "Cafetera eléctrica por goteo con jarra de vidrio transparente y filtro reutilizable, para preparar hasta 6 tazas de manera sencilla. Su diseño compacto cabe en cocinas pequeñas, oficinas o tu rincón de café, y la placa conserva la temperatura mientras sirves.",
+    precio: 113900,
+    beneficios: [
+      "Hasta 6 tazas",
+      "Jarra de vidrio transparente",
+      "Filtro reutilizable",
+      "Diseño compacto",
+    ],
+    incluye: ["1 cafetera con jarra y filtro"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/cafetera-de-goteo-sokany-compacta.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2377072/023effa2-c2d7-4dc4-ae49-2bc08d740784.webp"],
+  },
+  {
+    // Dropi: $25.000
+    slug: "prensa-francesa-de-1-litro-con-funda-metalica",
+    dropiId: 1908073,
+    nombre: "Prensa francesa de 1 litro con funda metálica",
+    resumen: "Un litro de café o té para compartir.",
+    descripcion:
+      "Prensa francesa de 1.000 ml en vidrio con funda metálica calada que la protege y la hace ver distinta en la mesa. Sirve para café molido grueso, té de hoja suelta e infusiones: agrega agua caliente, espera cuatro minutos y baja el émbolo.",
+    precio: 45900,
+    beneficios: [
+      "Capacidad de 1.000 ml",
+      "Funda metálica protectora",
+      "Para café, té e infusiones",
+      "Sin filtros de papel",
+    ],
+    incluye: ["1 prensa francesa de 1.000 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/prensa-francesa-de-1-litro-con-funda-metalica.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1908073/17562307081.png"],
+  },
+  {
+    // Dropi: $34.000
+    slug: "cafetera-moka-zok-de-acero-inoxidable",
+    dropiId: 2231146,
+    nombre: "Cafetera moka Zok de acero inoxidable",
+    resumen: "Café intenso en estufa con acabado brillante.",
+    descripcion:
+      "Cafetera moka Zok de acero inoxidable pulido con mango ergonómico negro. Rinde entre 6 y 9 tazas pequeñas, según cómo las sirvas. Pon agua en la base, café molido en el filtro y en pocos minutos tienes un café intenso y con mucho aroma.",
+    precio: 61900,
+    beneficios: [
+      "Acero inoxidable pulido",
+      "Mango ergonómico",
+      "Rinde de 6 a 9 tazas pequeñas",
+      "Se desarma para lavarla",
+    ],
+    incluye: ["1 cafetera moka Zok"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: ["/productos/cafetera-moka-zok-de-acero-inoxidable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2231146/1d65e81f-e38e-46fb-a045-711ff8d74c29.jpg"],
+  },
+  {
+    // Dropi: $61.900
+    slug: "humidificador-con-luz-de-atardecer-de-300-ml",
+    dropiId: 2334694,
+    nombre: "Humidificador con luz de atardecer de 300 ml",
+    resumen: "Niebla fina y luz cálida para relajarte.",
+    descripcion:
+      "Humidificador ultrasónico de 300 ml que también funciona como difusor de aromas y proyecta una luz tipo atardecer para ambientar la habitación. Es pequeño, se alimenta por USB y queda bien en la mesa de noche, el escritorio o la sala. Usa agua limpia y cámbiala a diario.",
+    precio: 111900,
+    beneficios: [
+      "Tanque de 300 ml",
+      "Luz efecto atardecer",
+      "Funciona como difusor de aromas",
+      "Alimentación por USB",
+    ],
+    incluye: ["1 humidificador con lámpara"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/humidificador-con-luz-de-atardecer-de-300-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2334694/bebe2644-01f1-4380-ba64-9ca77ae623ae.png"],
+  },
+  {
+    // Dropi: $97.000
+    slug: "mueble-organizador-con-ruedas-de-122-cm",
+    dropiId: 2366373,
+    nombre: "Mueble organizador con ruedas de 122 cm",
+    resumen: "Alimentos, vajilla y utensilios en un solo mueble.",
+    descripcion:
+      "Estante vertical de 122 cm de alto, 80 de ancho y 28 de fondo que aprovecha el espacio sin ocupar demasiado piso. Combina gabinete con puerta translúcida, repisas abiertas y canastas para frutas o paquetes. Sus ruedas permiten moverlo para limpiar.",
+    precio: 174900,
+    beneficios: [
+      "Gabinete con puerta translúcida",
+      "Canastas y repisas abiertas",
+      "Ruedas para moverlo",
+      "Mide 122 x 80 x 28 cm",
+    ],
+    incluye: ["1 mueble organizador"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/mueble-organizador-con-ruedas-de-122-cm.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2366373/3b77ea34-d52f-4036-b3ff-96fc43076ea1.webp"],
+  },
+  {
+    // Dropi: $27.000
+    slug: "dispensador-doble-de-jabon-con-organizador",
+    dropiId: 2110469,
+    nombre: "Dispensador doble de jabón con organizador",
+    resumen: "Jabón, esponja y paño siempre en su lugar.",
+    descripcion:
+      "Organizador para el lavaplatos con dos dispensadores: uno para el jabón de manos y otro que carga la esponja al presionarla. Su bandeja incluye soporte para la esponja y el paño, recoge el agua y deja el mesón despejado. Se desarma para lavarlo y rellenarlo.",
+    precio: 48900,
+    beneficios: [
+      "Dos dispensadores en uno",
+      "Soporte para esponja y paño",
+      "Bandeja que recoge el agua",
+      "Fácil de rellenar",
+    ],
+    incluye: ["1 dispensador doble con bandeja"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/dispensador-doble-de-jabon-con-organizador.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2110469/1773936725Dispensador%20Doble%20de%20Jab%C3%B3n%20con%20Bandeja%20y%20Organizador%203.jpg"],
+  },
+  {
+    // Dropi: $14.000
+    slug: "tapete-absorbente-para-escurrir-de-30-x-40-cm",
+    dropiId: 2164295,
+    nombre: "Tapete absorbente para escurrir de 30 x 40 cm",
+    resumen: "Seca rápido y cuida el mesón.",
+    descripcion:
+      "Tapete de 30 x 40 cm con superficie de tierra de diatomeas que absorbe el agua rápido y base de caucho antideslizante. Pon encima platos, vasos o la cafetera y el mesón se mantiene seco. También sirve para el baño. Se limpia con un paño húmedo.",
+    precio: 34900,
+    beneficios: [
+      "Absorción y secado rápidos",
+      "Base de caucho antideslizante",
+      "Mide 30 x 40 cm",
+      "Para cocina o baño",
+    ],
+    incluye: ["1 tapete absorbente"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/tapete-absorbente-para-escurrir-de-30-x-40-cm.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2164295/1780278716WhatsApp%20Image%202026-05-31%20at%208.47.42%20PM%20(2).jpeg"],
+  },
+  {
+    // Dropi: $25.000
+    slug: "comedero-lento-de-silicona-con-ventosa",
+    dropiId: 2223020,
+    nombre: "Comedero lento de silicona con ventosa",
+    resumen: "Comer despacio y entretenerse.",
+    descripcion:
+      "Plato con relieves que hace que tu perro o gato coma más despacio mientras se entretiene. Sirve para comida húmeda, concentrado triturado o premios cremosos, y su ventosa se fija en superficies lisas. Muy útil para distraerlo en el baño, el cepillado o el corte de uñas.",
+    precio: 45900,
+    beneficios: [
+      "Relieves para comer despacio",
+      "Base con ventosa",
+      "Silicona flexible y lavable",
+      "Distrae en el baño o cepillado",
+    ],
+    incluye: ["1 comedero lento"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/comedero-lento-de-silicona-con-ventosa.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2223020/7aae1699-4cff-4fd1-b20d-7e0538dc1556.png"],
+  },
+  {
+    // Dropi: $41.000
+    slug: "comedero-elevado-doble-para-mascotas",
+    dropiId: 2280706,
+    nombre: "Comedero elevado doble para mascotas",
+    resumen: "Agua y comida a buena altura y sin regueros.",
+    descripcion:
+      "Estación con dos tazones de acero inoxidable desmontables para servir agua y comida al mismo tiempo. La estructura los mantiene elevados y la bandeja inferior recoge lo que se riega, así el piso queda limpio. Pensado para gatos y perros pequeños. El color se envía según disponibilidad.",
+    precio: 73900,
+    beneficios: [
+      "Dos tazones de acero inoxidable",
+      "Altura más cómoda",
+      "Bandeja que recoge regueros",
+      "Se desarma para lavar",
+    ],
+    incluye: ["1 base elevada", "2 tazones de acero inoxidable"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/comedero-elevado-doble-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2280706/8d12d5f7-b419-4dd8-95e1-f6a7db7d81ca.jpg"],
+  },
+  {
+    // Dropi: $39.800
+    slug: "perfume-d-orsay-de-esika-90-ml",
+    dropiId: 2230176,
+    nombre: "Perfume D'Orsay de Ésika 90 ml",
+    resumen: "Clásico masculino, herbal y elegante.",
+    descripcion:
+      "Fragancia masculina de Ésika con aroma herbal aromático para hombres que buscan elegancia y frescura. Abre con bergamota, limón y lavanda, y deja un fondo de vetiver, sándalo y roble. Frasco de 90 ml. Aplícalo en cuello y muñecas, sin frotar.",
+    precio: 71900,
+    beneficios: [
+      "Marca Ésika",
+      "Aroma herbal aromático",
+      "Frasco de 90 ml",
+      "Para el día o la noche",
+    ],
+    incluye: ["1 perfume D'Orsay de 90 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC83895-18CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-d-orsay-de-esika-90-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2230176/1bc34cd8-c6ea-4b21-ac6f-0c491493e3a4.jpg"],
+  },
+  {
+    // Dropi: $34.000
+    slug: "perfume-winner-sport-de-esika-100-ml",
+    dropiId: 2230188,
+    nombre: "Perfume Winner Sport de Ésika 100 ml",
+    resumen: "Fresco y enérgico para el día a día.",
+    descripcion:
+      "Perfume masculino de Ésika para hombres activos, con aroma herbal aromático. Combina bergamota, limón, mandarina y piña con salvia y cedro, sobre un fondo de almizcle y vetiver. Frasco de 100 ml con atomizador, ideal para la oficina o después del deporte.",
+    precio: 61900,
+    beneficios: [
+      "Marca Ésika",
+      "Salida cítrica y fresca",
+      "Frasco de 100 ml",
+      "Ideal para uso diario",
+    ],
+    incluye: ["1 perfume Winner Sport de 100 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC98782-20CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-winner-sport-de-esika-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2230188/75cbd9b0-030d-4e2b-af2a-e21049ef9656.webp"],
+  },
+  {
+    // Dropi: $114.000
+    slug: "pack-x3-perfume-d-orsay-de-esika-90-ml",
+    dropiId: 2231048,
+    nombre: "Pack x3 perfume D'Orsay de Ésika 90 ml",
+    resumen: "Tres frascos: para ti y para regalar.",
+    descripcion:
+      "Tres frascos de 90 ml de D'Orsay de Ésika, el clásico masculino de aroma herbal aromático con notas de verbena y roble. Rinde para varios meses o sirve para tener listos los regalos de papá, pareja y amigos.",
+    precio: 205900,
+    beneficios: [
+      "Tres frascos de 90 ml",
+      "Marca Ésika",
+      "Verbena y roble",
+      "Ideal para regalar",
+    ],
+    incluye: ["3 perfumes D'Orsay de 90 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC83895-18CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/pack-x3-perfume-d-orsay-de-esika-90-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2231048/cfd552d1-06e2-43c3-9a56-4f03eed7bc34.webp"],
+  },
+  {
+    // Dropi: $100.000
+    slug: "pack-x3-perfume-winner-sport-de-esika-100-ml",
+    dropiId: 2231053,
+    nombre: "Pack x3 perfume Winner Sport de Ésika 100 ml",
+    resumen: "Tres frascos del aroma más deportivo.",
+    descripcion:
+      "Tres frascos de 100 ml de Winner Sport de Ésika, fragancia masculina herbal aromática con salvia y cedro que transmite energía y frescura. Perfecto para quien lo usa a diario o para repartir en regalos. Se aplica en cuello, muñecas y detrás de las orejas.",
+    precio: 180900,
+    beneficios: [
+      "Tres frascos de 100 ml",
+      "Marca Ésika",
+      "Salvia y cedro",
+      "Aroma fresco de uso diario",
+    ],
+    incluye: ["3 perfumes Winner Sport de 100 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC98782-20CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/pack-x3-perfume-winner-sport-de-esika-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2231053/98781d0b-e89f-4639-82e0-217cd33316ff.webp"],
+  },
+  {
+    // Dropi: $96.000
+    slug: "combo-d-orsay-winner-sport-y-nitro",
+    dropiId: 2231071,
+    nombre: "Combo D'Orsay, Winner Sport y Nitro",
+    resumen: "Tres perfumes de hombre, uno para cada plan.",
+    descripcion:
+      "Combo con tres fragancias masculinas de marca: D'Orsay de Ésika (90 ml) para ocasiones elegantes, Winner Sport de Ésika (100 ml) para el día a día y Nitro de Cyzone (100 ml) para salir. Una colección completa para estrenar o regalar.",
+    precio: 172900,
+    beneficios: [
+      "Tres aromas diferentes",
+      "Marcas Ésika y Cyzone",
+      "290 ml en total",
+      "Regalo completo",
+    ],
+    incluye: ["1 D'Orsay de 90 ml", "1 Winner Sport de 100 ml", "1 Nitro de 100 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC83895-18CO, NSOC98782-20CO y NSOC11156-04CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/combo-d-orsay-winner-sport-y-nitro.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2231071/3d9f71b8-f3eb-4e49-a90c-06de363fddaf.webp"],
+  },
+  {
+    // Dropi: $25.000
+    slug: "perfume-nitro-de-cyzone-100-ml",
+    dropiId: 2230197,
+    nombre: "Perfume Nitro de Cyzone 100 ml",
+    resumen: "Juvenil, fresco y fácil de usar.",
+    descripcion:
+      "Nitro es una fragancia fresca y juvenil de Cyzone, versátil para el estudio, el trabajo o una salida con amigos. Viene en frasco negro de 100 ml con atomizador. Aplícala en cuello, muñecas y detrás de las orejas; evita la piel irritada.",
+    precio: 45900,
+    beneficios: [
+      "Marca Cyzone",
+      "Aroma fresco y juvenil",
+      "Frasco de 100 ml",
+      "Con atomizador",
+    ],
+    incluye: ["1 perfume Nitro de 100 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC11156-04CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-nitro-de-cyzone-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2230197/80eb9f8d-25c4-4323-8f4a-9551ab5b9798.jpg"],
+  },
+  {
+    // Dropi: $72.000
+    slug: "pack-x3-perfume-nitro-de-cyzone-100-ml",
+    dropiId: 2231061,
+    nombre: "Pack x3 perfume Nitro de Cyzone 100 ml",
+    resumen: "Tres frascos de Nitro a mejor precio.",
+    descripcion:
+      "Tres frascos de 100 ml de Nitro de Cyzone, fragancia masculina fresca y juvenil pensada para el uso diario. Lleva uno para la casa, otro para el trabajo y otro para regalar. Cada frasco es de vidrio con vaporizador.",
+    precio: 129900,
+    beneficios: [
+      "Tres frascos de 100 ml",
+      "Marca Cyzone",
+      "Aroma fresco de uso diario",
+      "Frascos de vidrio con vaporizador",
+    ],
+    incluye: ["3 perfumes Nitro de 100 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC11156-04CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/pack-x3-perfume-nitro-de-cyzone-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2231061/0788b74e-cb53-478e-8091-6312dfcb580a.webp"],
+  },
+  {
+    // Dropi: $30.000
+    slug: "perfume-dancing-de-cyzone-para-mujer",
+    dropiId: 1777640,
+    nombre: "Perfume Dancing de Cyzone para mujer",
+    resumen: "Floral y cítrico, lleno de alegría.",
+    descripcion:
+      "Perfume femenino de Cyzone con aroma floral: notas cítricas y pétalos de rosa para una mujer alegre que vive el presente. Ligero para el día y agradable para salir. Aplícalo en cuello y muñecas después del baño para que dure más.",
+    precio: 54900,
+    beneficios: [
+      "Marca Cyzone",
+      "Notas cítricas y de rosa",
+      "Aroma floral",
+      "Para el día",
+    ],
+    incluye: ["1 perfume Dancing"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC07707-04PE",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-dancing-de-cyzone-para-mujer.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1777640/1746057201images.jpeg"],
+  },
+  {
+    // Dropi: $20.000
+    slug: "perfume-dancing-night-de-cyzone-90-ml",
+    dropiId: 2230201,
+    nombre: "Perfume Dancing Night de Cyzone 90 ml",
+    resumen: "Dulce y oriental para la noche.",
+    descripcion:
+      "Fragancia femenina de Cyzone con aroma oriental dulce, de notas de ciruela y vainilla. Es para mujeres divertidas y espontáneas que disfrutan la noche con estilo y confianza. Frasco de 90 ml con atomizador.",
+    precio: 36900,
+    beneficios: [
+      "Marca Cyzone",
+      "Ciruela y vainilla",
+      "Frasco de 90 ml",
+      "Ideal para la noche",
+    ],
+    incluye: ["1 perfume Dancing Night de 90 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC3178-00CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-dancing-night-de-cyzone-90-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2230201/88365715-6a73-46b6-9282-e908d98e3186.jpg"],
+  },
+  {
+    // Dropi: $13.000
+    slug: "body-splash-trendy-coral-250-ml",
+    dropiId: 2021417,
+    nombre: "Body splash Trendy Coral 250 ml",
+    resumen: "Dulce y amaderado en tamaño grande.",
+    descripcion:
+      "Splash corporal Trendy en presentación de 250 ml con aroma dulce y amaderado: lavanda, coco, vainilla y pera. Es más ligero que un perfume, así que puedes aplicarlo en todo el cuerpo después del baño y repetir durante el día.",
+    precio: 34900,
+    beneficios: [
+      "Presentación de 250 ml",
+      "Lavanda, coco, vainilla y pera",
+      "Aroma ligero",
+      "Para todo el cuerpo",
+    ],
+    incluye: ["1 body splash Coral de 250 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC25118-23CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-splash-trendy-coral-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2021417/17655750471733349676BSC12331-416x416.jpg"],
+  },
+  {
+    // Dropi: $36.000
+    slug: "body-splash-trendy-edicion-flores",
+    dropiId: 2013631,
+    nombre: "Body splash Trendy edición flores",
+    resumen: "Frescura ligera para después del baño.",
+    descripcion:
+      "Splash corporal de Trendy en frasco transparente decorado con flores y atomizador. Deja un aroma suave y fresco sobre la piel, perfecto para después del baño o para retocarte durante el día. Cabe en el bolso o en la maleta del gimnasio.",
+    precio: 64900,
+    beneficios: [
+      "Marca Trendy",
+      "Aroma suave y ligero",
+      "Con atomizador",
+      "Se reaplica durante el día",
+    ],
+    incluye: ["1 body splash Trendy"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC25118-23CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/body-splash-trendy-edicion-flores.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013631/1764709898BODYSPLASHTRENDY03_102.webp"],
+  },
+  {
+    // Dropi: $27.000
+    slug: "perfume-capilar-milagros-martina-120-ml",
+    dropiId: 2304249,
+    nombre: "Perfume capilar Milagros Martina 120 ml",
+    resumen: "Fresco y dulce para tu cabello.",
+    descripcion:
+      "Perfume de Milagros creado para el cabello, con una fragancia fresca, dulce y delicada. Rocíalo a distancia sobre el pelo húmedo o seco para quitar olores del ambiente y llevar un aroma agradable todo el día. Frasco de 120 ml.",
+    precio: 48900,
+    beneficios: [
+      "Marca Milagros",
+      "Creado para el cabello",
+      "Aroma fresco y dulce",
+      "Frasco de 120 ml",
+    ],
+    incluye: ["1 perfume capilar Martina de 120 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC17344-22CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-capilar-milagros-martina-120-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304249/bcb2ce02-bebd-45b9-80c5-09e5dd0e29b6.webp"],
+  },
+  {
+    // Dropi: $27.000
+    slug: "perfume-capilar-milagros-sublime-120-ml",
+    dropiId: 2304251,
+    nombre: "Perfume capilar Milagros Sublime 120 ml",
+    resumen: "Floral y envolvente.",
+    descripcion:
+      "Perfume capilar de Milagros con aroma elegante, floral y envolvente. Su fórmula ligera perfuma y refresca el cabello sin dejarlo pesado. Úsalo al terminar de peinarte o antes de salir, rociando a unos 20 cm. Frasco de 120 ml.",
+    precio: 48900,
+    beneficios: [
+      "Marca Milagros",
+      "Aroma floral elegante",
+      "Fórmula ligera",
+      "Frasco de 120 ml",
+    ],
+    incluye: ["1 perfume capilar Sublime de 120 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC17344-22CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-capilar-milagros-sublime-120-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304251/046b41df-6a80-4262-9a60-1c9860ab2ad1.webp"],
+  },
+  {
+    // Dropi: $27.000
+    slug: "perfume-capilar-milagros-majestuosa-120-ml",
+    dropiId: 2304247,
+    nombre: "Perfume capilar Milagros Majestuosa 120 ml",
+    resumen: "Un toque de aroma que acompaña tu peinado.",
+    descripcion:
+      "Perfume capilar de Milagros en la referencia Majestuosa, para complementar tu rutina de belleza y dejar el cabello con un aroma especial. Aplícalo después de peinarte o cuando quieras refrescar el pelo entre lavados. Frasco de 120 ml.",
+    precio: 48900,
+    beneficios: [
+      "Marca Milagros",
+      "Refresca entre lavados",
+      "Fácil de aplicar",
+      "Frasco de 120 ml",
+    ],
+    incluye: ["1 perfume capilar Majestuosa de 120 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC17344-22CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-capilar-milagros-majestuosa-120-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304247/470e97b6-e420-427f-abd2-2496b54abf07.webp"],
+  },
+  {
+    // Dropi: $27.000
+    slug: "perfume-capilar-milagros-irresistible-120-ml",
+    dropiId: 2304246,
+    nombre: "Perfume capilar Milagros Irresistible 120 ml",
+    resumen: "El detalle final de tu rutina.",
+    descripcion:
+      "Perfume capilar de Milagros en la referencia Irresistible, pensado para quienes quieren que su fragancia se note al mover el cabello. Rocía de medios a puntas, sobre pelo húmedo o seco, y listo. Frasco de 120 ml para usar a diario.",
+    precio: 48900,
+    beneficios: [
+      "Marca Milagros",
+      "Para pelo húmedo o seco",
+      "Uso diario",
+      "Frasco de 120 ml",
+    ],
+    incluye: ["1 perfume capilar Irresistible de 120 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC17344-22CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-capilar-milagros-irresistible-120-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304246/7e919567-9a38-4e5f-aaa8-b54ce1f751a7.webp"],
+  },
+  {
+    // Dropi: $28.000
+    slug: "perfume-capilar-milagros-bali-120-ml",
+    dropiId: 2304244,
+    nombre: "Perfume capilar Milagros Bali 120 ml",
+    resumen: "Aroma tropical y exótico.",
+    descripcion:
+      "Perfume capilar de Milagros con una fragancia fresca, floral y exótica inspirada en las islas. Perfuma el cabello y deja una sensación suave sin apelmazarlo. Ideal para el clima cálido, la playa o después del gimnasio. Frasco de 120 ml.",
+    precio: 50900,
+    beneficios: [
+      "Marca Milagros",
+      "Aroma floral y exótico",
+      "Sensación ligera",
+      "Frasco de 120 ml",
+    ],
+    incluye: ["1 perfume capilar Bali de 120 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC17344-22CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-capilar-milagros-bali-120-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304244/1b8ed864-e9d1-46c5-b5f2-bc73a25f5313.webp"],
+  },
+  {
+    // Dropi: $27.000
+    slug: "perfume-capilar-milagros-gold-120-ml",
+    dropiId: 2304245,
+    nombre: "Perfume capilar Milagros Gold 120 ml",
+    resumen: "Notas herbales, limpias y sofisticadas.",
+    descripcion:
+      "Perfume capilar de Milagros con notas herbales y frescas para quienes prefieren un aroma limpio y sofisticado. Aporta brillo y un acabado ligero, sin sensación grasa. Rocíalo a distancia sobre el cabello seco o húmedo. Frasco de 120 ml.",
+    precio: 48900,
+    beneficios: [
+      "Marca Milagros",
+      "Notas herbales y frescas",
+      "Sin sensación grasa",
+      "Frasco de 120 ml",
+    ],
+    incluye: ["1 perfume capilar Gold de 120 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC17344-22CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-capilar-milagros-gold-120-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304245/646f968a-7afa-4ad0-8c6e-0bee56fd2823.webp"],
+  },
+  {
+    // Dropi: $24.000
+    slug: "perfume-capilar-de-coco-mariana-zapata",
+    dropiId: 2304219,
+    nombre: "Perfume capilar de coco Mariana Zapata",
+    resumen: "Aroma a coco con termoprotector.",
+    descripcion:
+      "Perfume capilar con aroma tropical a coco y función termoprotectora, para aplicar antes de usar secador o plancha. Perfuma el cabello y complementa tu rutina de peinado en un solo paso. Distribúyelo bien de medios a puntas.",
+    precio: 43900,
+    beneficios: [
+      "Aroma a coco",
+      "Con termoprotector",
+      "Perfuma y prepara para el calor",
+      "Marca Mariana Zapata",
+    ],
+    incluye: ["1 perfume capilar de coco"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC10390-21CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-capilar-de-coco-mariana-zapata.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304219/6ec2bc20-5ee1-4307-bedf-a369e1e9d066.webp"],
+  },
+  {
+    // Dropi: $24.000
+    slug: "perfume-capilar-candy-mariana-zapata",
+    dropiId: 2304220,
+    nombre: "Perfume capilar Candy Mariana Zapata",
+    resumen: "Dulce como un caramelo, con termoprotector.",
+    descripcion:
+      "Perfume capilar de aroma dulce tipo caramelo con función termoprotectora. Aplícalo sobre el cabello antes del secador o la plancha, o úsalo solo para refrescar el aroma durante el día. Una opción práctica para quienes aman las fragancias dulces.",
+    precio: 43900,
+    beneficios: [
+      "Aroma dulce",
+      "Con termoprotector",
+      "Para antes de peinar",
+      "Marca Mariana Zapata",
+    ],
+    incluye: ["1 perfume capilar Candy"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC10390-21CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-capilar-candy-mariana-zapata.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304220/8eac4e2f-e44d-452f-8e83-f39548b61ce1.webp"],
+  },
+  {
+    // Dropi: $24.000
+    slug: "perfume-capilar-de-sandia-mariana-zapata",
+    dropiId: 2304221,
+    nombre: "Perfume capilar de sandía Mariana Zapata",
+    resumen: "Frutal y fresco, con termoprotector.",
+    descripcion:
+      "Perfume capilar con fragancia frutal a sandía y función termoprotectora. Refresca el cabello, lo deja con un aroma alegre y acompaña el uso de secador o plancha. Rocíalo de medios a puntas y peina para repartirlo.",
+    precio: 43900,
+    beneficios: [
+      "Aroma a sandía",
+      "Con termoprotector",
+      "Sensación fresca",
+      "Marca Mariana Zapata",
+    ],
+    incluye: ["1 perfume capilar de sandía"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC10390-21CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-capilar-de-sandia-mariana-zapata.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304221/7b6c4dcc-3cdd-48d4-8b11-f9bf145d2b5d.webp"],
+  },
+  {
+    // Dropi: $33.213
+    slug: "perfume-capilar-praia-de-la-pocion-100-ml",
+    dropiId: 1834280,
+    nombre: "Perfume capilar Praia de La Poción 100 ml",
+    resumen: "Tropical y ligero para el cabello.",
+    descripcion:
+      "Perfume capilar de La Poción con fragancia ligera y tropical que ayuda a neutralizar olores y aporta suavidad sin resecar. Práctico para usar durante el día, después del gimnasio o en ambientes abiertos. Apto para todo tipo de cabello. Frasco de 100 ml.",
+    precio: 59900,
+    beneficios: [
+      "Marca La Poción",
+      "Aroma tropical",
+      "Para todo tipo de cabello",
+      "Frasco de 100 ml",
+    ],
+    incluye: ["1 perfume capilar Praia de 100 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC13407-22CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-capilar-praia-de-la-pocion-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1834280/1748530312PARIA%2012.jpg"],
+  },
+  {
+    // Dropi: $33.213
+    slug: "perfume-capilar-boreal-de-la-pocion-100-ml",
+    dropiId: 2013136,
+    nombre: "Perfume capilar Boreal de La Poción 100 ml",
+    resumen: "Vibrante, limpio y moderno.",
+    descripcion:
+      "Perfume capilar de La Poción con una fragancia vibrante y energética. Ayuda a neutralizar olores, aporta suavidad y deja un aroma limpio en el cabello durante el día. Se aplica a distancia sobre pelo seco o húmedo. Frasco de 100 ml.",
+    precio: 59900,
+    beneficios: [
+      "Marca La Poción",
+      "Aroma limpio y moderno",
+      "Ayuda a neutralizar olores",
+      "Frasco de 100 ml",
+    ],
+    incluye: ["1 perfume capilar Boreal de 100 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC22262-23CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-capilar-boreal-de-la-pocion-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013136/1764683678Boreal.webp"],
+  },
+  {
+    // Dropi: $49.000
+    slug: "perfume-capilar-de-miel-click-hair-100-ml",
+    dropiId: 2304330,
+    nombre: "Perfume capilar de miel Click Hair 100 ml",
+    resumen: "Miel, caramelo y vainilla para tu cabello.",
+    descripcion:
+      "Perfume capilar de Click Hair con aroma cálido a miel y matices de caramelo, ámbar y vainilla. Aplica de 3 a 6 atomizaciones a unos 30 cm, con el cabello húmedo o seco, y peina para distribuir. No deja sensación grasa. Frasco de 100 ml.",
+    precio: 88900,
+    beneficios: [
+      "Marca Click Hair",
+      "Miel, caramelo y vainilla",
+      "No engrasa el cabello",
+      "Frasco de 100 ml",
+    ],
+    incluye: ["1 perfume capilar de miel de 100 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    invima: "NSOC45861-25CO",
+    categoria: "Perfumes",
+    imagenes: ["/productos/perfume-capilar-de-miel-click-hair-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304330/61faff5f-e59a-4abe-bf38-43604c839bbb.webp"],
+  },
+  {
+    // Dropi: $11.000
+    slug: "ambientador-en-spray-aroma-a-carro-nuevo",
+    dropiId: 2109388,
+    nombre: "Ambientador en spray aroma a carro nuevo",
+    resumen: "Tu carro con olor a recién salido del concesionario.",
+    descripcion:
+      "Fragancia en spray para el carro con ese aroma limpio y moderno de vehículo nuevo. Rocía un poco sobre tapetes o tapicería, prueba antes en una zona oculta y ventila unos minutos. Es un ambientador: no es para aplicar sobre la piel.",
+    precio: 34900,
+    beneficios: [
+      "Aroma a carro nuevo",
+      "Frasco pequeño con atomizador",
+      "Fácil de llevar en la guantera",
+      "Solo para ambientar",
+    ],
+    incluye: ["1 ambientador en spray"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/ambientador-en-spray-aroma-a-carro-nuevo.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2109388/1773784126carro.jpg"],
+  },
+  {
+    // Dropi: $11.000
+    slug: "ambientador-en-spray-aroma-a-cafe",
+    dropiId: 2109318,
+    nombre: "Ambientador en spray aroma a café",
+    resumen: "Olor a café recién tostado en casa.",
+    descripcion:
+      "Fragancia en spray con aroma a café: notas tostadas, dulces y ligeramente amargas que dan calidez a la cocina, la sala o el carro. Un buen detalle para amantes del café. Es un ambientador: no es para aplicar sobre la piel.",
+    precio: 34900,
+    beneficios: [
+      "Aroma a café tostado",
+      "Frasco pequeño con atomizador",
+      "Para casa, oficina o carro",
+      "Solo para ambientar",
+    ],
+    incluye: ["1 ambientador en spray"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/ambientador-en-spray-aroma-a-cafe.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2109318/1773780924ca.jpg"],
+  },
+  {
+    // Dropi: $11.000
+    slug: "ambientador-en-spray-aroma-a-vainilla",
+    dropiId: 2122294,
+    nombre: "Ambientador en spray aroma a vainilla",
+    resumen: "Calidez dulce y cremosa para tus espacios.",
+    descripcion:
+      "Fragancia en spray de vainilla, dulce y cremosa, que recuerda a postres recién horneados. Rocíala en la habitación, la sala o el carro para un ambiente acogedor. Es un ambientador: no es para aplicar sobre la piel.",
+    precio: 34900,
+    beneficios: [
+      "Aroma dulce a vainilla",
+      "Frasco pequeño con atomizador",
+      "Para casa, oficina o carro",
+      "Solo para ambientar",
+    ],
+    incluye: ["1 ambientador en spray"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/ambientador-en-spray-aroma-a-vainilla.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2122294/1775075584278b39f2-4fbb-4cb4-a60b-368db0cc85f5.jpg"],
+  },
+  {
+    // Dropi: $11.000
+    slug: "ambientador-en-spray-aroma-a-fresa",
+    dropiId: 2119485,
+    nombre: "Ambientador en spray aroma a fresa",
+    resumen: "Dulce, jugoso y alegre.",
+    descripcion:
+      "Fragancia en spray de fresa, ligera y dulce como la fruta recién cortada. Refresca clósets, habitaciones o el interior del carro con un par de atomizaciones. Es un ambientador: no es para aplicar sobre la piel.",
+    precio: 34900,
+    beneficios: [
+      "Aroma a fresa",
+      "Frasco pequeño con atomizador",
+      "Para casa, oficina o carro",
+      "Solo para ambientar",
+    ],
+    incluye: ["1 ambientador en spray"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/ambientador-en-spray-aroma-a-fresa.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2119485/1774889807a7437810-3627-4b2c-899a-607103e696f1.jpg"],
+  },
+  {
+    // Dropi: $11.000
+    slug: "ambientador-en-spray-aroma-a-mango",
+    dropiId: 2119512,
+    nombre: "Ambientador en spray aroma a mango",
+    resumen: "Frutal y luminoso, como un día de sol.",
+    descripcion:
+      "Fragancia en spray de mango maduro, jugosa y dulce, con un toque floral suave. Dale un aire tropical a la sala, el baño o el carro en segundos. Es un ambientador: no es para aplicar sobre la piel.",
+    precio: 34900,
+    beneficios: [
+      "Aroma a mango",
+      "Frasco pequeño con atomizador",
+      "Para casa, oficina o carro",
+      "Solo para ambientar",
+    ],
+    incluye: ["1 ambientador en spray"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/ambientador-en-spray-aroma-a-mango.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2119512/17748912214c6d8acb-852f-4f8b-ac72-636b6a12fca3.jpg"],
+  },
+  {
+    // Dropi: $11.000
+    slug: "ambientador-en-spray-aroma-a-sandalo",
+    dropiId: 2122254,
+    nombre: "Ambientador en spray aroma a sándalo",
+    resumen: "Madera cálida para un ambiente tranquilo.",
+    descripcion:
+      "Fragancia en spray de sándalo, amaderada y elegante, para crear un ambiente sereno en la habitación, el estudio o tu espacio de yoga. Unas pocas atomizaciones son suficientes. Es un ambientador: no es para aplicar sobre la piel.",
+    precio: 34900,
+    beneficios: [
+      "Aroma amaderado a sándalo",
+      "Frasco pequeño con atomizador",
+      "Para casa, oficina o carro",
+      "Solo para ambientar",
+    ],
+    incluye: ["1 ambientador en spray"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/ambientador-en-spray-aroma-a-sandalo.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2122254/1775071673dae58f0a-752b-4f0b-8c0b-11ea2e3c04f5.jpg"],
+  },
+  {
+    // Dropi: $11.000
+    slug: "ambientador-en-spray-aroma-a-manzana-verde",
+    dropiId: 2109226,
+    nombre: "Ambientador en spray aroma a manzana verde",
+    resumen: "Fresco, ácido y limpio.",
+    descripcion:
+      "Fragancia en spray de manzana verde con matices herbales y un toque dulce. Deja sensación de limpieza en el baño, la cocina o el carro con un par de atomizaciones. Es un ambientador: no es para aplicar sobre la piel.",
+    precio: 34900,
+    beneficios: [
+      "Aroma a manzana verde",
+      "Frasco pequeño con atomizador",
+      "Para casa, oficina o carro",
+      "Solo para ambientar",
+    ],
+    incluye: ["1 ambientador en spray"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Perfumes",
+    imagenes: ["/productos/ambientador-en-spray-aroma-a-manzana-verde.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2109226/1773777325manzana%20verde.jpg"],
+  },
 ];
 
 /** Productos a la venta: todo el catálogo menos los ocultos. */
 export const PRODUCTOS: Producto[] = CATALOGO.filter((p) => !p.oculto);
 
 /** Secciones de la tienda, en el orden en que aparecen en el inicio. */
-export const SECCIONES = ["Cocina", "Casa", "Skincare y belleza", "Cafeteros", "Niños", "Mascotas", "Gimnasio", "Tecnología"] as const;
+export const SECCIONES = ["Cocina", "Casa", "Skincare y belleza", "Perfumes", "Cafeteros", "Niños", "Mascotas", "Gimnasio", "Tecnología"] as const;
 export type Seccion = (typeof SECCIONES)[number];
 
 /** Página propia de cada sección (/categoria/[slug]): textos del banner y de los buscadores. */
@@ -2688,6 +6038,12 @@ export const CATEGORIAS: Record<Seccion, { slug: string; titulo: string; lema: s
     titulo: "Skincare y belleza",
     lema: "Tu rutina de cuidado, simple y directo a tu puerta.",
     descripcion: "Skincare, maquillaje y cuidado personal con pago contra entrega en toda Colombia.",
+  },
+  Perfumes: {
+    slug: "perfumes",
+    titulo: "Perfumes",
+    lema: "Fragancias de marca con registro INVIMA y ambientadores para tu carro y tu casa.",
+    descripcion: "Perfumes, splash y perfumes capilares de marca con notificación sanitaria INVIMA, y ambientadores en spray. Envío a toda Colombia.",
   },
   Cafeteros: {
     slug: "cafeteros",
