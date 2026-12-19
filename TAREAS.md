@@ -48,7 +48,6 @@
 | 8 productos nuevos de Dropi: secciones Gimnasio y Tecnología | Claude | hecho | 2026-11-12 |
 | Aprobar precios de los 8 productos de Gimnasio y Tecnología | Dueño | hecho | 2026-11-12 |
 | Carrito de varios productos (pedido, Bold y registro) y lista de deseos | Claude | hecho | 2026-11-12 |
-| Perfumes: conseguir proveedor con originales o marca propia (los de Dropi son imitaciones) | Dueño | pendiente | |
 | Portada sin la foto de la picadora | Claude | hecho | 2026-11-12 |
 | Modo administrador en /admin para cambiar precios (código) | Claude | hecho | 2026-11-12 |
 | Sección Audífonos con 4 productos de Dropi | Claude | hecho | 2026-11-12 |
@@ -63,7 +62,9 @@
 | Secciones Casa, Niños y Mascotas con 20 productos de Dropi cada una y portadas de estudio | Claude | hecho | 2026-12-18 |
 | Portada en modo tarjeta para cosmetiquera, shaker, cargador magnético y audífonos XO EV53 y V02 | Claude | hecho | 2026-12-18 |
 | Revisar precios de los 60 productos nuevos (regla 1,8 × costo, mínimo $34.900) | Dueño | pendiente | |
-| Sección Perfumes: conseguir proveedor de originales | Dueño | pendiente | |
+| Sección Perfumes con 23 fragancias de marca con INVIMA y 7 ambientadores | Claude | hecho | 2026-12-18 |
+| Mínimo 30 productos por sección, proteínas en Gimnasio y 49 descripciones ampliadas | Claude | hecho | 2026-12-18 |
+| Revisar precios de los 166 productos nuevos (regla 1,8 × costo, mínimo $34.900) | Dueño | pendiente | |
 | Filtros Chemex x40 en Cafeteros | Claude | hecho | 2026-12-18 |
 | Aprobar precio de los filtros Chemex x40 ($54.900) | Dueño | hecho | 2026-11-10 |
 | Confirmar existencias de los filtros Chemex x40 (el proveedor tenía 3 unidades en noviembre) para dejar de ocultarlos | Dueño | pendiente | |

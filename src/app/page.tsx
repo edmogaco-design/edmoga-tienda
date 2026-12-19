@@ -68,7 +68,7 @@ export default async function Inicio() {
           <h2 id="titulo-categorias" className="text-[28px] font-bold leading-tight text-ink">
             Compra por categoría
           </h2>
-          <ul className="mt-6 grid grid-cols-2 gap-4 md:grid-cols-4">
+          <ul className="mt-6 grid grid-cols-3 gap-3 sm:gap-4">
             {SECCIONES.map((s) => {
               const c = CATEGORIAS[s];
               const foto = PRODUCTOS.find((p) => p.categoria === s)?.imagenes[0];
