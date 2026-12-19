@@ -523,6 +523,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
     imagenes: [
+      "/productos/cosmetiquera-con-espejo-y-divisiones.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2307136/img_6ad7c468dff986.29682301_0.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2307136/img_6ad7c469592314.80436471_2.jpg",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2307136/img_6ad7c46938d538.38031111_1.jpg",
@@ -1290,6 +1291,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
     imagenes: [
+      "/productos/botella-shaker-con-compartimentos.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1331457/1728492380WhatsApp%20Image%202024-10-09%20at%205.53.19%20AM.jpeg",
     ],
   },
@@ -1358,6 +1360,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
     imagenes: [
+      "/productos/cargador-magnetico-inalambrico.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2280195/593449c5-b1fa-45de-9346-b668ec3179d1.webp",
     ],
   },
@@ -1425,6 +1428,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
     imagenes: [
+      "/productos/audifonos-inalambricos-xo-ev53.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2133590/1776720671D_NQ_NP_922381-MLA96849305027_102025-O.webp",
     ],
   },
@@ -1470,6 +1474,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
     imagenes: [
+      "/productos/audifonos-inalambricos-v02.webp",
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2220832/4d458d50-71ca-438e-8515-a4703628cd2d.jpeg",
     ],
   },
@@ -1493,13 +1498,1214 @@ const CATALOGO: Producto[] = [
     categoria: "Tecnología",
     imagenes: ["/productos/audifonos-de-cable-manos-libres-bt860.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2164905/17803487005138888920849386599.jpg"],
   },
+  // Secciones Casa, Niños y Mascotas, agregadas el 2026-12-18. Costo en Dropi en el comentario de cada uno.
+  {
+    // Dropi: $99.990
+    slug: "aspiradora-inteligente-para-hogar-2-en-1",
+    dropiId: 2176554,
+    nombre: "Aspiradora inteligente para hogar 2 en 1",
+    resumen: "Aspiradora automática para pisos que barre y recoge polvo en el hogar de forma práctica.",
+    descripcion:
+      "Recorre las habitaciones retirando pelusas y suciedad superficial en diferentes pisos del hogar. Su formato compacto le permite deslizarse debajo de muebles y camas sin dificultad.",
+    precio: 180900,
+    beneficios: [
+      "Aspirado continuo para pisos limpios",
+      "Diseño bajo que pasa bajo muebles",
+      "Operación simple con un solo toque",
+      "Ahorra tiempo en la limpieza diaria",
+    ],
+    incluye: ["1 aspiradora inteligente para hogar"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/aspiradora-inteligente-para-hogar-2-en-1.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2176554/1781371002WhatsApp%20Image%202026-06-12%20at%204.05.35%20PM%20(6).jpeg"],
+  },
+  {
+    // Dropi: $14.000
+    slug: "mini-aspiradora-portatil-hogar-y-carro",
+    dropiId: 1775075,
+    nombre: "Mini aspiradora portátil hogar y carro",
+    resumen: "Aspiradora de mano ligera para limpiar rincones, tapicería del auto y escritorios con rapidez.",
+    descripcion:
+      "Cuenta con boquilla estrecha para acceder a ranuras de asientos, esquinas y teclados con total comodidad. Su tamaño reducido permite guardarla en la guantera o en cualquier cajón de la casa.",
+    precio: 25900,
+    beneficios: [
+      "Llega a ranuras y esquinas difíciles",
+      "Fácil de transportar y manipular",
+      "Depósito cómodo de retirar y vaciar",
+      "Práctica para el carro y la oficina",
+    ],
+    incluye: ["1 mini aspiradora portátil"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/mini-aspiradora-portatil-hogar-y-carro.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1775075/1745872145IMG_0075.jpg"],
+  },
+  {
+    // Dropi: $27.000
+    slug: "estante-organizador-decorativo-tres-unidades",
+    dropiId: 875697,
+    nombre: "Estante organizador decorativo por tres unidades",
+    resumen: "Juego de tres repisas organizadoras para optimizar espacios y exhibir adornos en tus paredes.",
+    descripcion:
+      "Brinda superficies auxiliares para colocar plantas pequeñas, marcos de fotos o libros en salas y dormitorios. Su diseño sobrio complementa distintos estilos de ambientación interior.",
+    precio: 48900,
+    beneficios: [
+      "Aprovecha el espacio en muros y paredes",
+      "Juego completo de tres tamaños útiles",
+      "Fácil montaje en cualquier estancia",
+      "Aporta orden y estética al hogar",
+    ],
+    incluye: ["1 juego de 3 estantes decorativos"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/estante-organizador-decorativo-tres-unidades.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/875697/1716317707w=360,h=360,f=webp,fit=contain,q=85%20(4).jpeg"],
+  },
+  {
+    // Dropi: $19.000
+    slug: "espejo-decorativo-cuadrado-para-hogar",
+    dropiId: 2185657,
+    nombre: "Espejo decorativo cuadrado para hogar",
+    resumen: "Espejo de marco cuadrado ideal para ampliar la sensación de luz y espacio en pasillos y alcobas.",
+    descripcion:
+      "Refleja la luz natural aportando amplitud y elegancia a cualquier rincón de la casa. Se puede instalar con facilidad sobre muros de salas, baños o recibidores.",
+    precio: 34900,
+    beneficios: [
+      "Aporta luminosidad y sensación de amplitud",
+      "Marco cuadrado de estilo contemporáneo",
+      "Reflejo nítido y sin deformaciones",
+      "Fácil fijación en diversas superficies",
+    ],
+    incluye: ["1 espejo decorativo cuadrado"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/espejo-decorativo-cuadrado-para-hogar.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2185657/17824069375.jpg"],
+  },
+  {
+    // Dropi: $63.700
+    slug: "camara-de-seguridad-para-el-hogar",
+    dropiId: 239068,
+    nombre: "Cámara de seguridad para el hogar",
+    resumen: "Cámara de vigilancia interior para supervisar habitaciones y mantener la tranquilidad familiar.",
+    descripcion:
+      "Permite vigilar zonas clave de tu casa tanto de día como en condiciones de baja iluminación. Su instalación directa facilita monitorear accesos o áreas comunes con comodidad.",
+    precio: 114900,
+    beneficios: [
+      "Supervisión constante de áreas internas",
+      "Transmisión clara para mayor control",
+      "Ubicación flexible sobre mesas o muros",
+      "Mayor tranquilidad para la familia",
+    ],
+    incluye: ["1 cámara de seguridad para el hogar"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/camara-de-seguridad-para-el-hogar.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/239068/17019758171701975817WhatsApp%20Image%202023-04-19%20at%204.54.21%20PM.jpeg"],
+  },
+  {
+    // Dropi: $43.900
+    slug: "cinta-luz-neon-flex-cinco-metros",
+    dropiId: 1833115,
+    nombre: "Cinta de luz neón flex 5 metros",
+    resumen: "Tira luminosa flexible de 5 metros para crear siluetas e iluminar muebles y paredes con estilo.",
+    descripcion:
+      "Su cubierta moldeable permite diseñar figuras, letreros o perfilar bordes de techos y escritorios. Produce una luz continua y uniforme que transforma la atmósfera de cualquier habitación.",
+    precio: 79900,
+    beneficios: [
+      "Estructura flexible fácil de moldear",
+      "Luz homogénea y de tono llamativo",
+      "Largo de 5 metros para cubrir áreas",
+      "Bajo consumo energético en el hogar",
+    ],
+    incluye: ["1 cinta de luz neón flex de 5 metros"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/cinta-luz-neon-flex-cinco-metros.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1833115/1748378157Copia%20de%2023%20de%20mayo%20(1).jpg"],
+  },
+  {
+    // Dropi: $54.999
+    slug: "zapatero-perchero-organizador-cinco-niveles",
+    dropiId: 908734,
+    nombre: "Zapatero perchero organizador cinco niveles",
+    resumen: "Mueble multifuncional con 5 niveles de baldas y ganchos superiores para calzado y abrigos.",
+    descripcion:
+      "Reúne en un solo punto el guardado de chaquetas, bolsos y pares de zapatos al llegar a casa. Su diseño vertical ahorra valioso espacio en pasillos estrechos o recibidores.",
+    precio: 99900,
+    beneficios: [
+      "Cinco niveles para ordenar varios pares",
+      "Ganchos altos para chaquetas y bolsos",
+      "Estructura vertical que ahorra suelo",
+      "Mantiene la entrada siempre despejada",
+    ],
+    incluye: ["1 zapatero perchero de 5 niveles"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/zapatero-perchero-organizador-cinco-niveles.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/908734/17178663645%20niveless.PNG"],
+  },
+  {
+    // Dropi: $24.900
+    slug: "dispensador-de-jabon-organizador-tres-en-uno",
+    dropiId: 2194730,
+    nombre: "Dispensador de jabón 3 en 1 organizador",
+    resumen: "Accesorio para lavaplatos que integra dispensador de jabón y compartimientos para esponjas.",
+    descripcion:
+      "Mantiene el jabón líquido al alcance mientras ofrece espacios ventilados para estropajos y bayetillas. Evita encharcamientos alrededor del grifo manteniendo seca la superficie de la cocina.",
+    precio: 44900,
+    beneficios: [
+      "Dispensado con presión suave y directa",
+      "Espacio dedicado para esponja y cepillo",
+      "Reduce el desorden sobre el mesón",
+      "Desarmable para un aseo periódico fácil",
+    ],
+    incluye: ["1 dispensador de jabón con organizador"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/dispensador-de-jabon-organizador-tres-en-uno.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2194730/1783388983dispensador-de-jabon-para-platos-3-en-1.webp"],
+  },
+  {
+    // Dropi: $19.000
+    slug: "organizador-de-cajon-para-hogar",
+    dropiId: 1895270,
+    nombre: "Organizador de cajón para hogar",
+    resumen: "Separador de compartimientos para clasificar ropa interior, accesorios o cubiertos en cajones.",
+    descripcion:
+      "Permite clasificar pequeñas prendas o utensilios evitando que se mezclen al abrir y cerrar el cajón. Se adapta con facilidad a gavetas de dormitorios, tocadores y cocinas.",
+    precio: 34900,
+    beneficios: [
+      "Mantiene divisiones claras y ordenadas",
+      "Aprovecha cada rincón de la gaveta",
+      "Facilita encontrar prendas al instante",
+      "Material ligero y de fácil limpieza",
+    ],
+    incluye: ["1 organizador de cajón"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/organizador-de-cajon-para-hogar.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1895270/1754677380Captura%20de%20pantalla%202025-08-08%20131704.png"],
+  },
+  {
+    // Dropi: $60.000
+    slug: "organizador-de-zapatos-diez-niveles",
+    dropiId: 1763206,
+    nombre: "Organizador de zapatos diez niveles",
+    resumen: "Zapatero vertical de 10 niveles diseñado para almacenar calzado de toda la familia en orden.",
+    descripcion:
+      "Su gran capacidad permite acomodar pares variados ocupando una mínima superficie en el dormitorio. Los estantes modulares mantienen los zapatos ventilados y siempre visibles.",
+    precio: 108900,
+    beneficios: [
+      "Capacidad para múltiples pares a la vez",
+      "Aprovecha la altura de armarios y cuartos",
+      "Estructura ligera fácil de cambiar de sitio",
+      "Calzado a la vista y bien protegido",
+    ],
+    incluye: ["1 organizador de zapatos de 10 niveles"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/organizador-de-zapatos-diez-niveles.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1763206/1745428030Captura%20de%20pantalla%202025-04-21%20141435.png"],
+  },
+  {
+    // Dropi: $17.000
+    slug: "gancho-soporte-organizador-con-ventosas",
+    dropiId: 1917200,
+    nombre: "Gancho soporte organizador con ventosas",
+    resumen: "Gancho adhesivo por succión para colgar toallas y utensilios sin necesidad de perforar paredes.",
+    descripcion:
+      "Se fija firmemente sobre baldosas, vidrios o espejos gracias a su mecanismo de succión al vacío. Ideal para colgar toallas en el baño o limpiones en la cocina sin dañar azulejos.",
+    precio: 30900,
+    beneficios: [
+      "Instalación sin taladros ni clavos",
+      "Adhesión firme sobre superficies lisas",
+      "Fácil de retirar o reubicar en minutos",
+      "Soporte práctico para baño y cocina",
+    ],
+    incluye: ["1 gancho organizador con ventosas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/gancho-soporte-organizador-con-ventosas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1917200/1757017524D_NQ_NP_634401-CBT91004978672_092025-O.webp"],
+  },
+  {
+    // Dropi: $16.900
+    slug: "protector-y-organizador-de-gorras",
+    dropiId: 2296808,
+    nombre: "Protector y organizador de gorras",
+    resumen: "Soporte protector para almacenar gorras preservando su visera y horma original sin aplastarse.",
+    descripcion:
+      "Evita que las gorras se deformen o acumulen polvo al guardarlas en armarios o colgadores traseros. Mantiene tus gorras favoritas listas para usar con su silueta impecable.",
+    precio: 30900,
+    beneficios: [
+      "Protege la horma frontal y la visera",
+      "Acomoda varias piezas en poco espacio",
+      "Colocación práctica en puertas o clósets",
+      "Cuida el tejido del polvo ambiental",
+    ],
+    incluye: ["1 organizador protector de gorras"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/protector-y-organizador-de-gorras.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2296808/30555a45-e9b2-4f5a-bfe6-d2230cb227e8.jpeg"],
+  },
+  {
+    // Dropi: $33.000
+    slug: "tendedero-organizador-de-ropa-plegable",
+    dropiId: 2383756,
+    nombre: "Tendedero organizador de ropa plegable",
+    resumen: "Tendedero portátil y plegable para colgar prendas húmedas dentro de casa o en patios pequeños.",
+    descripcion:
+      "Ofrece múltiples varillas para secar ropa sin que las prendas se rocen ni ocupen espacio permanente. Cuando termines de secar, se pliega de forma compacta para guardarlo tras cualquier puerta.",
+    precio: 59900,
+    beneficios: [
+      "Plegable para ahorrar espacio al guardar",
+      "Amplia capacidad de colgado en varillas",
+      "Secado eficiente en interiores o patios",
+      "Estructura liviana fácil de trasladar",
+    ],
+    incluye: ["1 tendedero de ropa plegable"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/tendedero-organizador-de-ropa-plegable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2383756/img_6b1da3c0951916.36038816_0.png"],
+  },
+  {
+    // Dropi: $50.000
+    slug: "perchero-organizador-de-ropa-doble",
+    dropiId: 1985131,
+    nombre: "Perchero organizador de ropa doble",
+    resumen: "Perchero con doble barra para colgar prendas en ganchos y organizar zapatos en la base inferior.",
+    descripcion:
+      "Dispone de dos niveles de colgado que duplican la capacidad de almacenamiento en habitaciones y cuartos de lavado. Su base inferior sirve como apoyo auxiliar para cajas organizadoras o calzado.",
+    precio: 90900,
+    beneficios: [
+      "Doble barra para colgar mayor cantidad",
+      "Base inferior para calzado o cajas",
+      "Estructura firme para prendas diarias",
+      "Fácil ensamblaje sin herramientas raras",
+    ],
+    incluye: ["1 perchero doble para ropa"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/perchero-organizador-de-ropa-doble.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1985131/1762356766Captura%20de%20pantalla%202025-11-05%20103120.png"],
+  },
+  {
+    // Dropi: $28.000
+    slug: "lampara-led-de-pared-recargable",
+    dropiId: 1899271,
+    nombre: "Lámpara LED de pared recargable",
+    resumen: "Lámpara LED recargable con soporte para pared ideal para lectura nocturna y pasillos oscuros.",
+    descripcion:
+      "Proporciona una luz focalizada agradable sin requerir cables visibles en la cabecera de la cama o el pasillo. Se desmonta fácilmente de su base magnética para recargarla cuando sea necesario.",
+    precio: 50900,
+    beneficios: [
+      "Batería recargable sin cables colgando",
+      "Instalación rápida en cualquier pared",
+      "Iluminación puntual para leer de noche",
+      "Base desmontable muy versátil",
+    ],
+    incluye: ["1 lámpara LED de pared recargable"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/lampara-led-de-pared-recargable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1899271/175512094851UU2tuSTlL._AC_SL1280_.jpg"],
+  },
+  {
+    // Dropi: $16.000
+    slug: "lampara-rosa-decorativa-para-hogar",
+    dropiId: 1891251,
+    nombre: "Lámpara rosa decorativa para hogar",
+    resumen: "Lámpara ambiental con silueta de rosa para crear una iluminación cálida y romántica en la mesa.",
+    descripcion:
+      "Ilumina de forma tenue dormitorios y mesas auxiliares aportando un toque decorativo muy especial. Es ideal para acompañar momentos de descanso o como centro de mesa acogedor.",
+    precio: 28900,
+    beneficios: [
+      "Luz cálida y relajante para el cuarto",
+      "Detalle decorativo elegante sobre mesas",
+      "Encendido sencillo al alcance de la mano",
+      "Diseño estilizado con figura floral",
+    ],
+    incluye: ["1 lámpara decorativa de rosa"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/lampara-rosa-decorativa-para-hogar.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1891251/1754155996LAMPARAROSE.png"],
+  },
+  {
+    // Dropi: $30.000
+    slug: "lampara-solar-con-panel-exterior",
+    dropiId: 150931,
+    nombre: "Lámpara solar con panel para exterior",
+    resumen: "Foco de iluminación para exteriores que recarga su batería mediante la luz del sol durante el día.",
+    descripcion:
+      "Aprovecha la energía solar captada por su panel para iluminar patios, entradas o jardines durante la noche. No requiere conexiones a la red eléctrica facilitando su montaje en exteriores.",
+    precio: 54900,
+    beneficios: [
+      "Carga autónoma mediante energía solar",
+      "Apta para patios, garajes y jardines",
+      "Sin gasto adicional en energía eléctrica",
+      "Instalación exterior sin cableado fijo",
+    ],
+    incluye: ["1 lámpara solar con panel"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/lampara-solar-con-panel-exterior.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/150931/17023090801702309080D_NQ_NP_807674-MCO51910934118_102022-O.jpeg"],
+  },
+  {
+    // Dropi: $61.200
+    slug: "lampara-proyector-astronauta-de-galaxia",
+    dropiId: 761646,
+    nombre: "Lámpara proyector astronauta de galaxia",
+    resumen: "Proyector con figura de astronauta que llena techos y paredes de estrellas y nebulosas de colores.",
+    descripcion:
+      "Crea una atmósfera relajante en dormitorios proyectando patrones cósmicos sobre muros y cielo raso. La cabeza del astronauta permite orientar la proyección hacia el ángulo preferido.",
+    precio: 110900,
+    beneficios: [
+      "Proyección nocturna de cielo estrellado",
+      "Ángulo ajustable para orientar la luz",
+      "Ambiente propicio para relajarse y dormir",
+      "Figura decorativa de astronauta moderna",
+    ],
+    incluye: ["1 lámpara proyector astronauta"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/lampara-proyector-astronauta-de-galaxia.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/761646/1712617330lampara%20proyector%20astronauta5.jpg"],
+  },
+  {
+    // Dropi: $60.000
+    slug: "humidificador-lampara-antigravedad-con-reloj",
+    dropiId: 1777594,
+    nombre: "Humidificador lámpara antigravedad con reloj",
+    resumen: "Dispositivo que humidifica el aire mientras simula gotas ascendentes con luz ambiental y reloj.",
+    descripcion:
+      "Añade humedad al ambiente de forma continua mientras su efecto visual de gotas en retroceso cautiva la vista. Incluye pantalla con reloj para mantenerse al tanto de la hora en tu mesa de noche.",
+    precio: 108900,
+    beneficios: [
+      "Humidifica el ambiente de tu habitación",
+      "Efecto óptico de gotas antigravedad",
+      "Incorpora reloj digital funcional",
+      "Luz tenue relajante para la noche",
+    ],
+    incluye: ["1 humidificador lámpara con reloj"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/humidificador-lampara-antigravedad-con-reloj.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1777594/1746051434humidificador%20agua%20flotante.PNG"],
+  },
+  {
+    // Dropi: $22.500
+    slug: "lampara-led-sesenta-cm-recargable",
+    dropiId: 2161820,
+    nombre: "Lámpara LED 60 cm recargable",
+    resumen: "Barra de luz LED recargable de 60 cm para iluminar mesones de cocina, armarios y escritorios.",
+    descripcion:
+      "Ofrece iluminación lineal uniforme que despeja zonas de sombra bajo repisas o dentro de clósets oscuros. Su batería integrada se recarga fácilmente sin cables molestos por las paredes.",
+    precio: 40900,
+    beneficios: [
+      "Barra de 60 cm para cobertura amplia",
+      "Batería recargable de uso inalámbrico",
+      "Fijación rápida en muebles y estantes",
+      "Excelente luz para mesones y pasillos",
+    ],
+    incluye: ["1 lámpara LED de 60 cm recargable"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: ["/productos/lampara-led-sesenta-cm-recargable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2161820/afbbde83-a4c2-41fe-8b06-e77efdf74604.png"],
+  },
+  {
+    // Dropi: $39.920
+    slug: "guitarra-de-juguete-infantil",
+    dropiId: 474983,
+    nombre: "Guitarra de juguete infantil",
+    resumen: "Guitarra infantil divertida para que los niños exploren ritmos y sonidos en casa.",
+    descripcion:
+      "Instrumento musical de juguete diseñado para estimular la creatividad y el sentido del ritmo de los pequeños. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 71900,
+    beneficios: [
+      "Estimula el gusto musical en casa",
+      "Diseño ligero y fácil de sostener",
+      "Ideal para juegos creativos diarios",
+      "Brinda entretenimiento sano y alegre",
+    ],
+    incluye: ["1 guitarra de juguete"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/guitarra-de-juguete-infantil.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/474983/169879424320230511_141716.jpg"],
+  },
+  {
+    // Dropi: $10.000
+    slug: "mico-bailarin-musical-de-juguete",
+    dropiId: 1499066,
+    nombre: "Mico bailarín musical de juguete",
+    resumen: "Divertido mico interactivo con música y movimientos alegres para entretener a los niños.",
+    descripcion:
+      "Este alegre muñeco baila y reproduce sonidos llamativos para mantener entretenidos a los niños durante el día. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 19900,
+    beneficios: [
+      "Movimientos llamativos y divertidos",
+      "Sonidos alegres que despiertan curiosidad",
+      "Fácil de accionar para jugar en casa",
+      "Entretiene y anima a los pequeños",
+    ],
+    incluye: ["1 mico bailarín de juguete"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/mico-bailarin-musical-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1499066/1731962851DSC_0656.JPG"],
+  },
+  {
+    // Dropi: $30.500
+    slug: "pato-bailarin-musical-con-luces",
+    dropiId: 2365512,
+    nombre: "Pato bailarín musical con luces",
+    resumen: "Pato infantil interactivo con simpáticos pasos de baile, luces de colores y melodías.",
+    descripcion:
+      "Un juguete animado que combina destellos de luz y melodías rítmicas mientras se desplaza con gracia. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 54900,
+    beneficios: [
+      "Luces coloridas que llaman la atención",
+      "Música alegre que invita a moverse",
+      "Movimientos continuos y divertidos",
+      "Estimula la interacción y el juego",
+    ],
+    incluye: ["1 pato musical de juguete"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/pato-bailarin-musical-con-luces.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365512/f7ad99f1-d6b9-43b7-9e38-744b7141892e.jpg"],
+  },
+  {
+    // Dropi: $31.900
+    slug: "elefante-interactivo-musical-de-juguete",
+    dropiId: 481134,
+    nombre: "Elefante interactivo musical de juguete",
+    resumen: "Simpático elefante interactivo con funciones musicales para compartir momentos de juego alegres.",
+    descripcion:
+      "Este tierno elefante cuenta con melodías y efectos que acompañan a los pequeños en sus momentos de diversión. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 57900,
+    beneficios: [
+      "Sonidos entretenidos al alcance de todos",
+      "Diseño infantil amigable y vistoso",
+      "Promueve la coordinación y el juego",
+      "Ideal para compartir en familia",
+    ],
+    incluye: ["1 elefante interactivo de juguete"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/elefante-interactivo-musical-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/481134/1698975960Hdb1edb58b1b54d3e98faa41afc9af6c0W.jpg"],
+  },
+  {
+    // Dropi: $35.920
+    slug: "walkie-talkies-de-juguete-infantiles",
+    dropiId: 429675,
+    nombre: "Walkie talkies de juguete infantiles",
+    resumen: "Par de comunicadores de juguete ideales para juegos de aventura y exploración entre niños.",
+    descripcion:
+      "Permite a los pequeños comunicarse durante sus aventuras en interiores o en el jardín de forma sencilla. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 64900,
+    beneficios: [
+      "Fomenta la comunicación y el juego en equipo",
+      "Botones sencillos e intuitivos para niños",
+      "Diseño cómodo para manos pequeñas",
+      "Acompaña expediciones y juegos activos",
+    ],
+    incluye: ["2 walkie talkies de juguete"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/walkie-talkies-de-juguete-infantiles.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/429675/169663356220231005_175227.jpg"],
+  },
+  {
+    // Dropi: $47.900
+    slug: "set-hockey-infantil-con-disco",
+    dropiId: 1811704,
+    nombre: "Set de hockey infantil con disco",
+    resumen: "Juego de hockey infantil con bastones y disco para practicar deporte y jugar en casa.",
+    descripcion:
+      "Un juego dinámico pensado para realizar partidos entretenidos en cualquier espacio despejado del hogar. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 86900,
+    beneficios: [
+      "Favorece la actividad física y agilidad",
+      "Permite jugar en parejas fácilmente",
+      "Material liviano para mayor comodidad",
+      "Diversión activa sin salir de casa",
+    ],
+    incluye: ["1 set de hockey infantil con disco"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/set-hockey-infantil-con-disco.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1811704/1746536220WhatsApp%20Image%202025-04-25%20at%207.04.10%20PM(1).jpg"],
+  },
+  {
+    // Dropi: $33.500
+    slug: "avion-de-juguete-infantil",
+    dropiId: 2360071,
+    nombre: "Avión de juguete infantil",
+    resumen: "Avión infantil de diseño moderno ideal para crear historias y aventuras imaginarias.",
+    descripcion:
+      "Los pequeños podrán imaginar vuelos y misiones llenas de emoción mientras manipulan este vistoso avión. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 60900,
+    beneficios: [
+      "Estimula la imaginación y la creatividad",
+      "Estructura resistente para juegos diarios",
+      "Fácil de transportar y manipular",
+      "Diseño aerodinámico llamativo",
+    ],
+    incluye: ["1 avión de juguete infantil"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/avion-de-juguete-infantil.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2360071/988ce0b5-5546-41f1-8307-141320930396.png"],
+  },
+  {
+    // Dropi: $29.000
+    slug: "cubos-apilables-de-madera-didacticos",
+    dropiId: 2150482,
+    nombre: "Cubos apilables de madera didácticos",
+    resumen: "Juego didáctico con cubos de madera para armar, apilar y fortalecer la motricidad temprana.",
+    descripcion:
+      "Bloques de madera pensados para ayudar a los niños a reconocer formas mientras construyen torres y figuras. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 52900,
+    beneficios: [
+      "Fabricados en madera suave y duradera",
+      "Desarrolla la motricidad y el equilibrio",
+      "Fomenta el reconocimiento de formas",
+      "Juego didáctico tradicional y seguro",
+    ],
+    incluye: ["1 set de cubos de madera didácticos"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/cubos-apilables-de-madera-didacticos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2150482/1778704320D_NQ_NP_2X_770938-MLA110696626436_052026-F.webp"],
+  },
+  {
+    // Dropi: $75.900
+    slug: "dinosaurio-con-huevo-interactivo",
+    dropiId: 1102215,
+    nombre: "Dinosaurio con huevo interactivo",
+    resumen: "Dinosaurio con huevo interactivo que despierta la curiosidad y la diversión jurásica.",
+    descripcion:
+      "Los niños podrán interactuar con este dinosaurio saliendo de su huevo en emocionantes sesiones de juego. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 136900,
+    beneficios: [
+      "Experiencia interactiva y educativa",
+      "Despierta el interés por la prehistoria",
+      "Acabados coloridos y textura agradable",
+      "Fomenta el juego imaginativo en casa",
+    ],
+    incluye: ["1 dinosaurio interactivo con huevo"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/dinosaurio-con-huevo-interactivo.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1102215/1724334254H6e4a42fb2cfa44229434ce1633bb464cR.jpg_720x720q50_1_11zon%20-%20copia.jpg"],
+  },
+  {
+    // Dropi: $27.120
+    slug: "set-avion-y-carro-de-bomberos",
+    dropiId: 415629,
+    nombre: "Set de avión y carro de bomberos",
+    resumen: "Conjunto de vehículos de bomberos con avión y carro para misiones de rescate imaginarias.",
+    descripcion:
+      "Permite a los pequeños inventar operativos de emergencia y rescate con vehículos coordinados y llamativos. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 48900,
+    beneficios: [
+      "Incluye avión y vehículo complementario",
+      "Incentiva el juego cooperativo y de rol",
+      "Tamaño ideal para jugar sobre el piso",
+      "Horas de aventuras de rescate seguras",
+    ],
+    incluye: ["1 set de vehículos de bomberos"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/set-avion-y-carro-de-bomberos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/415629/1695858682IMG_7865g.jpg"],
+  },
+  {
+    // Dropi: $23.900
+    slug: "kit-de-maquillaje-infantil-de-juguete",
+    dropiId: 1778141,
+    nombre: "Kit de maquillaje infantil de juguete",
+    resumen: "Estuche de maquillaje de juguete para juegos de roles, disfraces y creatividad infantil.",
+    descripcion:
+      "Diseñado especialmente para el juego de fantasía, permitiendo recrear rutinas de belleza con alegría. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 43900,
+    beneficios: [
+      "Ideal para juegos de rol e imitación",
+      "Presentación práctica para guardar todo",
+      "Fomenta la creatividad y expresión",
+      "Apto para compartir con amigas",
+    ],
+    incluye: ["1 kit de maquillaje de juguete"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/kit-de-maquillaje-infantil-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1778141/1746120349Sin%20t%C3%ADtulo-16.jpg"],
+  },
+  {
+    // Dropi: $38.000
+    slug: "hada-voladora-con-luces-de-juguete",
+    dropiId: 497152,
+    nombre: "Hada voladora con luces de juguete",
+    resumen: "Figura de hada que se eleva suavemente y destella luces durante el vuelo para encantar a los niños.",
+    descripcion:
+      "Un juguete mágico que vuela en interiores mostrando luces coloridas que llenan de asombro cada momento. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 68900,
+    beneficios: [
+      "Vuelo llamativo con luces integradas",
+      "Fácil de poner en marcha en el hogar",
+      "Crea un ambiente visual encantador",
+      "Despierta el asombro de los pequeños",
+    ],
+    incluye: ["1 hada voladora de juguete"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/hada-voladora-con-luces-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/497152/1699901150hada%20(3).jpg"],
+  },
+  {
+    // Dropi: $47.900
+    slug: "carro-monster-racing-de-juguete",
+    dropiId: 1945533,
+    nombre: "Carro monster racing de juguete",
+    resumen: "Camioneta de ruedas grandes diseñada para superar obstáculos y pistas caseras con velocidad.",
+    descripcion:
+      "Vehículo con llantas imponentes listo para soportar carreras intensas y saltos en diversas superficies. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 86900,
+    beneficios: [
+      "Llantas grandes para superar desniveles",
+      "Cuerpo robusto para carreras dinámicas",
+      "Excelente agarre al rodar por el suelo",
+      "Ideal para carreras y competencias",
+    ],
+    incluye: ["1 carro monster de juguete"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/carro-monster-racing-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1945533/17592753524.jpg"],
+  },
+  {
+    // Dropi: $19.900
+    slug: "burbujero-camara-de-juguete",
+    dropiId: 1982253,
+    nombre: "Burbujero cámara de juguete",
+    resumen: "Máquina lanzadora de burbujas con divertida forma de cámara fotográfica para jugar al aire libre.",
+    descripcion:
+      "Genera una corriente continua de pompas de jabón con solo oprimir el obturador simulado de la cámara. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 35900,
+    beneficios: [
+      "Lanza burbujas de forma automática",
+      "Diseño infantil con forma de cámara",
+      "Perfecto para paseos al aire libre",
+      "Aporta diversión en fiestas y juegos",
+    ],
+    incluye: ["1 cámara lanzadora de burbujas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/burbujero-camara-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1982253/176201478232.jpg"],
+  },
+  {
+    // Dropi: $12.900
+    slug: "telefono-celular-musical-de-juguete",
+    dropiId: 1933019,
+    nombre: "Teléfono celular musical de juguete",
+    resumen: "Teléfono de juguete con botones sonoros y luces para estimular la curiosidad de los más pequeños.",
+    descripcion:
+      "Permite a los niños imitar las llamadas de los adultos mientras escuchan timbres y canciones amenas. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 23900,
+    beneficios: [
+      "Sonidos variados al pulsar los botones",
+      "Tamaño ergonómico para manos pequeñas",
+      "Estimula el juego simbólico e imitación",
+      "Ligero y cómodo para llevar de paseo",
+    ],
+    incluye: ["1 teléfono celular de juguete"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/telefono-celular-musical-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1933019/175845827020250917_104731.jpg"],
+  },
+  {
+    // Dropi: $40.000
+    slug: "juego-sensorial-electronico-interactivo",
+    dropiId: 468320,
+    nombre: "Juego sensorial electrónico interactivo",
+    resumen: "Consola sensorial interactiva con luces y botones de respuesta rápida para ejercitar la memoria.",
+    descripcion:
+      "Ofrece desafíos de concentración y reflejos en los que se presionan burbujas iluminadas al ritmo del juego. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 72900,
+    beneficios: [
+      "Ejercita la agilidad mental y reflejos",
+      "Luces indicadoras para cada pulsación",
+      "Formato compacto fácil de transportar",
+      "Ayuda a canalizar la atención jugando",
+    ],
+    incluye: ["1 juego sensorial electrónico"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/juego-sensorial-electronico-interactivo.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/468320/1698500245WhatsApp%20Image%202023-10-27%20at%204.02.50%20PM.jpeg"],
+  },
+  {
+    // Dropi: $15.920
+    slug: "carro-de-policia-de-juguete",
+    dropiId: 419025,
+    nombre: "Carro de policía de juguete",
+    resumen: "Vehículo policial de juguete diseñado para patrullajes imaginarios y juegos de persecución.",
+    descripcion:
+      "Los niños podrán crear historias de rescate y seguridad recorriendo pasillos y salas con su patrulla. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 28900,
+    beneficios: [
+      "Rodado fluido en superficies lisas",
+      "Fomenta juegos de protección y ayuda",
+      "Diseño clásico de vehículo policial",
+      "Estructura práctica para el día a día",
+    ],
+    incluye: ["1 carro de policía de juguete"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/carro-de-policia-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/419025/1696033458carro%20police%20rojo%202.jpg"],
+  },
+  {
+    // Dropi: $17.900
+    slug: "dinosaurio-inflable-de-juguete-infantil",
+    dropiId: 539592,
+    nombre: "Dinosaurio inflable de juguete infantil",
+    resumen: "Figura inflable de dinosaurio para decorar fiestas o disfrutar de juegos activos en interiores.",
+    descripcion:
+      "Se infla de manera sencilla y proporciona un compañero de juegos liviano que no lastima al contacto. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 32900,
+    beneficios: [
+      "Liviano y seguro para jugar en casa",
+      "Fácil de inflar y almacenar desinflado",
+      "Aspecto vistoso que encanta a niños",
+      "Ideal para ambientar celebraciones",
+    ],
+    incluye: ["1 dinosaurio inflable de juguete"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/dinosaurio-inflable-de-juguete-infantil.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/539592/1701485100S9e818f897abc472bb13e0da2ab8b5775H%20-%20copia.jpg"],
+  },
+  {
+    // Dropi: $60.000
+    slug: "kit-cepillo-y-secador-de-juguete",
+    dropiId: 1919226,
+    nombre: "Kit de cepillo y secador de juguete",
+    resumen: "Set de belleza infantil con cepillo y secador de juguete para crear peinados imaginarios en casa.",
+    descripcion:
+      "Incentiva el cuidado personal y el juego de roles mediante accesorios seguros que imitan un salón real. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 108900,
+    beneficios: [
+      "Piezas adaptadas al agarre infantil",
+      "Estimula la motricidad fina peinando",
+      "Favorece el juego de imitación sano",
+      "Accesorios livianos y sin peligro",
+    ],
+    incluye: ["1 kit de cepillo y secador de juguete"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/kit-cepillo-y-secador-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1919226/17571985192cc8227a-8508-4d39-a0e0-58fd49027fe1.jpg"],
+  },
+  {
+    // Dropi: $76.900
+    slug: "caja-registradora-infantil-de-juguete",
+    dropiId: 2355374,
+    nombre: "Caja registradora infantil de juguete",
+    resumen: "Caja registradora con accesorios para jugar a comprar, vender y aprender operaciones sencillas.",
+    descripcion:
+      "Ayuda a familiarizar a los niños con el cálculo y el comercio mientras atienden su propia tienda en el hogar. Recomendado para mayores de 3 años y con supervisión de un adulto.",
+    precio: 138900,
+    beneficios: [
+      "Incentiva el cálculo y los números",
+      "Fomenta habilidades de socialización",
+      "Cajón funcional para guardar billetes",
+      "Ideal para jugar a las compras",
+    ],
+    incluye: ["1 caja registradora de juguete"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: ["/productos/caja-registradora-infantil-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2355374/fac92192-926d-45b9-a4ef-d7712d1b9b89.png"],
+  },
+  {
+    // Dropi: $26.000
+    slug: "set-tijeras-para-mascotas",
+    dropiId: 2165025,
+    nombre: "Set de tijeras para mascotas",
+    resumen: "Juego de tijeras para recortar y perfilar el pelo de perros y gatos cómodamente en casa.",
+    descripcion:
+      "Permite retocar el pelaje alrededor de patas, hocico y orejas con un corte suave y controlado. El mango ergonómico brinda precisión para realizar sesiones de arreglo sin fatigar tus manos.",
+    precio: 46900,
+    beneficios: [
+      "Corte preciso para zonas delicadas",
+      "Agarre ergonómico y cómodo al cortar",
+      "Apto para pelaje de perros y gatos",
+      "Facilita el aseo del pelo en el hogar",
+    ],
+    incluye: ["1 set de tijeras para mascotas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/set-tijeras-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2165025/1780352535descarga%20(58).jpg"],
+  },
+  {
+    // Dropi: $21.000
+    slug: "pala-recogedora-de-desechos-mascotas",
+    dropiId: 1904405,
+    nombre: "Pala recogedora de desechos para mascotas",
+    resumen: "Herramienta con mango largo para recoger los desechos de tu perro o gato sin agacharse ni tocar nada.",
+    descripcion:
+      "Su mecanismo de pinza recoge las heces sobre pasto o pavimento manteniendo la distancia de higiene adecuada. Permite limpiar el patio o pasear por el parque de manera ordenada y sin esfuerzo.",
+    precio: 37900,
+    beneficios: [
+      "Permite recoger desechos sin agacharse",
+      "Pinza firme para tierra, pasto o acera",
+      "Fácil de lavar tras cada uso diario",
+      "Paseos más higiénicos con tu perro",
+    ],
+    incluye: ["1 pala recogedora para mascotas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/pala-recogedora-de-desechos-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1904405/1774618572D_NQ_NP_2X_884042-MCO97468452723_112025-F.webp"],
+  },
+  {
+    // Dropi: $7.990
+    slug: "cepillo-de-vapor-quita-pelos-para-mascotas",
+    dropiId: 1545665,
+    nombre: "Cepillo de vapor quita pelos mascotas",
+    resumen: "Cepillo con rocío de vapor suave para retirar pelo suelto y masajear la piel de tu mascota.",
+    descripcion:
+      "El fino vapor humedece el pelo para evitar que las hebras vuelen por la casa mientras cepillas a tu compañero. Deja el pelaje suave, desenredado y libre de suciedad superficial sin asustar al animal.",
+    precio: 19900,
+    beneficios: [
+      "Vapor suave que atrapa pelos sueltos",
+      "Cerdas dóciles que brindan masaje",
+      "Reduce la cantidad de pelo en casa",
+      "Apto para perros y gatos de pelo largo",
+    ],
+    incluye: ["1 cepillo de vapor para mascotas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/cepillo-de-vapor-quita-pelos-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1545665/1770400698CEPILLO%20VAPOR.webp"],
+  },
+  {
+    // Dropi: $50.000
+    slug: "cortaunas-electrico-con-lima-para-mascotas",
+    dropiId: 989965,
+    nombre: "Cortaúñas eléctrico con lima para mascotas",
+    resumen: "Pulidor eléctrico para recortar y limar las uñas de perros y gatos sin astillar ni cortar de más.",
+    descripcion:
+      "Desgasta la punta de la uña de manera paulatina y segura evitando los cortes abruptos con tijeras tradicionales. Su funcionamiento suave ayuda a mantener calmada a la mascota durante el arreglo.",
+    precio: 90900,
+    beneficios: [
+      "Desgaste progresivo y redondeado de uñas",
+      "Evita cortes profundos en la raíz",
+      "Vibración reducida para menor temor",
+      "Ideal para perros medianos y gatos",
+    ],
+    incluye: ["1 cortaúñas eléctrico para mascotas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/cortaunas-electrico-con-lima-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/989965/1721319130Dise%C3%B1o%20sin%20t%C3%ADtulo%20-%202024-07-09T143727.553.png"],
+  },
+  {
+    // Dropi: $43.000
+    slug: "bebedero-comedero-para-mascota-cuatro-en-uno",
+    dropiId: 834266,
+    nombre: "Bebedero comedero para mascota 4 en 1",
+    resumen: "Botella multifuncional para paseos con agua, comedero, dispensador de bolsas y pala integrada.",
+    descripcion:
+      "Reúne todo lo necesario para hidratar y alimentar a tu perro durante salidas al parque o viajes en carretera. Su diseño compacto cabe en cualquier mochila para atender a tu mascota al instante.",
+    precio: 77900,
+    beneficios: [
+      "Suministra agua fresca en cualquier paseo",
+      "Compartimiento para comida o galletas",
+      "Incluye espacio para bolsas higiénicas",
+      "Cuerpo portátil a prueba de derrames",
+    ],
+    incluye: ["1 bebedero comedero 4 en 1"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/bebedero-comedero-para-mascota-cuatro-en-uno.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/834266/1715027953Botella%20Bebedero%20perro%204%20en%201.JPG"],
+  },
+  {
+    // Dropi: $11.400
+    slug: "cepillo-removedor-de-pelo-para-mascotas",
+    dropiId: 417754,
+    nombre: "Cepillo removedor de pelo para mascotas",
+    resumen: "Cepillo para eliminar pelusa y pelo muerto de perros y gatos sobre sofás, ropa y alfombras.",
+    descripcion:
+      "Atrapa el pelo atrapado en las telas con unas pocas pasadas firmes en una sola dirección. Es la solución práctica para mantener muebles y vestidos libres de motas de tus animales.",
+    precio: 20900,
+    beneficios: [
+      "Remueve pelos de sofás, camas y prendas",
+      "No requiere repuestos adhesivos costosos",
+      "Diseño reutilizable y duradero",
+      "Fácil de vaciar y limpiar en seco",
+    ],
+    incluye: ["1 cepillo removedor de pelo"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/cepillo-removedor-de-pelo-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/417754/1695939661PET%20BRUSH%200.3.jpeg"],
+  },
+  {
+    // Dropi: $12.000
+    slug: "pulidor-de-unas-para-mascotas",
+    dropiId: 227218,
+    nombre: "Pulidor de uñas para mascotas",
+    resumen: "Lima rotativa para emparejar y suavizar las uñas de tus animales sin riesgos de lastimarlos.",
+    descripcion:
+      "Permite pulir las puntas afiladas de las pezuñas de perros y gatos tras el corte habitual. Deja las uñas redondeadas para evitar rasguños accidentales en personas o muebles de casa.",
+    precio: 21900,
+    beneficios: [
+      "Suaviza asperezas y filos de las uñas",
+      "Cuidado delicado sin maltratar la pata",
+      "Cabezal de desgaste muy eficiente",
+      "Previene arañazos en muebles y telas",
+    ],
+    incluye: ["1 pulidor de uñas para mascotas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/pulidor-de-unas-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/227218/17019844661701984466Mesa%20de%20trabajo%202%20(1).png"],
+  },
+  {
+    // Dropi: $10.000
+    slug: "cepillo-autolimpiante-para-mascotas",
+    dropiId: 2287164,
+    nombre: "Cepillo autolimpiante para mascotas",
+    resumen: "Cepillo para desenredar pelo suelto con botón retráctil para expulsar los pelos acumulados al instante.",
+    descripcion:
+      "Sus cerdas con puntas protegidas peinan a profundidad sin raspar la piel de perros ni gatos. Al finalizar, solo debes presionar el botón superior para retirar la capa de pelo en un segundo.",
+    precio: 19900,
+    beneficios: [
+      "Botón que expulsa el pelo atrapado",
+      "Puntas redondeadas que cuidan la piel",
+      "Desenreda nudos suaves con facilidad",
+      "Apto para caninos y felinos en casa",
+    ],
+    incluye: ["1 cepillo autolimpiante para mascotas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/cepillo-autolimpiante-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2287164/3297742f-d4b9-45aa-98eb-3fa8992ab1f1.jpg"],
+  },
+  {
+    // Dropi: $50.000
+    slug: "dispensador-de-agua-para-mascotas",
+    dropiId: 1863009,
+    nombre: "Dispensador de agua para mascotas",
+    resumen: "Bebedero por gravedad que mantiene agua fresca y limpia disponible para tu perro o gato todo el día.",
+    descripcion:
+      "Rellena el plato a medida que la mascota bebe, garantizando suministro constante sin que tengas que vigilarlo. Su contenedor transparente te permite chequear el nivel de líquido con una sola mirada.",
+    precio: 90900,
+    beneficios: [
+      "Suministro constante por gravedad",
+      "Tanque con nivel de agua visible",
+      "Base estable que no se voltea fácil",
+      "Fácil de desmontar para lavar bien",
+    ],
+    incluye: ["1 dispensador de agua para mascotas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/dispensador-de-agua-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1863009/1757015157DISPENSADOR.jpg"],
+  },
+  {
+    // Dropi: $6.000
+    slug: "juguete-de-entretenimiento-para-mascota",
+    dropiId: 2220837,
+    nombre: "Juguete de entretenimiento para mascota",
+    resumen: "Juguete interactivo diseñado para mantener activos y entretenidos a perros y gatos en el hogar.",
+    descripcion:
+      "Estimula el instinto de persecución y juego en tus animales para evitar el aburrimiento durante el día. Su material resistente soporta mordiscos y patadas asegurando momentos de actividad física.",
+    precio: 19900,
+    beneficios: [
+      "Canaliza la energía acumulada jugando",
+      "Material flexible apto para mordiscos",
+      "Estimula la curiosidad y movimiento",
+      "Diversión garantizada dentro de casa",
+    ],
+    incluye: ["1 juguete para mascotas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/juguete-de-entretenimiento-para-mascota.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2220837/4dd24cef-768e-40b6-a259-5cbe2ff0f01c.webp"],
+  },
+  {
+    // Dropi: $21.000
+    slug: "pajaro-interactivo-con-sonido-mascotas",
+    dropiId: 1895864,
+    nombre: "Pájaro interactivo con sonido para mascotas",
+    resumen: "Juguete con forma de ave y sonidos naturales que estimula el juego de caza en gatos y perros.",
+    descripcion:
+      "Emite píos o gorjeos al tocarlo para despertar la atención inmediata de tu mascota en cualquier momento. Su textura suave y realista invita a atraparlo, patearlo y abrazarlo por horas.",
+    precio: 37900,
+    beneficios: [
+      "Sonido realista que activa el instinto",
+      "Textura agradable al tacto del animal",
+      "Mantiene a los gatos activos y ágiles",
+      "Juego interactivo que reduce el estrés",
+    ],
+    incluye: ["1 pájaro interactivo para mascotas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/pajaro-interactivo-con-sonido-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1895864/1754694186main-image-1.webp"],
+  },
+  {
+    // Dropi: $88.000
+    slug: "maleta-transportadora-para-mascotas",
+    dropiId: 597078,
+    nombre: "Maleta transportadora para mascotas",
+    resumen: "Morral transportador con mallas de ventilación para llevar a tu perro pequeño o gato de paseo.",
+    descripcion:
+      "Dispone de paneles de malla y orificios de aireación para que tu compañero viaje fresco y cómodo en la espalda. Sus correas acolchadas distribuyen el peso equilibradamente para paseos o visitas al veterinario.",
+    precio: 158900,
+    beneficios: [
+      "Malla transpirable con flujo de aire",
+      "Correas acolchadas para mayor confort",
+      "Apertura frontal para fácil entrada",
+      "Seguridad en viajes y visitas médicas",
+    ],
+    incluye: ["1 maleta transportadora para mascotas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/maleta-transportadora-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/597078/17053391891003-2.jpg"],
+  },
+  {
+    // Dropi: $28.800
+    slug: "secador-portatil-para-mascotas",
+    dropiId: 2190816,
+    nombre: "Secador portátil para mascotas",
+    resumen: "Secador de aire para retirar la humedad del pelaje de perros y gatos tras la ducha o caminatas.",
+    descripcion:
+      "Genera un flujo de aire adecuado para secar el subpelo sin quemar la piel de tu compañero peludo. Su diseño ergonómico reduce el cansancio en las manos durante sesiones de secado prolongadas.",
+    precio: 51900,
+    beneficios: [
+      "Secado parejo de la raíz a la punta",
+      "Boquillas para orientar el aire tibio",
+      "Nivel de sonido pensado para mascotas",
+      "Mantiene el pelaje limpio y seco",
+    ],
+    incluye: ["1 secador para mascotas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/secador-portatil-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2190816/17830114531.jpeg"],
+  },
+  {
+    // Dropi: $12.900
+    slug: "gorra-con-visera-para-mascotas",
+    dropiId: 446767,
+    nombre: "Gorra con visera para mascotas",
+    resumen: "Accesorio con visera para proteger los ojos de tu perro del sol durante los paseos diarios.",
+    descripcion:
+      "Cuenta con orificios especiales para las orejas y ajuste cómodo bajo la mandíbula de la mascota. Brinda sombra directa en el rostro mientras añade un estilo divertido en cada caminata al aire libre.",
+    precio: 23900,
+    beneficios: [
+      "Protege la vista de la luz solar fuerte",
+      "Aberturas cómodas para las orejas",
+      "Correa ajustable para un buen calce",
+      "Diseño fresco para días soleados",
+    ],
+    incluye: ["1 gorra para mascotas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/gorra-con-visera-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/446767/17080276214190043b-be97-4d11-bcc5-ad7241d54058.jpg"],
+  },
+  {
+    // Dropi: $37.900
+    slug: "cama-de-algodon-tejida-para-gatos",
+    dropiId: 1524455,
+    nombre: "Cama de algodón tejida para gatos",
+    resumen: "Cesta tejida en algodón suave con bordes acolchados donde tu gato podrá dormir plácidamente.",
+    descripcion:
+      "Su diseño redondo proporciona un refugio acogedor donde los felinos pueden enroscarse para descansar. Los materiales tejidos de algodón ofrecen frescura y un tacto muy agradable para sus siestas.",
+    precio: 68900,
+    beneficios: [
+      "Tejido de algodón suave y transpirable",
+      "Borde redondo ideal para enroscarse",
+      "Aislante del frío del suelo del cuarto",
+      "Combina con la decoración del hogar",
+    ],
+    incluye: ["1 cama tejida de algodón para gatos"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/cama-de-algodon-tejida-para-gatos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1524455/1732474271431374428_1355437465854665_7507131700959779653_n%20(1).jpg"],
+  },
+  {
+    // Dropi: $38.600
+    slug: "cama-antiestres-sesenta-cm-rosa",
+    dropiId: 2316599,
+    nombre: "Cama antiestrés 60 cm rosa",
+    resumen: "Cama redonda y mullida de 60 cm en tono rosa diseñada para el descanso profundo de tu mascota.",
+    descripcion:
+      "Su borde elevado brinda soporte al cuello y la cabeza generando una agradable sensación de resguardo. El relleno suave alivia la presión en las articulaciones tras largas jornadas de juego.",
+    precio: 69900,
+    beneficios: [
+      "Borde acolchado que apoya la cabeza",
+      "Diámetro de 60 cm para razas pequeñas",
+      "Tacto afelpado muy cómodo y cálido",
+      "Superficie relajante para siestas",
+    ],
+    incluye: ["1 cama antiestrés de 60 cm rosa"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/cama-antiestres-sesenta-cm-rosa.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2316599/5d3f7d94-2858-4e9f-8431-d48e3e9c8c40.JPG"],
+  },
+  {
+    // Dropi: $18.000
+    slug: "plato-comedero-antiansiedad-mascotas",
+    dropiId: 473437,
+    nombre: "Plato comedero antiansiedad para mascotas",
+    resumen: "Plato con laberintos internos para que perros y gatos coman más despacio y mejoren su digestión.",
+    descripcion:
+      "Obliga a la mascota a empujar las croquetas con la lengua reduciendo la velocidad a la que tragan el alimento. Ayuda a evitar ahogos por ansiedad y favorece una ingesta más calmada en cada comida.",
+    precio: 32900,
+    beneficios: [
+      "Reduce la rapidez al ingerir croquetas",
+      "Laberintos que estimulan la mente",
+      "Favorece una mejor digestión diaria",
+      "Material plástico fácil de desinfectar",
+    ],
+    incluye: ["1 plato comedero antiansiedad"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/plato-comedero-antiansiedad-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/473437/1698768929169826500718a89d5c0e4-_variedades_tv_calle_14-4juxda726hl-o8cx318o85.jpg"],
+  },
+  {
+    // Dropi: $43.000
+    slug: "fuente-de-agua-para-gatos",
+    dropiId: 2351984,
+    nombre: "Fuente de agua para gatos",
+    resumen: "Bebedero con recirculación continua que mantiene el agua fresca y en movimiento para tu felino.",
+    descripcion:
+      "El flujo de agua en cascada atrae la atención de los gatos invitándolos a beber con mayor frecuencia al día. Su depósito silencioso asegura una hidratación limpia sin asustar al animal con ruidos.",
+    precio: 77900,
+    beneficios: [
+      "Flujo constante que invita a hidratarse",
+      "Mantiene el agua fresca y en circulación",
+      "Bomba silenciosa que no molesta en casa",
+      "Fácil de desmontar para lavado semanal",
+    ],
+    incluye: ["1 fuente de agua para gatos"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/fuente-de-agua-para-gatos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2351984/d184e27e-3c56-46a2-b5d5-495efe04bc5e.webp"],
+  },
+  {
+    // Dropi: $40.000
+    slug: "rompecabezas-comedero-para-perros-y-gatos",
+    dropiId: 262545,
+    nombre: "Rompecabezas comedero para perros y gatos",
+    resumen: "Bandeja con compartimientos deslizables que desafía la inteligencia de tu mascota a cambio de comida.",
+    descripcion:
+      "Tu perro o gato deberá mover tapas con el hocico o las patas para descubrir los premios escondidos debajo. Estimula el desarrollo cognitivo y mantiene a los animales entretenidos mientras se alimentan.",
+    precio: 72900,
+    beneficios: [
+      "Desafío mental con premios comestibles",
+      "Compartimientos con tapas deslizantes",
+      "Evita el aburrimiento dentro del hogar",
+      "Apto para premios secos o croquetas",
+    ],
+    incluye: ["1 rompecabezas comedero para mascotas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/rompecabezas-comedero-para-perros-y-gatos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/262545/17018988201701898820WhatsApp%20Image%202023-05-16%20at%205.21.41%20PM%20(1).jpeg"],
+  },
+  {
+    // Dropi: $25.000
+    slug: "juguete-rascador-con-pelota-para-gato",
+    dropiId: 1953983,
+    nombre: "Juguete rascador con pelota para gato",
+    resumen: "Pista circular con pelota y rascador para que tu gato juegue y se afile las uñas en casa.",
+    descripcion:
+      "Tu gato persigue la pelota por la pista mientras usa el rascador del centro. Lo mantiene activo y entretenido, y ayuda a cuidar tus muebles.",
+    precio: 45900,
+    beneficios: [
+      "Juego y rascador en un solo juguete",
+      "Mantiene a tu gato activo",
+      "Ayuda a proteger tus muebles",
+      "Pelota que despierta su curiosidad",
+    ],
+    incluye: ["1 juguete rascador con pelota"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: ["/productos/juguete-rascador-con-pelota-para-gato.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1953983/1781729233ChatGPT%20Image%2017%20jun%202026,%2003_46_46%20p.m.%20(3).png"],
+  },
 ];
 
 /** Productos a la venta: todo el catálogo menos los ocultos. */
 export const PRODUCTOS: Producto[] = CATALOGO.filter((p) => !p.oculto);
 
 /** Secciones de la tienda, en el orden en que aparecen en el inicio. */
-export const SECCIONES = ["Cocina", "Skincare y belleza", "Cafeteros", "Gimnasio", "Tecnología"] as const;
+export const SECCIONES = ["Cocina", "Casa", "Skincare y belleza", "Cafeteros", "Niños", "Mascotas", "Gimnasio", "Tecnología"] as const;
 export type Seccion = (typeof SECCIONES)[number];
 
 /** Página propia de cada sección (/categoria/[slug]): textos del banner y de los buscadores. */
@@ -1527,6 +2733,24 @@ export const CATEGORIAS: Record<Seccion, { slug: string; titulo: string; lema: s
     titulo: "Gimnasio y fitness",
     lema: "Equipa tu rutina. Supera tus límites.",
     descripcion: "Accesorios para entrenar en casa o en el gimnasio, con pago contra entrega en toda Colombia.",
+  },
+  Casa: {
+    slug: "casa",
+    titulo: "Casa y hogar",
+    lema: "Orden, luz y detalles que hacen tu casa más cómoda.",
+    descripcion: "Organizadores, lámparas y accesorios para el hogar con pago contra entrega en toda Colombia.",
+  },
+  Niños: {
+    slug: "ninos",
+    titulo: "Juguetes para niños",
+    lema: "Juguetes para jugar, aprender y divertirse en casa.",
+    descripcion: "Juguetes musicales, didácticos y de juego activo para niños, con pago contra entrega en toda Colombia.",
+  },
+  Mascotas: {
+    slug: "mascotas",
+    titulo: "Mascotas",
+    lema: "Cuidado, juego y descanso para tu perro o tu gato.",
+    descripcion: "Accesorios de aseo, comederos, camas y juguetes para mascotas con pago contra entrega en toda Colombia.",
   },
   Tecnología: {
     slug: "tecnologia",
