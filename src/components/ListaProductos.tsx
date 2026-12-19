@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { TarjetaProducto, type ProductoTarjeta } from "./TarjetaProducto";
+import { CUADRICULA, TarjetaProducto, type ProductoTarjeta } from "./TarjetaProducto";
 
 const ORDENES = [
   { valor: "recomendados", texto: "Recomendados" },
@@ -33,7 +33,7 @@ export function ListaProductos({ productos }: { productos: ProductoTarjeta[] }) 
 
   return (
     <div>
-      <div className="flex flex-wrap items-end gap-4">
+      <div className="grid grid-cols-2 items-end gap-3 sm:flex sm:gap-4">
         <label className="block">
           <span className="etiqueta">Precio</span>
           <select className="campo min-h-12 py-2.5" value={precio} onChange={(e) => setPrecio(e.target.value as typeof precio)}>
@@ -54,13 +54,13 @@ export function ListaProductos({ productos }: { productos: ProductoTarjeta[] }) 
             ))}
           </select>
         </label>
-        <p className="pb-3 text-sm text-muted" aria-live="polite">
+        <p className="col-span-2 text-sm text-muted sm:pb-3" aria-live="polite">
           {visibles.length} {visibles.length === 1 ? "producto" : "productos"}
         </p>
       </div>
 
       {visibles.length ? (
-        <div className="mt-8 grid grid-cols-1 gap-x-5 gap-y-10 min-[480px]:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+        <div className={`mt-6 ${CUADRICULA}`}>
           {visibles.map((p, i) => (
             <TarjetaProducto key={p.slug} p={p} prioridad={i < 2} />
           ))}

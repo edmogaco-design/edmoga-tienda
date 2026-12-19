@@ -9,7 +9,7 @@ import { useVariante } from "./Variantes";
 
 /** − cantidad +, compartido por el panel del carrito y el resumen del checkout. */
 export function SelectorCantidad({ cantidad, alCambiar, nombre }: { cantidad: number; alCambiar: (n: number) => void; nombre: string }) {
-  const boton = "flex h-8 w-8 items-center justify-center rounded-full border border-border-strong text-lg text-ink disabled:opacity-30";
+  const boton = "flex h-11 w-11 items-center justify-center rounded-full border border-border-strong text-lg text-ink disabled:opacity-30";
   return (
     <div className="flex items-center gap-2">
       <button type="button" className={boton} onClick={() => alCambiar(cantidad - 1)} disabled={cantidad <= 1} aria-label={`Quitar una unidad de ${nombre}`}>
@@ -50,40 +50,33 @@ export function AccionesEncabezado() {
   );
 }
 
-/** Panel lateral del carrito. Se cierra con Esc, con la X o tocando fuera. */
+/**
+ * Panel lateral del carrito. Se cierra con Esc, con la X o tocando fuera.
+ * Es un <dialog>: el navegador encierra el foco y lo devuelve al cerrar.
+ */
 export function PanelCarrito() {
-  const { catalogo, carrito, subtotal, panelAbierto, cerrarPanel, cambiarCantidad, quitar } = useTienda();
-  const cerrar = useRef<HTMLButtonElement>(null);
+  const { catalogo, carrito, subtotal, panelAbierto, cerrarPanel, cambiarCantidad, quitar, envioGratis } = useTienda();
+  const dialogo = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
-    if (!panelAbierto) return;
-    cerrar.current?.focus();
-    const tecla = (e: KeyboardEvent) => e.key === "Escape" && cerrarPanel();
-    document.addEventListener("keydown", tecla);
-    document.body.style.overflow = "hidden";
-    return () => {
-      document.removeEventListener("keydown", tecla);
-      document.body.style.overflow = "";
-    };
-  }, [panelAbierto, cerrarPanel]);
+    const d = dialogo.current;
+    if (!d) return;
+    if (panelAbierto && !d.open) d.showModal();
+    if (!panelAbierto && d.open) d.close();
+  }, [panelAbierto]);
 
   return (
-    <div className={`fixed inset-0 z-50 ${panelAbierto ? "" : "pointer-events-none"}`} aria-hidden={!panelAbierto} inert={!panelAbierto}>
-      <div
-        onClick={cerrarPanel}
-        className={`absolute inset-0 bg-primary/50 transition-opacity duration-200 ${panelAbierto ? "opacity-100" : "opacity-0"}`}
-      />
-      <aside
-        role="dialog"
-        aria-modal="true"
-        aria-label="Carrito de compras"
-        className={`absolute inset-y-0 right-0 flex w-full max-w-[420px] flex-col bg-canvas shadow-card transition-transform duration-300 ease-out ${
-          panelAbierto ? "translate-x-0" : "translate-x-full"
-        }`}
-      >
-        <div className="flex items-center justify-between border-b border-hairline px-5 py-4">
+    <dialog
+      ref={dialogo}
+      onClose={cerrarPanel}
+      onClick={(e) => e.target === e.currentTarget && cerrarPanel()}
+      aria-label="Carrito de compras"
+      className="panel-carrito"
+    >
+      <div className="flex h-full flex-col">
+        <div className="flex items-center justify-between border-b border-hairline px-5 py-3">
           <h2 className="text-xl font-bold text-ink">Tu carrito</h2>
-          <button ref={cerrar} type="button" onClick={cerrarPanel} aria-label="Cerrar carrito" className="flex h-10 w-10 items-center justify-center rounded-full text-ink hover:bg-surface-soft">
+          <button type="button" onClick={cerrarPanel} aria-label="Cerrar carrito" className="flex h-11 w-11 items-center justify-center rounded-full text-ink hover:bg-surface-soft">
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
               <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" />
             </svg>
@@ -93,13 +86,13 @@ export function PanelCarrito() {
         {carrito.length === 0 ? (
           <div className="flex flex-1 flex-col items-center justify-center gap-4 px-6 text-center">
             <p className="text-base text-body">Tu carrito está vacío.</p>
-            <Link href="/#productos" onClick={cerrarPanel} className="btn-secondary">
+            <Link href="/#productos" onClick={cerrarPanel} className="btn-primary">
               Ver productos
             </Link>
           </div>
         ) : (
           <>
-            <ul className="flex-1 divide-y divide-hairline overflow-y-auto px-5">
+            <ul className="flex-1 divide-y divide-hairline overflow-y-auto overscroll-contain px-5">
               {carrito.map((item) => {
                 const p = catalogo[item.slug];
                 if (!p) return null;
@@ -107,7 +100,7 @@ export function PanelCarrito() {
                 return (
                   <li key={`${item.slug}|${item.variante ?? ""}`} className="flex gap-4 py-4">
                     <Link href={`/producto/${p.slug}`} onClick={cerrarPanel} className="shrink-0">
-                      <ImagenProducto src={v?.imagen ?? p.imagen} alt={p.nombre} className="h-20 w-20" />
+                      <ImagenProducto src={v?.imagen ?? p.imagen} alt={p.nombre} className="h-20 w-20" sizes="80px" />
                     </Link>
                     <div className="min-w-0 flex-1">
                       <p className="text-base font-bold leading-tight text-ink">{p.nombre}</p>
@@ -117,38 +110,46 @@ export function PanelCarrito() {
                           Falta elegir {p.variantes.etiqueta.toLowerCase()}
                         </Link>
                       )}
-                      <p className="mt-0.5 text-sm text-muted">{formatoCOP(p.precio)} c/u</p>
+                      <p className="mt-1 font-titulos text-base font-bold text-primary">
+                        {formatoCOP(p.precio * item.cantidad)}
+                        {item.cantidad > 1 && <span className="text-sm font-normal text-muted"> ({formatoCOP(p.precio)} c/u)</span>}
+                      </p>
                       <div className="mt-2 flex items-center justify-between gap-2">
                         <SelectorCantidad cantidad={item.cantidad} alCambiar={(n) => cambiarCantidad(p.slug, item.variante, n)} nombre={p.nombre} />
-                        <button type="button" onClick={() => quitar(p.slug, item.variante)} className="text-sm font-medium text-muted underline hover:text-error">
+                        <button type="button" onClick={() => quitar(p.slug, item.variante)} aria-label={`Quitar ${p.nombre} del carrito`} className="min-h-11 px-1 text-sm font-medium text-muted underline hover:text-error">
                           Quitar
                         </button>
                       </div>
                     </div>
-                    <p className="shrink-0 font-titulos text-base font-bold text-primary">{formatoCOP(p.precio * item.cantidad)}</p>
+
                   </li>
                 );
               })}
             </ul>
-            <div className="border-t border-hairline px-5 py-5">
+            <div className="border-t border-hairline px-5 pb-4 pt-4">
               <div className="flex items-baseline justify-between">
                 <span className="text-base text-body">Subtotal</span>
                 <span className="font-titulos text-2xl font-extrabold text-primary">{formatoCOP(subtotal)}</span>
               </div>
-              <p className="mt-1 text-sm text-muted">El envío se calcula al finalizar, según tu ciudad.</p>
+              <p className="mt-1 text-sm text-body">
+                {envioGratis ? "Envío gratis si pagas en línea. Contra entrega, depende de tu ciudad." : "El envío se calcula al finalizar, según tu ciudad."}
+              </p>
               <Link href="/checkout" onClick={cerrarPanel} className="btn-primary mt-4 w-full">
                 Finalizar pedido
               </Link>
+              <button type="button" onClick={cerrarPanel} className="mt-1 min-h-11 w-full text-base font-bold text-primary underline underline-offset-4">
+                Seguir comprando
+              </button>
             </div>
           </>
         )}
-      </aside>
-    </div>
+      </div>
+    </dialog>
   );
 }
 
 /** Botón "Agregar al carrito": suma el producto y abre el panel. */
-export function BotonAgregar({ slug, className = "btn-primary", texto = "Agregar al carrito" }: { slug: string; className?: string; texto?: string }) {
+export function BotonAgregar({ slug, className = "btn-primary", texto = "Agregar al carrito", nombre }: { slug: string; className?: string; texto?: string; nombre?: string }) {
   const { catalogo, agregar, quitar, abrirPanel } = useTienda();
   const { variante, pedirEleccion } = useVariante();
   const p = catalogo[slug];
@@ -163,6 +164,7 @@ export function BotonAgregar({ slug, className = "btn-primary", texto = "Agregar
     <button
       type="button"
       className={className}
+      aria-label={nombre && `Agregar ${nombre} al carrito`}
       onClick={() => {
         if (p?.variantes && !variante) return pedirEleccion();
         // Ya eligió: sale el renglón de un carrito viejo que no tenía opción.

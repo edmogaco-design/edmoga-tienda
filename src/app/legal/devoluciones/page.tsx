@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PaginaLegal } from "@/components/PaginaLegal";
 import { SITE } from "@/lib/config";
 
-export const metadata: Metadata = { title: "Devoluciones y derecho de retracto" };
+export const metadata: Metadata = { title: "Devoluciones y derecho de retracto", description: "Derecho de retracto, garantía y reversión del pago en EDMOGA, y cómo solicitarlos.", alternates: { canonical: "/legal/devoluciones" } };
 
 export default function Devoluciones() {
   return (

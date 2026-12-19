@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { pedidoSchema } from "@/lib/pedido";
 import { formatoCOP } from "@/lib/config";
 import { DEPARTAMENTOS, type Departamento } from "@/lib/departamentos";
@@ -23,8 +23,8 @@ type PagoTransferencia = { codigo: string; llave: string; titular: string | null
 
 const OPCIONES_PAGO = [
   ["contraentrega", "Pago contra entrega", "Pagas en efectivo al recibir. El envío depende de tu ciudad."],
-  ["bold", "Pagar en línea con envío gratis", "Tarjeta, PSE, Nequi y más. Pago seguro procesado por Bold."],
-  ["transferencia", "Transferencia con llave Bre-B, envío gratis", "Transfieres desde tu banco o billetera y nos mandas el comprobante por WhatsApp."],
+  ["bold", "Pagar en línea", "Tarjeta, PSE, Nequi y más. Pago seguro procesado por Bold."],
+  ["transferencia", "Transferencia con llave Bre-B", "Transfieres desde tu banco o billetera y nos mandas el comprobante por WhatsApp."],
 ] as const;
 type Errores = Partial<Record<string, string[]>>;
 
@@ -35,9 +35,13 @@ const campos = [
   { name: "direccion", label: "Dirección completa (barrio, casa/apto)", type: "text", autoComplete: "street-address", ancho: "sm:col-span-2" },
 ];
 
-function Error({ texto }: { texto?: string }) {
+function Error({ campo, texto }: { campo: string; texto?: string }) {
   if (!texto) return null;
-  return <p className="mt-1.5 text-sm text-error">{texto}</p>;
+  return (
+    <p id={`error-${campo}`} className="mt-1.5 text-sm text-error">
+      {texto}
+    </p>
+  );
 }
 
 export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transferencia }: Props) {
@@ -52,9 +56,23 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
   const [errores, setErrores] = useState<Errores>({});
   const [mensaje, setMensaje] = useState("");
   const [enviando, setEnviando] = useState(false);
-  const [hecho, setHecho] = useState(false);
+  /** Pedido registrado: enlace de WhatsApp, por si no se abre solo. */
+  const [hecho, setHecho] = useState("");
+  const formulario = useRef<HTMLFormElement>(null);
+  const enfocarError = useRef(false);
   // Mismo id mientras los datos no cambien: un doble clic o reintento no duplica el pedido.
   const idSolicitud = useRef<string | null>(null);
+
+  function mostrarErrores(e: Errores) {
+    enfocarError.current = true;
+    setErrores(e);
+  }
+  // Al fallar el envío, el foco va al primer campo con error (no mientras el cliente los corrige).
+  useEffect(() => {
+    if (!enfocarError.current) return;
+    enfocarError.current = false;
+    formulario.current?.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus();
+  }, [errores]);
 
   const items = directo ? [{ slug: directo, variante: varianteDirecta, cantidad: cantidadDirecta }] : tienda.carrito;
   const lineas = items.flatMap((i) => {
@@ -96,8 +114,8 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
     const local = pedidoSchema.safeParse(datos);
     if (!local.success) {
       const e: Errores = local.error.flatten().fieldErrors;
-      setErrores(e);
-      if (e.items) setMensaje(e.items[0]);
+      mostrarErrores(e);
+      setMensaje(e.items ? e.items[0] : "Revisa los campos marcados en rojo.");
       return;
     }
     setErrores({});
@@ -112,7 +130,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
         });
         const json = await res.json();
         if (!res.ok) {
-          setErrores(json.campos ?? {});
+          mostrarErrores(json.campos ?? {});
           setMensaje(json.error ?? "No pudimos preparar el pago.");
           return;
         }
@@ -142,7 +160,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
       });
       const json = await res.json();
       if (!res.ok) {
-        setErrores(json.campos ?? {});
+        mostrarErrores(json.campos ?? {});
         setMensaje(json.error ?? "No pudimos procesar tu pedido.");
         return;
       }
@@ -152,7 +170,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
         return;
       }
       setMensaje(`¡Listo! Tu pedido ${json.codigo} quedó registrado. Te abrimos WhatsApp para confirmarlo.`);
-      setHecho(true);
+      setHecho(json.whatsapp);
       if (!directo) tienda.vaciar();
       window.location.href = json.whatsapp;
     } catch {
@@ -166,9 +184,14 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
 
   if (hecho) {
     return (
-      <p role="status" className="mt-8 rounded-sm bg-surface-soft p-4 text-base text-ink">
-        {mensaje}
-      </p>
+      <div className="mt-8">
+        <p role="status" className="rounded-sm bg-surface-soft p-4 text-base text-ink">
+          {mensaje}
+        </p>
+        <a href={hecho} className="btn-primary mt-4">
+          Abrir WhatsApp
+        </a>
+      </div>
     );
   }
 
@@ -195,6 +218,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
   const opciones = OPCIONES_PAGO.filter(
     ([valor]) => valor === "contraentrega" || (valor === "bold" ? pagoEnLinea : transferencia),
   );
+  const total = `${formatoCOP(subtotal + (envio ?? 0))}${envio === null ? " + envío" : ""}`;
 
   async function copiarLlave(llave: string) {
     try {
@@ -207,14 +231,18 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
 
   return (
     <form
+      ref={formulario}
       onSubmit={enviar}
       onChange={(e) => {
         const campo = e.target;
         if (campo instanceof HTMLInputElement && campo.name === "ciudad") setCiudad(campo.value);
+        // El error desaparece apenas se corrige ese campo.
+        const { name } = campo as unknown as HTMLInputElement;
+        if (errores[name]) setErrores((actual) => ({ ...actual, [name]: undefined }));
         reiniciar();
       }}
       noValidate
-      className="mt-8 grid gap-10 md:grid-cols-[minmax(0,1fr)_380px] lg:gap-16"
+      className="mt-6 grid gap-8 md:grid-cols-[minmax(0,1fr)_380px] lg:gap-16"
     >
       {/* Columna del formulario */}
       <div className="space-y-10">
@@ -230,7 +258,12 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
                   } ${metodo === valor ? "bg-surface-soft" : "bg-canvas"}`}
                 >
                   <span>
-                    <span className="block text-base font-medium text-ink">{titulo}</span>
+                    <span className="flex flex-wrap items-center gap-x-2 gap-y-1 text-base font-bold text-ink">
+                      {titulo}
+                      {valor !== "contraentrega" && (
+                        <span className="rounded-xs bg-primary px-2 py-1 text-[13px] leading-none text-white">Envío gratis</span>
+                      )}
+                    </span>
                     <span className="mt-0.5 block text-sm text-muted">{detalle}</span>
                   </span>
                   <input
@@ -242,7 +275,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
                       setMetodo(valor);
                       reiniciar();
                     }}
-                    className="mt-1 h-5 w-5 accent-ink"
+                    className="mt-1 h-5 w-5 shrink-0 accent-ink"
                   />
                 </label>
               ))}
@@ -264,6 +297,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
                 onChange={(e) => setDepartamento(e.target.value as Departamento)}
                 autoComplete="address-level1"
                 aria-invalid={Boolean(errores.departamento)}
+                aria-describedby={errores.departamento && "error-departamento"}
                 className="campo"
               >
                 <option value="" disabled>
@@ -275,7 +309,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
                   </option>
                 ))}
               </select>
-              <Error texto={errores.departamento?.[0]} />
+              <Error campo="departamento" texto={errores.departamento?.[0]} />
             </div>
 
             {campos.map((c) => (
@@ -290,9 +324,10 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
                   autoComplete={c.autoComplete}
                   inputMode={c.inputMode}
                   aria-invalid={Boolean(errores[c.name])}
+                  aria-describedby={errores[c.name] && `error-${c.name}`}
                   className="campo"
                 />
-                <Error texto={errores[c.name]?.[0]} />
+                <Error campo={c.name} texto={errores[c.name]?.[0]} />
               </div>
             ))}
 
@@ -307,7 +342,12 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
 
         <section className="space-y-4 border-t border-hairline pt-8">
           <label className="flex items-start gap-3 text-sm text-body">
-            <input type="checkbox" name="autorizaDatos" className="mt-0.5 h-5 w-5 shrink-0 accent-ink" />
+            <input
+              type="checkbox"
+              name="autorizaDatos"
+              aria-invalid={Boolean(errores.autorizaDatos)}
+              aria-describedby={errores.autorizaDatos && "error-autorizaDatos"}
+              className="mt-0.5 h-5 w-5 shrink-0 accent-ink" />
             <span>
               Autorizo el tratamiento de mis datos personales según la{" "}
               <Link href="/legal/datos" className="font-medium text-ink underline" target="_blank">
@@ -316,7 +356,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
               (Ley 1581 de 2012).
             </span>
           </label>
-          <Error texto={errores.autorizaDatos?.[0]} />
+          <Error campo="autorizaDatos" texto={errores.autorizaDatos?.[0]} />
 
           {mensaje && (
             <p role="status" className="rounded-sm bg-surface-soft p-4 text-sm text-ink">
@@ -363,6 +403,11 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
               </a>
             </div>
           ) : (
+            <>
+            <p className="flex items-baseline justify-between gap-4 md:hidden">
+              <span className="text-base text-body">Total</span>
+              <span className="font-titulos text-xl font-extrabold text-primary">{total}</span>
+            </p>
             <button type="submit" disabled={enviando} className="btn-primary w-full sm:w-auto">
               {enviando
                 ? "Enviando…"
@@ -372,25 +417,26 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
                     ? "Ver datos para transferir"
                     : "Confirmar pedido por WhatsApp"}
             </button>
+            </>
           )}
           <p className="text-sm text-muted">
             {metodo === "bold"
               ? "Solo despachamos cuando Bold confirma que el pago entró."
               : metodo === "transferencia"
                 ? "Despachamos cuando verificamos que la transferencia entró a nuestra cuenta."
-                : "Tu pedido queda confirmado cuando un asesor de EDMOGA te responde por WhatsApp."}
+                : "No pagas nada ahora. Tu pedido queda confirmado cuando un asesor de EDMOGA te responde por WhatsApp."}
           </p>
         </section>
       </div>
 
       {/* Resumen del pedido */}
       <aside className="order-first md:order-none">
-        <div className="rounded-md border border-hairline bg-canvas p-6 shadow-card md:sticky md:top-28">
+        <div className="rounded-md border border-hairline bg-canvas p-4 shadow-card sm:p-6 md:sticky md:top-[136px]">
           <h2 className="text-lg font-bold text-ink">Tu pedido</h2>
           <ul className="mt-2 divide-y divide-hairline">
             {lineas.map((l) => (
               <li key={`${l.slug}|${l.variante?.id ?? ""}`} className="flex gap-3 py-4">
-                <ImagenProducto src={l.variante?.imagen ?? l.imagen} alt={l.nombre} className="h-16 w-16 shrink-0" />
+                <ImagenProducto src={l.variante?.imagen ?? l.imagen} alt={l.nombre} className="h-16 w-16 shrink-0" sizes="64px" />
                 <div className="min-w-0 flex-1">
                   <p className="text-base font-semibold leading-tight text-ink">{l.nombre}</p>
                   {l.variante && <p className="mt-0.5 text-sm text-body">{l.variante.nombre}</p>}
@@ -399,7 +445,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
                       Falta elegir {l.variantes.etiqueta.toLowerCase()}
                     </Link>
                   )}
-                  <p className="mt-0.5 text-sm text-muted">{formatoCOP(l.precio)} por unidad</p>
+                  <p className="mt-0.5 font-titulos text-sm text-muted">{formatoCOP(l.precio)} por unidad</p>
                   <div className="mt-2 flex items-center justify-between gap-2">
                     <SelectorCantidad cantidad={l.cantidad} alCambiar={(n) => cambiarCantidad(l.slug, l.variante?.id, n)} nombre={l.nombre} />
                     {!directo && (
@@ -420,7 +466,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
             ))}
           </ul>
 
-          <dl className="space-y-3 border-t border-hairline pt-5 text-base">
+          <dl className="[&_dd]:font-titulos space-y-3 border-t border-hairline pt-5 text-base">
             <div className="flex justify-between text-body">
               <dt>Productos</dt>
               <dd>{formatoCOP(subtotal)}</dd>
@@ -431,12 +477,14 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
             </div>
             <div className="flex justify-between border-t border-hairline pt-3 font-semibold text-ink">
               <dt>Total</dt>
-              <dd>
-                {formatoCOP(subtotal + (envio ?? 0))}
-                {envio === null ? " + envío" : ""}
-              </dd>
+              <dd>{total}</dd>
             </div>
           </dl>
+          {!anticipado && envio !== null && opciones.length > 1 && (
+            <p className="mt-4 rounded-sm bg-oro-suave p-3 text-sm text-ink">
+              Si pagas por adelantado te ahorras <strong className="font-titulos">{formatoCOP(envio)}</strong> de envío.
+            </p>
+          )}
           {paquetes > 1 && (
             <p className="mt-4 text-sm text-muted">
               Cada producto distinto llega en un paquete aparte

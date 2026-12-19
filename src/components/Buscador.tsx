@@ -24,7 +24,7 @@ export function Buscador({
         className={
           grande
             ? "campo"
-            : "h-10 w-full min-w-0 rounded-full border border-hairline bg-canvas px-4 text-[15px] text-ink outline-none placeholder:text-muted focus:border-primary"
+            : "h-10 w-full min-w-0 rounded-full border border-hairline bg-canvas px-4 text-[15px] text-ink outline-none placeholder:text-muted focus:border-primary focus:ring-1 focus:ring-primary"
         }
       />
       <button

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { buscarProductos, MAX_BUSQUEDA } from "@/lib/buscar";
 import { Buscador } from "@/components/Buscador";
-import { TarjetaProducto, aTarjeta } from "@/components/TarjetaProducto";
+import { CUADRICULA, TarjetaProducto, aTarjeta } from "@/components/TarjetaProducto";
 import { catalogoVigente } from "@/lib/precios";
 
 export const metadata: Metadata = { title: "Buscar productos", robots: { index: false } };
@@ -29,9 +29,9 @@ export default async function Buscar({ searchParams }: Props) {
       )}
 
       {resultados.length > 0 && (
-        <div className="mt-6 grid grid-cols-1 gap-x-5 gap-y-10 min-[480px]:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+        <div className={`mt-6 ${CUADRICULA}`}>
           {resultados.map((p, i) => (
-            <TarjetaProducto key={p.slug} p={p} prioridad={i < 4} />
+            <TarjetaProducto key={p.slug} p={p} prioridad={i < 4} conSeccion />
           ))}
         </div>
       )}
