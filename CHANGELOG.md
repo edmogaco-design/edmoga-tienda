@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 2026-12-19 — Supabase y Upstash siempre activos [agente: Claude]
+- Cron diario de Vercel (`/api/cron/mantener-activo`, 11:00 UTC, 6:00 a. m. en Colombia) que usa las dos bases gratis para que no se pausen por falta de uso. Si una falla, la otra igual se mantiene activa y el error queda en los logs (`cron_base_fallo`).
+- Upstash archivó la base de Redis y la tienda dejó de confirmar los pagos de Bold aprobados, también en producción. Se arregló el 19 de diciembre con una base nueva.
+- Supabase estuvo en pausa del 1 al 18 de diciembre: los pedidos no se guardaban y Vercel no podía desplegar ("Resource provisioning failed").
+- Si existe `CRON_SECRET` en Vercel, la ruta solo responde al cron.
+
 ## 2026-12-19 — Elección de color, existencias y 15 fragancias Vidan ocultas [agente: Claude]
 - El cliente elige el color antes de comprar en 5 productos: soporte de celular, neceser, mug térmico, botilito Plivi y set de cuchillos. El color aparece en el carrito, el checkout, el mensaje de WhatsApp, el registro y las notas de Dropi. Dos colores del mismo producto son dos renglones (dos paquetes).
 - Soporte y neceser piden a Dropi el producto propio de cada color. En los otros tres Dropi no separa los colores: se confirma por WhatsApp. El código admite tallas, pero ningún producto del catálogo tiene tallas hoy.
@@ -31,10 +37,6 @@
 
 ## 2026-12-18 — Buscador unido al rediseño [agente: Claude]
 - El buscador (caja en computador, lupa en celular) convive con el menú de categorías, favoritos y carrito del encabezado nuevo.
-
-## 2026-12-18 — Supabase siempre activo [agente: Claude]
-- Cron diario de Vercel (`/api/cron/supabase`, 11:00 UTC) que hace una consulta mínima a Supabase. El plan gratis pausó el proyecto del 1 al 18 de diciembre: los pedidos no se guardaban y Vercel no podía desplegar ("Resource provisioning failed").
-- Si existe `CRON_SECRET` en Vercel, la ruta solo responde al cron.
 
 ## 2026-12-18 — Portadas de producto más profesionales y secciones reorganizadas [agente: Claude]
 - 48 productos estrenan foto principal: el mismo producto del proveedor, sin cambiarlo, sobre un fondo de estudio claro con sombra suave, encuadre centrado y algo más de luz. Están en `public/productos/<slug>.webp` (1200×1200). La foto original del proveedor queda como segunda foto de la galería.
