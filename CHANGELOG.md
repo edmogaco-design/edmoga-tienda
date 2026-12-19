@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-18 — Precio mínimo de $34.900 en los productos nuevos [agente: Claude]
+- Los productos de Casa, Niños y Mascotas que costaban menos suben a $34.900, porque el pago en línea incluye envío gratis y los más baratos podían dar pérdida. Reemplaza el mínimo de $19.900.
+
 ## 2026-12-18 — Secciones Casa, Niños y Mascotas con 60 productos [agente: Claude]
 - Tres secciones nuevas con página propia: Casa (`/categoria/casa`), Niños (`/categoria/ninos`, juguetes) y Mascotas (`/categoria/mascotas`), con 20 productos de Dropi cada una. El costo en Dropi queda en un comentario de cada producto.
 - Precio de venta ≈ 1,8 × costo en Dropi, redondeado a ,900 y con un mínimo de $19.900. Se pueden cambiar en /admin.
