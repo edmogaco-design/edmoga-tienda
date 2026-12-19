@@ -64,3 +64,6 @@
 | Portada en modo tarjeta para cosmetiquera, shaker, cargador magnético y audífonos XO EV53 y V02 | Claude | hecho | 2026-12-18 |
 | Revisar precios de los 60 productos nuevos (regla 1,8 × costo, mínimo $34.900) | Dueño | pendiente | |
 | Sección Perfumes: conseguir proveedor de originales | Dueño | pendiente | |
+| Filtros Chemex x40 en Cafeteros | Claude | hecho | 2026-12-18 |
+| Aprobar precio de los filtros Chemex x40 ($54.900) | Dueño | hecho | 2026-11-10 |
+| Confirmar existencias de los filtros Chemex x40 (el proveedor tenía 3 unidades en noviembre) | Dueño | pendiente | |

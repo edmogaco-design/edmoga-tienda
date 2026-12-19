@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-18 — Filtros Chemex x40 en Cafeteros [agente: Claude]
+- Nuevo producto en Cafeteros: Filtros para Chemex x40 (Dropi 218298), a $54.900 (costo Dropi $37.000), precio aprobado por el dueño el 2026-11-10. El proveedor tenía solo 3 unidades en esa fecha.
+
 ## 2026-12-18 — Precio mínimo de $34.900 en los productos nuevos [agente: Claude]
 - Los productos de Casa, Niños y Mascotas que costaban menos suben a $34.900, porque el pago en línea incluye envío gratis y los más baratos podían dar pérdida. Reemplaza el mínimo de $19.900.
 

@@ -836,6 +836,31 @@ const CATALOGO: Producto[] = [
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2286133/6a37f277-5e47-4c35-9ce5-1e707c288349.png",
     ],
   },
+  {
+    // Dropi: $37.000 (precio sugerido $45.000). Agregado el 2026-11-10.
+    slug: "filtros-chemex-x40",
+    dropiId: 218298,
+    nombre: "Filtros para Chemex x40",
+    resumen: "40 filtros de papel para preparar café en tu cafetera tipo Chemex.",
+    descripcion:
+      "Filtros de papel con la forma de la cafetera tipo Chemex: retienen la borra y los aceites para que tu café quede limpio y sin sedimentos. Trae 40 unidades, para más de un mes de café filtrado.",
+    precio: 54900,
+    beneficios: [
+      "Café limpio, sin borra",
+      "Forma ideal para la cafetera tipo Chemex",
+      "40 unidades",
+      "Desechables: lavas menos",
+    ],
+    incluye: ["40 filtros de papel para Chemex"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: [
+      "/productos/filtros-chemex-x40.webp",
+      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/218298/170230072617023007265A6C8DA2-3F40-4E25-A739-48AAA89BEA6C.jpeg",
+      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/218298/170230072617023007267BC8DB71-272D-434D-925C-87A5EFB63C5D.jpeg",
+      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/218298/170230072617023007260492D578-2B9E-4090-A5C5-C153FA942C9C.jpeg",
+    ],
+  },
   // Skincare y maquillaje Trendy, agregados el 2026-11-10. Marca colombiana; el INVIMA de cada uno no aparece en Dropi.
   {
     // Dropi: $35.000
