@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 2026-12-19 — El carrito ya no pierde productos nuevos con dos pestañas abiertas [agente: Claude]
+- Una pestaña abierta antes de publicar un producto lo borraba del carrito compartido cuando se agregaba en otra. Ahora conserva lo que no conoce (productos, opciones y favoritos) sin mostrarlo.
+- Al abrir la página se sigue quitando lo que ya no está a la venta. La lógica pasa a `src/lib/carritoGuardado.ts`, con pruebas.
+
 ## 2026-12-19 — Primera tanda: 5 productos nuevos de Dropi [agente: Claude]
 - Almohada cervical (981415, costo $24.000) a $54.900, cepillo eléctrico de limpieza (2119743, $36.000) a $64.900, máquina patillera T9 (2219496, $10.000) a $34.900, pistola de masaje (2130445, $27.000) a $59.900 y repetidor wifi (2220315, $23.500) a $54.900.
 - Textos con los datos del proveedor en Dropi. La ficha del repetidor avisa que la clavija es de pines redondos.
