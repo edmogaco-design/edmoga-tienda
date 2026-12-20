@@ -77,4 +77,8 @@
 | Auditoría de la tienda y mejoras de portada, tarjetas, ficha, carrito y checkout | Claude | hecho | 2026-12-19 |
 | Ciudad o municipio de una lista según el departamento en el checkout | Claude | hecho | 2026-12-19 |
 | Aprobar en el preview las mejoras de interfaz y pasarlas a producción | Dueño | pendiente | |
+| Primera tanda: almohada cervical, cepillo eléctrico, patillera T9, pistola de masaje y repetidor wifi | Claude | en revisión | 2026-12-19 |
+| Aprobar precios de la primera tanda de 5 productos | Dueño | hecho | 2026-12-19 |
+| Pasar a producción la primera tanda de 5 productos | Dueño | pendiente | |
+| Confirmar con el proveedor cómo se carga la pistola de masaje (2130445) y qué clavija trae el repetidor (2220315) | Dueño | pendiente | |
 | Filtros de papel tipo V60 x100 en Cafeteros (Dropi 2340912) | Claude | hecho | 2026-12-19 |
