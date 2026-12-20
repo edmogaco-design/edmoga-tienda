@@ -876,6 +876,29 @@ const CATALOGO: Producto[] = [
       "https://d39ru7awumhhs2.cloudfront.net/colombia/products/218298/170230072617023007260492D578-2B9E-4090-A5C5-C153FA942C9C.jpeg",
     ],
   },
+  {
+    // Dropi: $17.000 (precio sugerido $30.000). Agregado el 2026-12-19.
+    slug: "filtros-de-papel-v60-x100",
+    dropiId: 2340912,
+    nombre: "Filtros de papel para café tipo V60 x100",
+    resumen: "100 filtros de papel en forma de cono para preparar café de goteo a mano.",
+    descripcion:
+      "Filtros desechables de papel sin blanquear para cafeteras de cono tipo V60. Retienen la borra para que tu café quede más limpio, y al terminar los botas con el café usado. Sirven para preparar de 1 a 4 tazas. Cada filtro, plano, mide unos 16 cm de ancho y 11,5 cm de lado: compáralo con tu cono antes de pedir.",
+    precio: 34900,
+    beneficios: [
+      "100 unidades",
+      "Papel natural, sin blanquear",
+      "Menos borra en la taza",
+      "Desechables: lavas menos",
+    ],
+    incluye: ["100 filtros de papel en forma de cono"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: [
+      "/productos/filtros-de-papel-v60-x100.webp",
+      "/productos/galeria/filtros-de-papel-v60-x100-1.webp",
+    ],
+  },
   // Skincare y maquillaje Trendy, agregados el 2026-11-10. Marca colombiana; el INVIMA de cada uno no aparece en Dropi.
   {
     // Dropi: $35.000

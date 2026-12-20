@@ -18,6 +18,7 @@ export const EXISTENCIAS: Record<number, number> = {
   2034523: 50, // Mug térmico
   2154899: 100, // Botilito Plivi
   2039871: 120, // Set de cuchillos
+  2340912: 300, // Filtros de papel V60 x100
 };
 
 /** Unidades del producto (o de la opción elegida). `undefined` = no se ha consultado. */
