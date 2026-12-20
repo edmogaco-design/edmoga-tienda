@@ -1,6 +1,6 @@
 import { NextResponse, after } from "next/server";
 import { z } from "zod";
-import { pedidoSchema, codigoDesde, lineasDe, mensajePedidoPagado, resumenLineas, subtotalDe } from "@/lib/pedido";
+import { pedidoPagadoSchema, codigoDesde, lineasDe, mensajePedidoPagado, resumenLineas, subtotalDe } from "@/lib/pedido";
 import { catalogoVigente } from "@/lib/precios";
 import { claveCotizacion, lineasCotizadas, type Cotizacion } from "@/lib/cotizacion";
 import { enlaceWhatsApp } from "@/lib/config";
@@ -11,7 +11,7 @@ import { filaPedido, registrarPedido } from "@/lib/registro";
 
 const entrada = z.object({
   orden: z.string().regex(/^EDM-[A-Z0-9]{8}-[A-Z0-9]{4,12}$/),
-  pedido: pedidoSchema,
+  pedido: pedidoPagadoSchema,
 });
 
 export async function POST(req: Request) {

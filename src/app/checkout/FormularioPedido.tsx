@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { pedidoSchema } from "@/lib/pedido";
+import { ciudadesDe } from "@/lib/ciudades";
 import { formatoCOP } from "@/lib/config";
 import { DEPARTAMENTOS, type Departamento } from "@/lib/departamentos";
 import { costoEnvioPedido } from "@/lib/envios";
@@ -29,9 +30,8 @@ const OPCIONES_PAGO = [
 type Errores = Partial<Record<string, string[]>>;
 
 const campos = [
-  { name: "nombre", label: "Nombre completo", type: "text", autoComplete: "name", ancho: "sm:col-span-2" },
+  { name: "nombre", label: "Nombre completo", type: "text", autoComplete: "name", ancho: "" },
   { name: "telefono", label: "Celular (WhatsApp)", type: "tel", autoComplete: "tel-national", inputMode: "numeric" as const, ancho: "" },
-  { name: "ciudad", label: "Ciudad o municipio", type: "text", autoComplete: "address-level2", ancho: "" },
   { name: "direccion", label: "Dirección completa (barrio, casa/apto)", type: "text", autoComplete: "street-address", ancho: "sm:col-span-2" },
 ];
 
@@ -80,6 +80,16 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
     return p ? [{ ...p, variante: varianteDe(p, i.variante), cantidad: i.cantidad }] : [];
   });
 
+  const ciudades = departamento ? ciudadesDe(departamento) : [];
+
+  /** La ciudad anterior no sirve en otro departamento. Si solo hay una (Bogotá), queda elegida. */
+  function cambiarDepartamento(nuevo: Departamento) {
+    const lista = ciudadesDe(nuevo);
+    setDepartamento(nuevo);
+    setCiudad(lista.length === 1 ? lista[0].nombre : "");
+    setErrores((actual) => ({ ...actual, ciudad: undefined }));
+  }
+
   // Cambió el pedido: nueva solicitud y el botón de Bold anterior ya no sirve.
   function reiniciar() {
     idSolicitud.current = null;
@@ -104,7 +114,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
       nombre: fd.get("nombre"),
       telefono: String(fd.get("telefono") ?? "").replace(/\D/g, ""),
       departamento: fd.get("departamento"),
-      ciudad: fd.get("ciudad"),
+      ciudad, // del estado: un campo deshabilitado no viaja en el formulario
       direccion: fd.get("direccion"),
       notas: fd.get("notas") || undefined,
       metodo: metodo === "transferencia" ? "transferencia" : "contraentrega",
@@ -213,7 +223,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
   const anticipado = metodo !== "contraentrega";
   const envio = anticipado
     ? 0
-    : departamento && ciudad.trim() ? costoEnvioPedido(departamento, ciudad, paquetes) : null;
+    : departamento && ciudad ? costoEnvioPedido(departamento, ciudad, paquetes) : null;
   const textoEnvio = anticipado ? "Gratis" : envio === null ? "Elige departamento y ciudad" : formatoCOP(envio);
   const opciones = OPCIONES_PAGO.filter(
     ([valor]) => valor === "contraentrega" || (valor === "bold" ? pagoEnLinea : transferencia),
@@ -235,7 +245,6 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
       onSubmit={enviar}
       onChange={(e) => {
         const campo = e.target;
-        if (campo instanceof HTMLInputElement && campo.name === "ciudad") setCiudad(campo.value);
         // El error desaparece apenas se corrige ese campo.
         const { name } = campo as unknown as HTMLInputElement;
         if (errores[name]) setErrores((actual) => ({ ...actual, [name]: undefined }));
@@ -286,7 +295,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
         <section>
           <h2 className="text-xl font-semibold tracking-[-0.18px] text-ink">Datos de entrega</h2>
           <div className="mt-4 grid gap-4 sm:grid-cols-2">
-            <div className="sm:col-span-2">
+            <div>
               <label htmlFor="departamento" className="etiqueta">
                 Departamento
               </label>
@@ -294,7 +303,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
                 id="departamento"
                 name="departamento"
                 value={departamento}
-                onChange={(e) => setDepartamento(e.target.value as Departamento)}
+                onChange={(e) => cambiarDepartamento(e.target.value as Departamento)}
                 autoComplete="address-level1"
                 aria-invalid={Boolean(errores.departamento)}
                 aria-describedby={errores.departamento && "error-departamento"}
@@ -310,6 +319,38 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
                 ))}
               </select>
               <Error campo="departamento" texto={errores.departamento?.[0]} />
+            </div>
+
+            <div>
+              <label htmlFor="ciudad" className="etiqueta">
+                Ciudad o municipio
+              </label>
+              <select
+                id="ciudad"
+                name="ciudad"
+                value={ciudad}
+                onChange={(e) => setCiudad(e.target.value)}
+                disabled={!departamento}
+                autoComplete="address-level2"
+                aria-invalid={Boolean(departamento && errores.ciudad)}
+                aria-describedby={departamento && errores.ciudad ? "error-ciudad ayuda-ciudad" : "ayuda-ciudad"}
+                className="campo"
+              >
+                <option value="" disabled>
+                  {departamento ? "Elige tu ciudad o municipio" : "Primero elige el departamento"}
+                </option>
+                {ciudades.map((c) => (
+                  <option key={c.nombre} value={c.nombre}>
+                    {c.nombre}
+                  </option>
+                ))}
+              </select>
+              {departamento && <Error campo="ciudad" texto={errores.ciudad?.[0]} />}
+              <p id="ayuda-ciudad" className="mt-1.5 text-sm text-muted">
+                {departamento
+                  ? "¿Corregimiento o vereda? Elige el municipio y escríbelo en la dirección."
+                  : "La lista aparece al elegir el departamento."}
+              </p>
             </div>
 
             {campos.map((c) => (
