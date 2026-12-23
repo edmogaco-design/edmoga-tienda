@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2026-12-23 — Arreglos de la auditoría de la tienda [agente: Claude]
+- Se quitó "Revisa el paquete antes de pagar" (inicio y política de envíos): muchas transportadoras no dejan abrir el paquete antes de pagar. Ahora dice que se paga en efectivo al recibir y que, si llega mal, se soluciona por WhatsApp con la garantía.
+- Buscador: si lo escrito no aparece tal cual, busca palabras parecidas ("cafetra" encuentra cafeteras, "audifnos" audífonos). Con pruebas en `src/lib/buscar.test.ts`.
+- Descripción para Google de cada producto: resumen, precio y forma de pago (antes solo una frase corta).
+- Las 316 fotos que se cargaban desde los servidores de Dropi quedan guardadas en `public/productos/dropi` (webp, 9,8 MB) con miniatura: no se rompen si Dropi las cambia y cargan más rápido. Script `npm run fotos` para los productos nuevos.
+- Picadora manual de presión: $60.000 → $59.900, como el resto de precios.
+
 ## 2026-12-19 — El carrito ya no pierde productos nuevos con dos pestañas abiertas [agente: Claude]
 - Una pestaña abierta antes de publicar un producto lo borraba del carrito compartido cuando se agregaba en otra. Ahora conserva lo que no conoce (productos, opciones y favoritos) sin mostrarlo.
 - Al abrir la página se sigue quitando lo que ya no está a la venta. La lógica pasa a `src/lib/carritoGuardado.ts`, con pruebas.

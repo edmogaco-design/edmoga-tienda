@@ -37,7 +37,7 @@ const CATALOGO: Producto[] = [
     resumen: "Pica cebolla, ajo, verduras y frutos secos en segundos, sin electricidad.",
     descripcion:
       "Presiona la tapa unas cuantas veces y listo: cuchillas en acero inoxidable que pican de forma pareja sin llorar con la cebolla. Compacta, fácil de desarmar y de lavar. Ideal para cocinar más rápido todos los días.",
-    precio: 60000,
+    precio: 59900,
     beneficios: [
       "Ahorra tiempo en la cocina",
       "No necesita electricidad ni baterías",
@@ -50,9 +50,9 @@ const CATALOGO: Producto[] = [
     // Foto del proveedor en Dropi. Reemplazar por fotos propias cuando estén listas.
     imagenes: [
       "/productos/picadora-manual-de-presion.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2181739/1781906846PICADOR%20DE%20AJO%201.jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2181739/1781906846PICADOR%20DE%20AJO%203.jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2181739/1781906846PICADOR%20DE%20AJO%202.jpeg",
+      "/productos/dropi/2181739-fd9617afd7.webp",
+      "/productos/dropi/2181739-359d3ab73b.webp",
+      "/productos/dropi/2181739-656a5a1aa0.webp",
     ],
   },
   // Productos agregados el 2026-11-09. Costo en Dropi en el comentario de cada uno.
@@ -77,11 +77,11 @@ const CATALOGO: Producto[] = [
     categoria: "Cocina",
     imagenes: [
       "/productos/filtro-purificador-de-agua-para-grifo.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2293682/7ddba57c-d8aa-4d86-9092-edf97ed88ee1.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2293682/04990cb3-1b70-41d1-bd04-8a94bd8aface.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2293682/ccf62421-5c86-4419-a12c-1366115a1d40.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2293682/f1b741ad-f870-4b6c-ac44-014b5cabb849.jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2293682/e158dbbe-52d5-4f51-9079-8062bf63586b.jpeg",
+      "/productos/dropi/2293682-cf3e4da5ac.webp",
+      "/productos/dropi/2293682-f65a9c6404.webp",
+      "/productos/dropi/2293682-691a4c21ef.webp",
+      "/productos/dropi/2293682-ee78a422a6.webp",
+      "/productos/dropi/2293682-d0416615df.webp",
     ],
   },
   {
@@ -104,11 +104,11 @@ const CATALOGO: Producto[] = [
     categoria: "Cocina",
     imagenes: [
       "/productos/papel-para-air-fryer-x200.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/309788/17018906501701890650Papel%20freidora%20200%20cuadrado%201.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/309788/17018906491701890649Papel%20freidora%20100%20cuadrado%205%20(1).jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/309788/17018906491701890649Papel%20freidora%20100%20cuadrado%204.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/309788/17018906501701890650Papel%20freidora%20100%20cuadrado%203%20(1).jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/309788/17018906501701890650Papel%20freidora%20100%20cuadrado%202%20(1).jpg",
+      "/productos/dropi/309788-ac344dd77f.webp",
+      "/productos/dropi/309788-881e39cdb7.webp",
+      "/productos/dropi/309788-746f08182f.webp",
+      "/productos/dropi/309788-fd90e3eda0.webp",
+      "/productos/dropi/309788-b30b96db7c.webp",
     ],
   },
   {
@@ -131,10 +131,10 @@ const CATALOGO: Producto[] = [
     categoria: "Cocina",
     imagenes: [
       "/productos/sarten-3-puestos-panqueques.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1414251/1730247974D_NQ_NP_2X_866075-MCO79872119430_102024-F.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1414251/1730247975D_NQ_NP_2X_817160-MCO79872119428_102024-F.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1414251/1730247975D_NQ_NP_2X_873557-MCO79872119424_102024-F.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1414251/1730247974D_NQ_NP_2X_931928-MCO79872119426_102024-F.webp",
+      "/productos/dropi/1414251-0fdec3f451.webp",
+      "/productos/dropi/1414251-318f0a4aaf.webp",
+      "/productos/dropi/1414251-41f6b1d107.webp",
+      "/productos/dropi/1414251-e729e88615.webp",
     ],
   },
   {
@@ -157,7 +157,7 @@ const CATALOGO: Producto[] = [
     categoria: "Cocina",
     imagenes: [
       "/productos/contenedor-de-alimentos.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1846655/1749679457f05ef9f9-fdb7-4e11-b064-cbaac54d0016.jpg",
+      "/productos/dropi/1846655-bace9aed91.webp",
     ],
   },
   {
@@ -180,7 +180,7 @@ const CATALOGO: Producto[] = [
     categoria: "Cocina",
     imagenes: [
       "/productos/dispensador-aceite-y-vinagre-x2.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/743117/1712034994imagen_2024-04-02_001505903.png",
+      "/productos/dropi/743117-de0884597f.webp",
       "/productos/galeria/dispensador-aceite-y-vinagre-x2-2.webp",
       "/productos/galeria/dispensador-aceite-y-vinagre-x2-1.webp",
     ],
@@ -205,9 +205,9 @@ const CATALOGO: Producto[] = [
     categoria: "Cafeteros",
     imagenes: [
       "/productos/calentador-de-taza-electrico.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1965208/1760652372D_NQ_NP_2X_781302-CBT91895371316_092025-F.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1965208/1760652372D_NQ_NP_2X_952065-CBT92298136735_092025-F.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1965208/1760652372D_NQ_NP_2X_819639-CBT92298106841_092025-F.webp",
+      "/productos/dropi/1965208-8cc8c01589.webp",
+      "/productos/dropi/1965208-6d71f9cf42.webp",
+      "/productos/dropi/1965208-e9525dea69.webp",
     ],
   },
   {
@@ -230,11 +230,11 @@ const CATALOGO: Producto[] = [
     categoria: "Cocina",
     imagenes: [
       "/productos/afilador-de-cuchillos-electrico.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2135318/1776877367WhatsApp%20Image%202026-04-22%20at%2011.45.59%20AM%20(1).jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2135318/1776877367WhatsApp%20Image%202026-04-22%20at%2011.45.59%20AM%20(3).jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2135318/1776877367WhatsApp%20Image%202026-04-22%20at%2011.45.59%20AM%20(2).jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2135318/1776877367WhatsApp%20Image%202026-04-22%20at%2011.45.59%20AM.jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2135318/1776877367WhatsApp%20Image%202026-04-22%20at%2011.46.00%20AM.jpeg",
+      "/productos/dropi/2135318-c4f3c21962.webp",
+      "/productos/dropi/2135318-296eb21ea3.webp",
+      "/productos/dropi/2135318-6b61e2b34f.webp",
+      "/productos/dropi/2135318-60abcdb192.webp",
+      "/productos/dropi/2135318-0825c0b9a6.webp",
     ],
   },
   {
@@ -257,11 +257,11 @@ const CATALOGO: Producto[] = [
     categoria: "Cafeteros",
     imagenes: [
       "/productos/molino-de-cafe-manual.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2188720/17827701961978524c403-electrohogarcyc-p3k7grqehx-1rhmo3da979.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2188720/17827701991978524a4f0-electrohogarcyc-p3k7grqehx-3y0t4g76l6g.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2188720/17827701961978524a0ec-electrohogarcyc-p3k7grqehx-31yb8okfoa1.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2188720/1782770196D_NQ_NP_2X_931311-MCO112997818627_062026-F.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2188720/1782770196D_NQ_NP_2X_603819-MCO112997434917_062026-F.webp",
+      "/productos/dropi/2188720-8e96888869.webp",
+      "/productos/dropi/2188720-77e512d520.webp",
+      "/productos/dropi/2188720-34b7132b17.webp",
+      "/productos/dropi/2188720-9bc7b9c647.webp",
+      "/productos/dropi/2188720-a79fcd4ed6.webp",
     ],
   },
   {
@@ -285,7 +285,7 @@ const CATALOGO: Producto[] = [
     imagenes: [
       "/productos/caldero-arrocera-29-cm.webp",
       "/productos/galeria/caldero-arrocera-29-cm-1.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2315632/59433665-25a4-477c-8122-9c9c9098ec0f.png",
+      "/productos/dropi/2315632-3599508c9f.webp",
       "/productos/galeria/caldero-arrocera-29-cm-2.webp",
     ],
   },
@@ -309,9 +309,9 @@ const CATALOGO: Producto[] = [
     categoria: "Cafeteros",
     imagenes: [
       "/productos/cafetera-moka-12-tazas.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2314884/6d8c4de3-3b68-46c7-9c8d-e4171cadbffe.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2314884/91ed2ac8-6836-4e99-b4c1-f2696e496ace.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2314884/96d8372d-cd7d-4829-81f5-de7b3c983921.jpg",
+      "/productos/dropi/2314884-5b6fe7c1b4.webp",
+      "/productos/dropi/2314884-9cac14c8e6.webp",
+      "/productos/dropi/2314884-de35af0178.webp",
     ],
   },
   // Belleza, agregados el 2026-11-09. Costo en Dropi en el comentario de cada uno.
@@ -335,9 +335,9 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/cepillo-secador-5-en-1.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2220207/ac166bba-1500-4786-92e3-b539a0e10357.png",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2220207/d4865b7a-7d55-4e88-bca2-e14793a0ddbb.png",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2220207/30bd2491-3070-4e16-810a-29801ebbf668.webp",
+      "/productos/dropi/2220207-e968da7fc0.webp",
+      "/productos/dropi/2220207-f50a5fead2.webp",
+      "/productos/dropi/2220207-ed4f37c8d6.webp",
     ],
   },
   {
@@ -360,9 +360,9 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/cepillo-secador-voluminizador.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/91887/170239458417023945841.jpg",
+      "/productos/dropi/91887-59b03db6bf.webp",
       "/productos/galeria/cepillo-secador-voluminizador-1.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/91887/170239458417023945842.jpg",
+      "/productos/dropi/91887-e3da8d5a3c.webp",
     ],
   },
   {
@@ -385,8 +385,8 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/plancha-de-cabello-placa-delgada.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/780762/1713287477nano%202.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/780762/1713287478nano%203.png",
+      "/productos/dropi/780762-39ccc0190b.webp",
+      "/productos/dropi/780762-a18822da30.webp",
     ],
   },
   {
@@ -409,9 +409,9 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/depiladora-femenina-mini-recargable.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2312703/img_6adc734e891f59.21859759_0.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2312703/img_6adc734f896e15.03993513_2.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2312703/img_6adc734f0f0aa9.07783244_1.jpg",
+      "/productos/dropi/2312703-e04cee6c42.webp",
+      "/productos/dropi/2312703-8e7604b52f.webp",
+      "/productos/dropi/2312703-f68ebfa9bb.webp",
     ],
   },
   {
@@ -434,9 +434,9 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/depiladora-de-cejas-recargable.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2114856/1774374259D_Q_NP_2X_819940-MLA100569161074_122025-R.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2114856/1774374259D_Q_NP_2X_931847-MLA100569131428_122025-R.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2114856/1774374259D_Q_NP_2X_684215-MLA101064077215_122025-R.webp",
+      "/productos/dropi/2114856-4ea5c67018.webp",
+      "/productos/dropi/2114856-02b14e9020.webp",
+      "/productos/dropi/2114856-530710fc50.webp",
     ],
   },
   {
@@ -459,11 +459,11 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/depiladora-de-cristal.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/535204/1701361092Depilador%20Cristal%2013.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/535204/1701361092Depilador%20Cristal%2011.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/535204/1701361092Depilador%20Cristal%2010.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/535204/1701361092Depilador%20Cristal%203.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/535204/1701361092Depilador%20Cristal%208.jpg",
+      "/productos/dropi/535204-21df260e56.webp",
+      "/productos/dropi/535204-68f464828a.webp",
+      "/productos/dropi/535204-1b6d38b46a.webp",
+      "/productos/dropi/535204-dfb7f75491.webp",
+      "/productos/dropi/535204-0673b199b1.webp",
     ],
   },
   {
@@ -487,9 +487,9 @@ const CATALOGO: Producto[] = [
     imagenes: [
       "/productos/pulidor-de-unas-recargable.webp",
       "/productos/galeria/pulidor-de-unas-recargable-1.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1666411/9e6ddd93-d4bc-44d9-af1f-292ba282ecd0.png",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1666411/815ea68c-637d-48f1-bdd7-2bb732ea7765.png",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1666411/30593031-b67d-4bb0-b42d-d798396286dc.png",
+      "/productos/dropi/1666411-b2654e519d.webp",
+      "/productos/dropi/1666411-0b4c1c6a47.webp",
+      "/productos/dropi/1666411-c9646784b2.webp",
     ],
   },
   {
@@ -512,9 +512,9 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/espejo-de-maquillaje-led-con-ventilador.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/242259/1701975512170197551210000963_10340647_1101610.png",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/242259/1701975512170197551210000963_10340647_1101612.png",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/242259/1701975512170197551210000963_10340647_1101611.png",
+      "/productos/dropi/242259-7e7db246a9.webp",
+      "/productos/dropi/242259-195d39cffe.webp",
+      "/productos/dropi/242259-ed637e4871.webp",
     ],
   },
   {
@@ -537,9 +537,9 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/cosmetiquera-con-espejo-y-divisiones.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2307136/img_6ad7c468dff986.29682301_0.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2307136/img_6ad7c469592314.80436471_2.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2307136/img_6ad7c46938d538.38031111_1.jpg",
+      "/productos/dropi/2307136-5bce7d7bc8.webp",
+      "/productos/dropi/2307136-b6c9d114f6.webp",
+      "/productos/dropi/2307136-8ee9d1db79.webp",
     ],
   },
   {
@@ -562,9 +562,9 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/kit-de-brochas-trendy-x9-con-cosmetiquera.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013820/1764717055BR-768x768.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013820/1764717055BRO2.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013820/1764717055BROC4.webp",
+      "/productos/dropi/2013820-25d746aa7a.webp",
+      "/productos/dropi/2013820-444a993a97.webp",
+      "/productos/dropi/2013820-c7e1c3ca92.webp",
     ],
   },
   {
@@ -587,9 +587,9 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/limpiador-de-brochas-electrico.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1751212/17443103521000438595.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1751212/17443103521000438599.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1751212/17443103521000438596.jpg",
+      "/productos/dropi/1751212-19f485f81b.webp",
+      "/productos/dropi/1751212-cd6e8cf479.webp",
+      "/productos/dropi/1751212-032d0dc4d2.webp",
     ],
   },
   {
@@ -612,11 +612,11 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/organizador-de-brochas.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/505073/1700179169WhatsApp%20Image%202023-11-16%20at%206.53.56%20PM.jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/505073/1700179169WhatsApp%20Image%202023-11-16%20at%206.53.57%20PM%20(1).jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/505073/1700179169WhatsApp%20Image%202023-11-16%20at%206.53.58%20PM.jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/505073/1700179169WhatsApp%20Image%202023-11-16%20at%206.53.57%20PM%20(2).jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/505073/1700179169WhatsApp%20Image%202023-11-16%20at%206.53.57%20PM.jpeg",
+      "/productos/dropi/505073-38e5b4bbfd.webp",
+      "/productos/dropi/505073-0c20522504.webp",
+      "/productos/dropi/505073-93e31b16d7.webp",
+      "/productos/dropi/505073-0ca10ef83d.webp",
+      "/productos/dropi/505073-41797143b8.webp",
     ],
   },
   {
@@ -639,8 +639,8 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/lampara-de-unas-48w.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/443054/1697501680Screenshot_2023-10-16-19-09-37-00_40deb401b9ffe8e1df2f1cc5ba480b12.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/443054/1697501680Screenshot_2023-10-16-19-09-56-92_40deb401b9ffe8e1df2f1cc5ba480b12.jpg",
+      "/productos/dropi/443054-4ae0a8288f.webp",
+      "/productos/dropi/443054-adefd7ae34.webp",
     ],
   },
   {
@@ -663,9 +663,9 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/lampara-de-unas-mini-usb.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2331382/b452626f-3a26-45a7-b723-6eebe0b32a26.jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2331382/3dcd5a74-da16-441b-9c1f-ddabb067cd35.jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2331382/d43ce97d-550d-46ce-afc5-faef4f5d7666.jpeg",
+      "/productos/dropi/2331382-f558ef4d84.webp",
+      "/productos/dropi/2331382-786fc94d1c.webp",
+      "/productos/dropi/2331382-065c5a0ea0.webp",
     ],
   },
   {
@@ -688,8 +688,8 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/masajeador-facial.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1739192/1743537582Captura%20de%20pantalla%202025-04-01%20144834.png",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1739192/1743537582Captura%20de%20pantalla%202025-04-01%20145027.png",
+      "/productos/dropi/1739192-43313f8642.webp",
+      "/productos/dropi/1739192-54c60af6bd.webp",
     ],
   },
   {
@@ -714,7 +714,7 @@ const CATALOGO: Producto[] = [
       "/productos/masajeador-facial-en-v.webp",
       "/productos/galeria/masajeador-facial-en-v-1.webp",
       "/productos/galeria/masajeador-facial-en-v-3.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1672654/1763134168masajeador%20papada%20ay-1688%2011.jpg",
+      "/productos/dropi/1672654-a3984c586f.webp",
       "/productos/galeria/masajeador-facial-en-v-2.webp",
       "/productos/galeria/masajeador-facial-en-v-4.webp",
     ],
@@ -739,11 +739,11 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/rodillo-de-jade-facial.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1903612/17557073661.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1903612/17557073664.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1903612/17557073666.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1903612/17557073662.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1903612/17557073663.jpg",
+      "/productos/dropi/1903612-bec2b15677.webp",
+      "/productos/dropi/1903612-2d1c46712e.webp",
+      "/productos/dropi/1903612-5853adc4dc.webp",
+      "/productos/dropi/1903612-fccac5bada.webp",
+      "/productos/dropi/1903612-62680cc0c6.webp",
     ],
   },
   {
@@ -767,9 +767,9 @@ const CATALOGO: Producto[] = [
     imagenes: [
       "/productos/rodillo-de-hielo-facial.webp",
       "/productos/galeria/rodillo-de-hielo-facial-1.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1235157/ece2ddde-1812-4cbe-a9eb-f656d29fa72d.jpg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1235157/1766766716bola-cristal-hielo-frio-par-masajeador-tonifica-hd-354-facial.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1235157/1766766716images%20(13).jpg",
+      "/productos/dropi/1235157-ab089b271c.webp",
+      "/productos/dropi/1235157-4b776ca8e9.webp",
+      "/productos/dropi/1235157-d4ee1b07ba.webp",
     ],
   },
   {
@@ -819,9 +819,9 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/rodillo-facial-metalico-doble-punta.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2240928/02a05fc6-4a73-4728-96ff-29db334687e7.png",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2240928/a63f9789-9988-444f-8803-ddc9f8db9ca0.png",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2240928/3b0b6cec-7295-4a44-88c8-5fbc6adee785.png",
+      "/productos/dropi/2240928-a47ecea281.webp",
+      "/productos/dropi/2240928-44153ee1b9.webp",
+      "/productos/dropi/2240928-59f40d28e7.webp",
     ],
   },
   // Cafeteros: agregado el 2026-11-10.
@@ -871,9 +871,9 @@ const CATALOGO: Producto[] = [
     categoria: "Cafeteros",
     imagenes: [
       "/productos/filtros-chemex-x40.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/218298/170230072617023007265A6C8DA2-3F40-4E25-A739-48AAA89BEA6C.jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/218298/170230072617023007267BC8DB71-272D-434D-925C-87A5EFB63C5D.jpeg",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/218298/170230072617023007260492D578-2B9E-4090-A5C5-C153FA942C9C.jpeg",
+      "/productos/dropi/218298-757ef15e56.webp",
+      "/productos/dropi/218298-5da0589b83.webp",
+      "/productos/dropi/218298-0e29f00b00.webp",
     ],
   },
   {
@@ -921,8 +921,8 @@ const CATALOGO: Producto[] = [
     invima: "NSOC53042-26CO",
     imagenes: [
       "/productos/crema-facial-efecto-gel-trendy.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2158797/1779719603trendy-p%20(2).webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2158797/1779719603trendy-crema-facial-gel-2-600x600%20(1).webp",
+      "/productos/dropi/2158797-452eaced12.webp",
+      "/productos/dropi/2158797-b61375df1c.webp",
     ],
   },
   {
@@ -946,7 +946,7 @@ const CATALOGO: Producto[] = [
     // Sin registro INVIMA de este tipo en InvimÁgil (consulta del 2026-11-10).
     oculto: true,
     imagenes: [
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2158766/1779718231Bruma-Facial-Niacinamida-Trendy-1_jpg%20(1).webp",
+      "/productos/dropi/2158766-68b864d593.webp",
     ],
   },
   {
@@ -970,8 +970,8 @@ const CATALOGO: Producto[] = [
     invima: "NSOC53030-26CO",
     imagenes: [
       "/productos/aceite-desmaquillante-trendy.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1982810/1762029055157726-1200-auto.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1982810/1762029055158806-1200-auto.webp",
+      "/productos/dropi/1982810-0d4c8991e8.webp",
+      "/productos/dropi/1982810-54bd552774.webp",
     ],
   },
   {
@@ -995,8 +995,8 @@ const CATALOGO: Producto[] = [
     // Sin registro INVIMA de este tipo en InvimÁgil (consulta del 2026-11-10).
     oculto: true,
     imagenes: [
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013649/1764710473Espuma-Desmaquillante-Trendy-1.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013649/1764710473Espuma-Desmaquillante-Trendy_jpg.webp",
+      "/productos/dropi/2013649-b589d6b2af.webp",
+      "/productos/dropi/2013649-2b3aad8899.webp",
     ],
   },
   {
@@ -1020,7 +1020,7 @@ const CATALOGO: Producto[] = [
     // Sin registro INVIMA de este tipo en InvimÁgil (consulta del 2026-11-10).
     oculto: true,
     imagenes: [
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1981373/1761931935Capturadepantalla_20221209_123336_440x_fba1b131-7ea3-4850-86f0-57817a829142.webp",
+      "/productos/dropi/1981373-c50e96442e.webp",
     ],
   },
   {
@@ -1044,7 +1044,7 @@ const CATALOGO: Producto[] = [
     // Sin registro INVIMA de este tipo en InvimÁgil (consulta del 2026-11-10).
     oculto: true,
     imagenes: [
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1982420/1762019226COLECCION-SEPTIEMBRE-8-1-416x416.webp",
+      "/productos/dropi/1982420-0aeb926fd8.webp",
     ],
   },
   {
@@ -1067,7 +1067,7 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/primer-aqua-serum-trendy.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2144850/1778004501AQUASERUMGRANDE01_1024x1024_2x_c512d2da-1e02-48d1-9adc-281ec9a2ccbf%20(3).webp",
+      "/productos/dropi/2144850-1e63a02662.webp",
     ],
   },
   {
@@ -1091,8 +1091,8 @@ const CATALOGO: Producto[] = [
     // Sin registro INVIMA de este tipo en InvimÁgil (consulta del 2026-11-10).
     oculto: true,
     imagenes: [
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1982499/1762022640PolvosCompactosTrendyRefPCO5781_1024x1024_2x_0eeae817-d020-49d8-ba7f-4525b7090ce5.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1982499/1762022640PolvosCompactosTrendyRefPCO5782_1024x1024_2x_ce1ec09b-da1f-49af-b298-aec0efdcf1a5.webp",
+      "/productos/dropi/1982499-916ea790c0.webp",
+      "/productos/dropi/1982499-4c73703f86.webp",
     ],
   },
   {
@@ -1116,8 +1116,8 @@ const CATALOGO: Producto[] = [
     // Sin registro INVIMA de este tipo en InvimÁgil (consulta del 2026-11-10).
     oculto: true,
     imagenes: [
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1982126/1762011120ContornoEnBarraDobleConRuborTrendyCS041_1024x1024_2x_c5116f7a-9dd9-4a8d-a336-69e97f18a1b6.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1982126/1762011120ContornoEnBarraDobleConRuborTrendyCS042_1024x1024_2x_496e59e6-bf98-408e-b7fd-9ba48c61c8ad.webp",
+      "/productos/dropi/1982126-37de6560d2.webp",
+      "/productos/dropi/1982126-ab9382a879.webp",
     ],
   },
   {
@@ -1140,9 +1140,9 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/iluminador-lovely-glowy-trendy.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2158094/1779558297Iluminador-Lovely-Glowy-Trendy%20(2).webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2158094/1779558297Iluminador-trendy-lovely-glow-tn%20(2).webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2158094/1779558297Iluminador-trendy-lovely-glow-tn-1-1%20(2).webp",
+      "/productos/dropi/2158094-c93e17a5b0.webp",
+      "/productos/dropi/2158094-e4d6b7c009.webp",
+      "/productos/dropi/2158094-8451aee4b4.webp",
     ],
   },
   {
@@ -1166,8 +1166,8 @@ const CATALOGO: Producto[] = [
     // Sin registro INVIMA de este tipo en InvimÁgil (consulta del 2026-11-10).
     oculto: true,
     imagenes: [
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2157998/1779554116Bronzer-En-Polvo-Dash-Trendy%20(2).webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2157998/1779554116Bronzer-En-Polvo-Dash-Trendy-1_jpg%20(2).webp",
+      "/productos/dropi/2157998-3a1a8ba25d.webp",
+      "/productos/dropi/2157998-e999ca66f8.webp",
     ],
   },
   {
@@ -1190,8 +1190,8 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/paleta-de-sombras-dreams-pro-trendy.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013800/1764715973Paleta-de-Sombras-Dreams-Pro-Trendy.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013800/1764715972Paleta-de-Sombras-Dreams-Pro-Trendy-1.webp",
+      "/productos/dropi/2013800-0237a2edc2.webp",
+      "/productos/dropi/2013800-3393368bf4.webp",
     ],
   },
   {
@@ -1214,7 +1214,7 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/paleta-de-sombras-kitty-trendy.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1982313/1762016393w_1500_h_1500_fit_pad.webp",
+      "/productos/dropi/1982313-28cf881cbf.webp",
     ],
   },
   {
@@ -1237,8 +1237,8 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/delineador-en-gel-trendy.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1980364/1761859814Delineador-Trendy-en-gel-a-prueba-de-agua.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1980364/1761859814Delineador-Trendy-en-gel-a-prueba-de-agua-Cbr.webp",
+      "/productos/dropi/1980364-2c5ac45036.webp",
+      "/productos/dropi/1980364-79471d6321.webp",
     ],
   },
   {
@@ -1262,7 +1262,7 @@ const CATALOGO: Producto[] = [
     invima: "NSOC53307-26CO",
     imagenes: [
       "/productos/lapiz-para-cejas-microblading-trendy.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1986934/1762461322173327660978.jpeg",
+      "/productos/dropi/1986934-a4c9196d17.webp",
     ],
   },
   {
@@ -1285,9 +1285,9 @@ const CATALOGO: Producto[] = [
     categoria: "Skincare y belleza",
     imagenes: [
       "/productos/kit-pestanina-y-fortalecedor-trendy.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1980805/1761917010gold-eyes-1.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1980805/1761917010165971-1200-auto.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1980805/1761917010165972-1200-auto.webp",
+      "/productos/dropi/1980805-7dbbafb239.webp",
+      "/productos/dropi/1980805-af9a521b3a.webp",
+      "/productos/dropi/1980805-855caa4b48.webp",
     ],
   },
   // Gimnasio y Tecnología, agregados el 2026-11-12. Precios propuestos por Claude y aprobados por el dueño el 2026-11-12.
@@ -1312,7 +1312,7 @@ const CATALOGO: Producto[] = [
     categoria: "Gimnasio",
     imagenes: [
       "/productos/bandas-de-resistencia-para-entrenamiento.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/722193/17108662881708111845-NqNzNvxP5tZoGQ6GXp2.jpg",
+      "/productos/dropi/722193-78e22aea73.webp",
     ],
   },
   {
@@ -1333,7 +1333,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 par de guantes"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
-    imagenes: ["/productos/guantes-de-gimnasio-y-ciclismo.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2147100/17782487831000332393.jpg"],
+    imagenes: ["/productos/guantes-de-gimnasio-y-ciclismo.webp", "/productos/dropi/2147100-5fc3795ce8.webp"],
   },
   {
     // Dropi: $19.900
@@ -1355,7 +1355,7 @@ const CATALOGO: Producto[] = [
     categoria: "Gimnasio",
     imagenes: [
       "/productos/botella-shaker-con-compartimentos.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1331457/1728492380WhatsApp%20Image%202024-10-09%20at%205.53.19%20AM.jpeg",
+      "/productos/dropi/1331457-009da520de.webp",
     ],
   },
   {
@@ -1378,7 +1378,7 @@ const CATALOGO: Producto[] = [
     categoria: "Gimnasio",
     imagenes: [
       "/productos/bolso-magnetico-para-gimnasio.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2106331/1773357195D_NQ_NP_2X_649449-CBT83583808540_042025-F.webp",
+      "/productos/dropi/2106331-27ee861ede.webp",
     ],
   },
   {
@@ -1401,7 +1401,7 @@ const CATALOGO: Producto[] = [
     categoria: "Gimnasio",
     imagenes: [
       "/productos/barra-de-ejercicios-para-puerta.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/885497/1716567368D_NQ_NP_879907-MCO75631165627_042024-O%20(1).webp",
+      "/productos/dropi/885497-2f43e403a0.webp",
     ],
   },
   {
@@ -1424,7 +1424,7 @@ const CATALOGO: Producto[] = [
     categoria: "Tecnología",
     imagenes: [
       "/productos/cargador-magnetico-inalambrico.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2280195/593449c5-b1fa-45de-9346-b668ec3179d1.webp",
+      "/productos/dropi/2280195-f4c8e6ca69.webp",
     ],
   },
   {
@@ -1468,7 +1468,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 smartwatch C60 Ultra 3"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/smartwatch-c60-ultra-3.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2001624/1763748452Reloj%20c60.jpg"],
+    imagenes: ["/productos/smartwatch-c60-ultra-3.webp", "/productos/dropi/2001624-2765cfb136.webp"],
   },
   // Audífonos (sección Tecnología desde el 2026-12-18), agregados el 2026-11-12. Genéricos o de marca propia del fabricante (sin imitaciones de
   // otras marcas), sin variantes. Precios propuestos por Claude y aprobados por el dueño el 2026-11-12.
@@ -1492,7 +1492,7 @@ const CATALOGO: Producto[] = [
     categoria: "Tecnología",
     imagenes: [
       "/productos/audifonos-inalambricos-xo-ev53.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2133590/1776720671D_NQ_NP_922381-MLA96849305027_102025-O.webp",
+      "/productos/dropi/2133590-44be789c9f.webp",
     ],
   },
   {
@@ -1515,7 +1515,7 @@ const CATALOGO: Producto[] = [
     categoria: "Tecnología",
     imagenes: [
       "/productos/audifonos-bluetooth-f9.webp",
-      "https://d39ru7awumhhs2.cloudfront.net/colombia/products/547979/1701911430D_NQ_NP_2X_627944-MCO70960782879_082023-F.JPG",
+      "/productos/dropi/547979-87ca16a482.webp",
     ],
   },
   {
@@ -1559,7 +1559,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 audífonos de cable BT860", "Almohadillas de repuesto"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/audifonos-de-cable-manos-libres-bt860.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2164905/17803487005138888920849386599.jpg"],
+    imagenes: ["/productos/audifonos-de-cable-manos-libres-bt860.webp", "/productos/dropi/2164905-3402395038.webp"],
   },
   // Secciones Casa, Niños y Mascotas, agregadas el 2026-12-18. Costo en Dropi en el comentario de cada uno.
   {
@@ -1579,7 +1579,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 aspiradora de mano"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/aspiradora-inteligente-para-hogar-2-en-1.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2176554/1781371002WhatsApp%20Image%202026-06-12%20at%204.05.35%20PM%20(6).jpeg"],
+    imagenes: ["/productos/aspiradora-inteligente-para-hogar-2-en-1.webp", "/productos/dropi/2176554-5d02a062f1.webp"],
   },
   {
     // Dropi: $14.000
@@ -1598,7 +1598,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 mini aspiradora portátil"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/mini-aspiradora-portatil-hogar-y-carro.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1775075/1745872145IMG_0075.jpg"],
+    imagenes: ["/productos/mini-aspiradora-portatil-hogar-y-carro.webp", "/productos/dropi/1775075-d6a08351d3.webp"],
   },
   {
     // Dropi: $27.000
@@ -1617,7 +1617,7 @@ const CATALOGO: Producto[] = [
     incluye: ["Estante decorativo x3, según el proveedor"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/estante-organizador-decorativo-tres-unidades.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/875697/1716317707w=360,h=360,f=webp,fit=contain,q=85%20(4).jpeg"],
+    imagenes: ["/productos/estante-organizador-decorativo-tres-unidades.webp", "/productos/dropi/875697-e3386936cd.webp"],
   },
   {
     // Dropi: $19.000
@@ -1655,7 +1655,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cámara de seguridad"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/camara-de-seguridad-para-el-hogar.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/239068/17019758171701975817WhatsApp%20Image%202023-04-19%20at%204.54.21%20PM.jpeg"],
+    imagenes: ["/productos/camara-de-seguridad-para-el-hogar.webp", "/productos/dropi/239068-570295e2f2.webp"],
   },
   {
     // Dropi: $43.900
@@ -1674,7 +1674,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cinta de luz neón flex de 5 metros"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/cinta-luz-neon-flex-cinco-metros.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1833115/1748378157Copia%20de%2023%20de%20mayo%20(1).jpg"],
+    imagenes: ["/productos/cinta-luz-neon-flex-cinco-metros.webp", "/productos/dropi/1833115-d92a738a48.webp"],
   },
   {
     // Dropi: $54.999
@@ -1712,7 +1712,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 dispensador con organizador"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/dispensador-de-jabon-organizador-tres-en-uno.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2194730/1783388983dispensador-de-jabon-para-platos-3-en-1.webp"],
+    imagenes: ["/productos/dispensador-de-jabon-organizador-tres-en-uno.webp", "/productos/dropi/2194730-562c1960cd.webp"],
   },
   {
     // Dropi: $19.000
@@ -1750,7 +1750,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 organizador de zapatos"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/organizador-de-zapatos-diez-niveles.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1763206/1745428030Captura%20de%20pantalla%202025-04-21%20141435.png"],
+    imagenes: ["/productos/organizador-de-zapatos-diez-niveles.webp", "/productos/dropi/1763206-02255359b5.webp"],
   },
   {
     // Dropi: $17.000
@@ -1769,7 +1769,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 soporte organizador con ventosas"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/gancho-soporte-organizador-con-ventosas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1917200/1757017524D_NQ_NP_634401-CBT91004978672_092025-O.webp"],
+    imagenes: ["/productos/gancho-soporte-organizador-con-ventosas.webp", "/productos/dropi/1917200-8c81c6cd85.webp"],
   },
   {
     // Dropi: $16.900
@@ -1807,7 +1807,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 tendedero organizador de ropa"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/tendedero-organizador-de-ropa.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2383756/img_6b1da3c0951916.36038816_0.png"],
+    imagenes: ["/productos/tendedero-organizador-de-ropa.webp", "/productos/dropi/2383756-cce3de92b3.webp"],
   },
   {
     // Dropi: $50.000
@@ -1845,7 +1845,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 lámpara LED de pared"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/lampara-led-de-pared-recargable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1899271/175512094851UU2tuSTlL._AC_SL1280_.jpg"],
+    imagenes: ["/productos/lampara-led-de-pared-recargable.webp", "/productos/dropi/1899271-2505192abf.webp"],
   },
   {
     // Dropi: $16.000
@@ -1883,7 +1883,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 lámpara con panel solar"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/lampara-solar-con-panel-exterior.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/150931/17023090801702309080D_NQ_NP_807674-MCO51910934118_102022-O.jpeg"],
+    imagenes: ["/productos/lampara-solar-con-panel-exterior.webp", "/productos/dropi/150931-2c46e20269.webp"],
   },
   {
     // Dropi: $61.200
@@ -1921,7 +1921,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 humidificador con reloj"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/humidificador-lampara-antigravedad-con-reloj.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1777594/1746051434humidificador%20agua%20flotante.PNG"],
+    imagenes: ["/productos/humidificador-lampara-antigravedad-con-reloj.webp", "/productos/dropi/1777594-73c6068212.webp"],
   },
   {
     // Dropi: $22.500
@@ -1940,7 +1940,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 lámpara LED de 60 cm"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/lampara-led-sesenta-cm-recargable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2161820/afbbde83-a4c2-41fe-8b06-e77efdf74604.png"],
+    imagenes: ["/productos/lampara-led-sesenta-cm-recargable.webp", "/productos/dropi/2161820-552ae0b95d.webp"],
   },
   {
     // Dropi: $39.920
@@ -1959,7 +1959,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 guitarra de juguete"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/guitarra-de-juguete-infantil.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/474983/169879424320230511_141716.jpg"],
+    imagenes: ["/productos/guitarra-de-juguete-infantil.webp", "/productos/dropi/474983-bf6ec3d307.webp"],
   },
   {
     // Dropi: $10.000
@@ -1997,7 +1997,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 pato musical de juguete"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/pato-bailarin-musical-con-luces.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365512/f7ad99f1-d6b9-43b7-9e38-744b7141892e.jpg"],
+    imagenes: ["/productos/pato-bailarin-musical-con-luces.webp", "/productos/dropi/2365512-a51346566b.webp"],
   },
   {
     // Dropi: $31.900
@@ -2035,7 +2035,7 @@ const CATALOGO: Producto[] = [
     incluye: ["2 walkie talkies de juguete"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/walkie-talkies-de-juguete-infantiles.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/429675/169663356220231005_175227.jpg"],
+    imagenes: ["/productos/walkie-talkies-de-juguete-infantiles.webp", "/productos/dropi/429675-05f782dd7f.webp"],
   },
   {
     // Dropi: $47.900
@@ -2054,7 +2054,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 set de hockey de juguete"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/set-hockey-infantil-con-disco.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1811704/1746536220WhatsApp%20Image%202025-04-25%20at%207.04.10%20PM(1).jpg"],
+    imagenes: ["/productos/set-hockey-infantil-con-disco.webp", "/productos/dropi/1811704-6512101e8a.webp"],
   },
   {
     // Dropi: $33.500
@@ -2092,7 +2092,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 set de cubos apilables"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/cubos-apilables-de-madera-didacticos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2150482/1778704320D_NQ_NP_2X_770938-MLA110696626436_052026-F.webp"],
+    imagenes: ["/productos/cubos-apilables-de-madera-didacticos.webp", "/productos/dropi/2150482-80bc8e0dcf.webp"],
   },
   {
     // Dropi: $75.900
@@ -2111,7 +2111,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 dinosaurio con huevo"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/dinosaurio-con-huevo-interactivo.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1102215/1724334254H6e4a42fb2cfa44229434ce1633bb464cR.jpg_720x720q50_1_11zon%20-%20copia.jpg"],
+    imagenes: ["/productos/dinosaurio-con-huevo-interactivo.webp", "/productos/dropi/1102215-e613b566f8.webp"],
   },
   {
     // Dropi: $27.120
@@ -2130,7 +2130,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 set de avión y carros"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/set-avion-y-carro-de-bomberos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/415629/1695858682IMG_7865g.jpg"],
+    imagenes: ["/productos/set-avion-y-carro-de-bomberos.webp", "/productos/dropi/415629-4ff4932131.webp"],
   },
   {
     // Dropi: $23.900
@@ -2149,7 +2149,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 kit de maquillaje de juguete"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/kit-de-maquillaje-infantil-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1778141/1746120349Sin%20t%C3%ADtulo-16.jpg"],
+    imagenes: ["/productos/kit-de-maquillaje-infantil-de-juguete.webp", "/productos/dropi/1778141-1309e41849.webp"],
   },
   {
     // Dropi: $38.000
@@ -2168,7 +2168,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 hada voladora de juguete"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/hada-voladora-con-luces-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/497152/1699901150hada%20(3).jpg"],
+    imagenes: ["/productos/hada-voladora-con-luces-de-juguete.webp", "/productos/dropi/497152-734cae8748.webp"],
   },
   {
     // Dropi: $47.900
@@ -2187,7 +2187,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 carro monster de juguete"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/carro-monster-racing-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1945533/17592753524.jpg"],
+    imagenes: ["/productos/carro-monster-racing-de-juguete.webp", "/productos/dropi/1945533-49dbd1d0a5.webp"],
   },
   {
     // Dropi: $19.900
@@ -2206,7 +2206,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 burbujero de juguete"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/burbujero-camara-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1982253/176201478232.jpg"],
+    imagenes: ["/productos/burbujero-camara-de-juguete.webp", "/productos/dropi/1982253-d9e6bb7905.webp"],
   },
   {
     // Dropi: $12.900
@@ -2225,7 +2225,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 teléfono de juguete"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/telefono-celular-musical-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1933019/175845827020250917_104731.jpg"],
+    imagenes: ["/productos/telefono-celular-musical-de-juguete.webp", "/productos/dropi/1933019-8aa387f65c.webp"],
   },
   {
     // Dropi: $40.000
@@ -2244,7 +2244,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 juego sensorial electrónico"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/juego-sensorial-electronico-interactivo.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/468320/1698500245WhatsApp%20Image%202023-10-27%20at%204.02.50%20PM.jpeg"],
+    imagenes: ["/productos/juego-sensorial-electronico-interactivo.webp", "/productos/dropi/468320-cfdcfb535d.webp"],
   },
   {
     // Dropi: $15.920
@@ -2263,7 +2263,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 carro de policía de juguete"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/carro-de-policia-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/419025/1696033458carro%20police%20rojo%202.jpg"],
+    imagenes: ["/productos/carro-de-policia-de-juguete.webp", "/productos/dropi/419025-a13ebbd058.webp"],
   },
   {
     // Dropi: $17.900
@@ -2282,7 +2282,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 dinosaurio inflable"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/dinosaurio-inflable-de-juguete-infantil.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/539592/1701485100S9e818f897abc472bb13e0da2ab8b5775H%20-%20copia.jpg"],
+    imagenes: ["/productos/dinosaurio-inflable-de-juguete-infantil.webp", "/productos/dropi/539592-7b93e6d638.webp"],
   },
   {
     // Dropi: $60.000
@@ -2320,7 +2320,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 caja registradora de juguete"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/caja-registradora-infantil-de-juguete.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2355374/fac92192-926d-45b9-a4ef-d7712d1b9b89.png"],
+    imagenes: ["/productos/caja-registradora-infantil-de-juguete.webp", "/productos/dropi/2355374-37de3a867f.webp"],
   },
   {
     // Dropi: $26.000
@@ -2339,7 +2339,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 set de tijeras para mascotas"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/set-tijeras-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2165025/1780352535descarga%20(58).jpg"],
+    imagenes: ["/productos/set-tijeras-para-mascotas.webp", "/productos/dropi/2165025-dd986dcaad.webp"],
   },
   {
     // Dropi: $21.000
@@ -2358,7 +2358,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 pala recogedora"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/pala-recogedora-de-desechos-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1904405/1774618572D_NQ_NP_2X_884042-MCO97468452723_112025-F.webp"],
+    imagenes: ["/productos/pala-recogedora-de-desechos-mascotas.webp", "/productos/dropi/1904405-ebd5fcf3a8.webp"],
   },
   {
     // Dropi: $7.990
@@ -2377,7 +2377,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cepillo de vapor"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/cepillo-de-vapor-quita-pelos-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1545665/1770400698CEPILLO%20VAPOR.webp"],
+    imagenes: ["/productos/cepillo-de-vapor-quita-pelos-para-mascotas.webp", "/productos/dropi/1545665-8360074fd5.webp"],
   },
   {
     // Dropi: $50.000
@@ -2396,7 +2396,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cortaúñas eléctrico con lima"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/cortaunas-electrico-con-lima-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/989965/1721319130Dise%C3%B1o%20sin%20t%C3%ADtulo%20-%202024-07-09T143727.553.png"],
+    imagenes: ["/productos/cortaunas-electrico-con-lima-para-mascotas.webp", "/productos/dropi/989965-303eafbbc8.webp"],
   },
   {
     // Dropi: $43.000
@@ -2434,7 +2434,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cepillo para mascotas"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/cepillo-removedor-de-pelo-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/417754/1695939661PET%20BRUSH%200.3.jpeg"],
+    imagenes: ["/productos/cepillo-removedor-de-pelo-para-mascotas.webp", "/productos/dropi/417754-37ecccc862.webp"],
   },
   {
     // Dropi: $12.000
@@ -2491,7 +2491,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 dispensador de agua"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/dispensador-de-agua-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1863009/1757015157DISPENSADOR.jpg"],
+    imagenes: ["/productos/dispensador-de-agua-para-mascotas.webp", "/productos/dropi/1863009-d46e5b14b0.webp"],
   },
   {
     // Dropi: $6.000
@@ -2510,7 +2510,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 pelota con cuerda"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/juguete-de-entretenimiento-para-mascota.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2220837/4dd24cef-768e-40b6-a259-5cbe2ff0f01c.webp"],
+    imagenes: ["/productos/juguete-de-entretenimiento-para-mascota.webp", "/productos/dropi/2220837-db8d625602.webp"],
   },
   {
     // Dropi: $21.000
@@ -2529,7 +2529,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 pájaro interactivo"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/pajaro-interactivo-con-sonido-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1895864/1754694186main-image-1.webp"],
+    imagenes: ["/productos/pajaro-interactivo-con-sonido-mascotas.webp", "/productos/dropi/1895864-cf24884973.webp"],
   },
   {
     // Dropi: $88.000
@@ -2548,7 +2548,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 maleta para mascotas"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/maleta-transportadora-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/597078/17053391891003-2.jpg"],
+    imagenes: ["/productos/maleta-transportadora-para-mascotas.webp", "/productos/dropi/597078-05053620a9.webp"],
   },
   {
     // Dropi: $28.800
@@ -2567,7 +2567,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 secador para mascotas"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/secador-portatil-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2190816/17830114531.jpeg"],
+    imagenes: ["/productos/secador-portatil-para-mascotas.webp", "/productos/dropi/2190816-cad671274a.webp"],
   },
   {
     // Dropi: $12.900
@@ -2586,7 +2586,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 gorra para mascotas"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/gorra-con-visera-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/446767/17080276214190043b-be97-4d11-bcc5-ad7241d54058.jpg"],
+    imagenes: ["/productos/gorra-con-visera-para-mascotas.webp", "/productos/dropi/446767-5e7e787331.webp"],
   },
   {
     // Dropi: $37.900
@@ -2605,7 +2605,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cama para gatos"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/cama-de-algodon-tejida-para-gatos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1524455/1732474271431374428_1355437465854665_7507131700959779653_n%20(1).jpg"],
+    imagenes: ["/productos/cama-de-algodon-tejida-para-gatos.webp", "/productos/dropi/1524455-8ac7cb1973.webp"],
   },
   {
     // Dropi: $38.600
@@ -2624,7 +2624,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cama para mascotas"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/cama-antiestres-sesenta-cm-rosa.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2316599/5d3f7d94-2858-4e9f-8431-d48e3e9c8c40.JPG"],
+    imagenes: ["/productos/cama-antiestres-sesenta-cm-rosa.webp", "/productos/dropi/2316599-c7f7c09419.webp"],
   },
   {
     // Dropi: $18.000
@@ -2643,7 +2643,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 plato comedero"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/plato-comedero-antiansiedad-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/473437/1698768929169826500718a89d5c0e4-_variedades_tv_calle_14-4juxda726hl-o8cx318o85.jpg"],
+    imagenes: ["/productos/plato-comedero-antiansiedad-mascotas.webp", "/productos/dropi/473437-5ca14c2502.webp"],
   },
   {
     // Dropi: $43.000
@@ -2662,7 +2662,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 fuente de agua"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/fuente-de-agua-para-gatos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2351984/d184e27e-3c56-46a2-b5d5-495efe04bc5e.webp"],
+    imagenes: ["/productos/fuente-de-agua-para-gatos.webp", "/productos/dropi/2351984-ee8a1d34bb.webp"],
   },
   {
     // Dropi: $40.000
@@ -2681,7 +2681,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 juguete comedero"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/rompecabezas-comedero-para-perros-y-gatos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/262545/17018988201701898820WhatsApp%20Image%202023-05-16%20at%205.21.41%20PM%20(1).jpeg"],
+    imagenes: ["/productos/rompecabezas-comedero-para-perros-y-gatos.webp", "/productos/dropi/262545-eb7d3a865f.webp"],
   },
   {
     // Dropi: $25.000
@@ -2721,7 +2721,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 prensa para hamburguesas"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/prensa-para-hamburguesas-en-aluminio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/170239/1702305634170230563410000963_10354178_1161952.png"],
+    imagenes: ["/productos/prensa-para-hamburguesas-en-aluminio.webp", "/productos/dropi/170239-2c6965ab0a.webp"],
   },
   {
     // Dropi: $51.000
@@ -2741,7 +2741,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 canasta de 2 niveles"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/canasta-de-frutas-de-2-niveles.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1163675/1725486912D_NQ_NP_983527-MLU74052804366_012024-O.webp"],
+    imagenes: ["/productos/canasta-de-frutas-de-2-niveles.webp", "/productos/dropi/1163675-8102335eec.webp"],
   },
   {
     // Dropi: $27.500
@@ -2761,7 +2761,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 centrifugador con escurridor y tapa"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/centrifugador-de-verduras-con-manivela.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1577881/1735062902centrifugador%20de%20verduras%2018.jpg"],
+    imagenes: ["/productos/centrifugador-de-verduras-con-manivela.webp", "/productos/dropi/1577881-395c3f1ce5.webp"],
   },
   {
     // Dropi: $39.900
@@ -2781,7 +2781,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 picador con recipiente y accesorios (22 piezas en total)"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/picador-y-rallador-multifuncional-de-22-piezas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1624928/1736875363rayador%20pica%20todo%2022%20piezas.jpg"],
+    imagenes: ["/productos/picador-y-rallador-multifuncional-de-22-piezas.webp", "/productos/dropi/1624928-eae590e067.webp"],
   },
   {
     // Dropi: $35.000
@@ -2801,7 +2801,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 sartén de 3 secciones"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/sarten-antiadherente-3-en-1.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1719105/1741970508WhatsApp%20Image%202025-03-08%20at%203.29.33%20PM.jpeg"],
+    imagenes: ["/productos/sarten-antiadherente-3-en-1.webp", "/productos/dropi/1719105-171701386d.webp"],
   },
   {
     // Dropi: $13.000
@@ -2841,7 +2841,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 organizador de huevos"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/organizador-de-huevos-para-nevera-de-2-niveles.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1737664/fdac7397-6da2-40f6-9908-141556bdaa77.webp"],
+    imagenes: ["/productos/organizador-de-huevos-para-nevera-de-2-niveles.webp", "/productos/dropi/1737664-e746d42792.webp"],
   },
   {
     // Dropi: $16.000
@@ -2861,7 +2861,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 organizador giratorio"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/organizador-giratorio-de-cocina-de-3-niveles.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1831681/176590594126.jpg"],
+    imagenes: ["/productos/organizador-giratorio-de-cocina-de-3-niveles.webp", "/productos/dropi/1831681-b5fce3b8b1.webp"],
   },
   {
     // Dropi: $71.999
@@ -2881,7 +2881,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 exprimidor de naranja con colador"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/exprimidor-de-naranja-manual-en-acero-inoxidable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1912532/1756669641554f96c7-cc0e-41e1-80f3-435895777aea.jpeg"],
+    imagenes: ["/productos/exprimidor-de-naranja-manual-en-acero-inoxidable.webp", "/productos/dropi/1912532-c144caee56.webp"],
   },
   {
     // Dropi: $34.000
@@ -2929,7 +2929,7 @@ const CATALOGO: Producto[] = [
         { id: "morado", nombre: "Morado" },
       ],
     },
-    imagenes: ["/productos/set-de-cuchillos-efecto-marmol-con-tabla-de-7-piezas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2039871/1768660505set-de-cuchillos-utensilios-cubiertos-tablas-cortar-cocina.webp"],
+    imagenes: ["/productos/set-de-cuchillos-efecto-marmol-con-tabla-de-7-piezas.webp", "/productos/dropi/2039871-532cdcccc7.webp"],
   },
   {
     // Dropi: $30.000
@@ -2949,7 +2949,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 grifo de cocina de doble llave con cuello flexible"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/grifo-flexible-de-cocina-con-doble-llave.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2090939/1771685144grifo.jpg"],
+    imagenes: ["/productos/grifo-flexible-de-cocina-con-doble-llave.webp", "/productos/dropi/2090939-4c6d438724.webp"],
   },
   {
     // Dropi: $46.000
@@ -2989,7 +2989,7 @@ const CATALOGO: Producto[] = [
     incluye: ["2 botellas dispensadoras", "2 frascos para especias", "1 base"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/set-de-aceiteros-y-especieros-en-vidrio-x4.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2104638/1773206745descarga%20(4).jpg"],
+    imagenes: ["/productos/set-de-aceiteros-y-especieros-en-vidrio-x4.webp", "/productos/dropi/2104638-4b871a14e0.webp"],
   },
   {
     // Dropi: $23.000
@@ -3009,7 +3009,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 exprimidor manual"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/exprimidor-manual-de-frutas-en-aluminio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2167737/17805037211765077806WhatsApp%20Image%202025-12-06%20at%209.03.49%20PM.jpeg"],
+    imagenes: ["/productos/exprimidor-manual-de-frutas-en-aluminio.webp", "/productos/dropi/2167737-b1fea6a27b.webp"],
   },
   {
     // Dropi: $112.000
@@ -3029,7 +3029,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 platero de 85 cm con accesorios e instrucciones"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/platero-organizador-sobre-lavaplatos-de-85-cm.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2199387/1783716839D_NQ_NP_2X_661740-MLA110118785381_042026-F.webp"],
+    imagenes: ["/productos/platero-organizador-sobre-lavaplatos-de-85-cm.webp", "/productos/dropi/2199387-bb9435a567.webp"],
   },
   {
     // Dropi: $12.000
@@ -3049,7 +3049,7 @@ const CATALOGO: Producto[] = [
     incluye: ["4 cuchillos", "1 tijera", "1 pelador"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/set-de-cuchillos-de-colores-de-6-piezas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2219677/img_6a7000e7db1101.05865659_0.png"],
+    imagenes: ["/productos/set-de-cuchillos-de-colores-de-6-piezas.webp", "/productos/dropi/2219677-0198b0ebeb.webp"],
   },
   {
     // Dropi: $19.400
@@ -3089,7 +3089,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 base giratoria", "18 frascos de vidrio"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/especiero-giratorio-con-18-frascos-de-vidrio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2355854/5c2939e7-20f8-4be6-8293-5050d2a90224.jpeg"],
+    imagenes: ["/productos/especiero-giratorio-con-18-frascos-de-vidrio.webp", "/productos/dropi/2355854-251d058494.webp"],
   },
   {
     // Dropi: $17.000
@@ -3129,7 +3129,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 mini licuadora", "2 vasos de 300 ml", "1 cable de carga"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/mini-licuadora-portatil-recargable-de-300-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2266097/06ffb5a4-638d-4572-bbcd-cacc2bc66f1a.jpeg"],
+    imagenes: ["/productos/mini-licuadora-portatil-recargable-de-300-ml.webp", "/productos/dropi/2266097-372b82ac4c.webp"],
   },
   {
     // Dropi: $32.000
@@ -3149,7 +3149,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 sartén de hierro fundido de 20 cm"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/sarten-de-hierro-fundido-de-20-cm.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2267032/022ece16-335d-4f5d-818c-b802d17a1976.png"],
+    imagenes: ["/productos/sarten-de-hierro-fundido-de-20-cm.webp", "/productos/dropi/2267032-dc3b667b3c.webp"],
   },
   {
     // Dropi: $37.000
@@ -3169,7 +3169,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 exprimidor eléctrico recargable"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/exprimidor-electrico-portatil-recargable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2353062/a22b3116-e1b6-4a46-8800-e27e07f7cc92.jpeg"],
+    imagenes: ["/productos/exprimidor-electrico-portatil-recargable.webp", "/productos/dropi/2353062-f742e0771c.webp"],
   },
   {
     // Dropi: $135.520
@@ -3209,7 +3209,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 licuadora de inmersión", "1 picador con recipiente", "1 batidor", "1 vaso medidor"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/licuadora-de-inmersion-sokany-4-en-1-de-500-w.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2085618/1771272363WK-1710-4.jpg"],
+    imagenes: ["/productos/licuadora-de-inmersion-sokany-4-en-1-de-500-w.webp", "/productos/dropi/2085618-466dc8ab7c.webp"],
   },
   {
     // Dropi: $22.900
@@ -3229,7 +3229,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 batidor recargable", "2 cabezales", "1 cable USB"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cocina",
-    imagenes: ["/productos/batidor-recargable-usb-con-2-cabezales.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/553004/1702286667IMG_9561.jpeg"],
+    imagenes: ["/productos/batidor-recargable-usb-con-2-cabezales.webp", "/productos/dropi/553004-b4976fd97b.webp"],
   },
   {
     // Dropi: $28.800
@@ -3249,7 +3249,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 hervidor plegable", "1 cable de corriente"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/hervidor-electrico-plegable-de-silicona.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1955917/1779482194TET.jpg"],
+    imagenes: ["/productos/hervidor-electrico-plegable-de-silicona.webp", "/productos/dropi/1955917-584cf814ad.webp"],
   },
   {
     // Dropi: $18.600
@@ -3269,7 +3269,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 mug térmico con tapa"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/mug-termico-coffee-de-doble-pared.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/261046/17018990421701899042mug-coffee%20(8).jpg"],
+    imagenes: ["/productos/mug-termico-coffee-de-doble-pared.webp", "/productos/dropi/261046-e5cd4b07d3.webp"],
   },
   {
     // Dropi: $24.000
@@ -3289,7 +3289,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 molino eléctrico"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/molino-electrico-de-cafe-y-granos-de-200-w.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2051829/1769451119CAF90_10%20(1).jpg"],
+    imagenes: ["/productos/molino-electrico-de-cafe-y-granos-de-200-w.webp", "/productos/dropi/2051829-e017ede015.webp"],
   },
   {
     // Dropi: $21.000
@@ -3309,7 +3309,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 prensa francesa de 350 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/prensa-francesa-de-vidrio-de-350-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1679905/17762903311752444231images%20(5).jpeg"],
+    imagenes: ["/productos/prensa-francesa-de-vidrio-de-350-ml.webp", "/productos/dropi/1679905-60320abffb.webp"],
   },
   {
     // Dropi: $40.900
@@ -3329,7 +3329,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cafetera italiana de 6 tazas"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/cafetera-italiana-de-acero-para-6-tazas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1749981/1744222220cafetera%20manual%20espreso%209%20tazas.jpg"],
+    imagenes: ["/productos/cafetera-italiana-de-acero-para-6-tazas.webp", "/productos/dropi/1749981-533fd4fb83.webp"],
   },
   {
     // Dropi: $16.800
@@ -3349,7 +3349,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 prensa francesa de 600 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/prensa-francesa-premium-de-600-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1752725/17495871861744473068es%20una%20herramienta%20utilizada%20para%20cerrar%20y%20asegurar%20bolsas%20de%20pl%C3%A1stico,%20papel%20u%20otros%20materiales.%20Se%20utiliza%20com%C3%BAnmente%20en%20hogares,%20comercios%20y%20en%20la%20industria%20para%20preservar%20alimentos,%20productos%20%20(45).png"],
+    imagenes: ["/productos/prensa-francesa-premium-de-600-ml.webp", "/productos/dropi/1752725-b21ed0d3cb.webp"],
   },
   {
     // Dropi: $35.900
@@ -3417,7 +3417,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 mug mezclador", "1 cable de carga"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/mug-mezclador-electrico-de-vidrio-de-400-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2096234/1772217493WhatsApp%20Image%202026-02-27%20at%201.20.02%20PM.jpeg"],
+    imagenes: ["/productos/mug-mezclador-electrico-de-vidrio-de-400-ml.webp", "/productos/dropi/2096234-b1e1f4081c.webp"],
   },
   {
     // Dropi: $24.000
@@ -3437,7 +3437,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 molino de café manual"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/molino-de-cafe-manual-con-molienda-ajustable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2147438/1778269054Captura%20de%20pantalla%202026-04-30%20154127.png"],
+    imagenes: ["/productos/molino-de-cafe-manual-con-molienda-ajustable.webp", "/productos/dropi/2147438-abaffd2e7a.webp"],
   },
   {
     // Dropi: $19.000
@@ -3457,7 +3457,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 termo de 500 ml", "3 tazas"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/termo-de-500-ml-con-3-tazas-en-caja-de-regalo.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2150292/1778693610D_NQ_NP_653833-MLA94037795826_102025-F.jpg"],
+    imagenes: ["/productos/termo-de-500-ml-con-3-tazas-en-caja-de-regalo.webp", "/productos/dropi/2150292-86cfd93a54.webp"],
   },
   {
     // Dropi: $21.000
@@ -3477,7 +3477,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 espumador de leche", "1 base"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/espumador-de-leche-electrico-con-base.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2153706/177915368619915fd43fe-electrohogarcyc-nli999n43n-uy9995asixb.jpeg"],
+    imagenes: ["/productos/espumador-de-leche-electrico-con-base.webp", "/productos/dropi/2153706-8be90f9e3c.webp"],
   },
   {
     // Dropi: $120.000
@@ -3497,7 +3497,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cafetera eléctrica", "1 jarra de vidrio", "1 filtro lavable"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/cafetera-electrica-onoff-de-12-tazas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2157308/1779476552onnn.PNG"],
+    imagenes: ["/productos/cafetera-electrica-onoff-de-12-tazas.webp", "/productos/dropi/2157308-d94d42e926.webp"],
   },
   {
     // Dropi: $10.000
@@ -3517,7 +3517,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 soporte con ganchos"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/soporte-de-6-ganchos-para-colgar-tazas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2161850/1779983192WhatsApp%20Image%202026-05-27%20at%206.09.33%20PM%20(1).jpeg"],
+    imagenes: ["/productos/soporte-de-6-ganchos-para-colgar-tazas.webp", "/productos/dropi/2161850-590fc832d3.webp"],
   },
   {
     // Dropi: $24.900
@@ -3537,7 +3537,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 molinillo manual con frasco"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/molinillo-de-cafe-manual-con-frasco-de-vidrio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2245260/5990db8f-e3b7-4877-9650-91e1d1509005.jpg"],
+    imagenes: ["/productos/molinillo-de-cafe-manual-con-frasco-de-vidrio.webp", "/productos/dropi/2245260-9d9200a9a9.webp"],
   },
   {
     // Dropi: $49.900
@@ -3557,7 +3557,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 jarra de vidrio", "1 cono con soporte", "1 filtro"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/cafetera-de-goteo-manual-con-jarra-de-vidrio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2252953/36e3cad8-fbfe-4168-bb68-91943c77006a.webp"],
+    imagenes: ["/productos/cafetera-de-goteo-manual-con-jarra-de-vidrio.webp", "/productos/dropi/2252953-7eecf5313b.webp"],
   },
   {
     // Dropi: $13.000
@@ -3577,7 +3577,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 batidor espumador", "2 cabezales", "1 cable USB"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/batidor-espumador-recargable-con-2-cabezales.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2286260/540748cb-5a23-4c0b-8eec-09e170f9341e.jpeg"],
+    imagenes: ["/productos/batidor-espumador-recargable-con-2-cabezales.webp", "/productos/dropi/2286260-a68c510bbd.webp"],
   },
   {
     // Dropi: $95.000
@@ -3597,7 +3597,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cafetera hervidora 2 en 1"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/cafetera-hervidora-home-elements-2-en-1-de-1-8-l.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2305447/a6d9fe21-a704-4eb9-8670-6f378f59cbe6.webp"],
+    imagenes: ["/productos/cafetera-hervidora-home-elements-2-en-1-de-1-8-l.webp", "/productos/dropi/2305447-2888885f0e.webp"],
   },
   {
     // Dropi: $32.900
@@ -3617,7 +3617,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 molinillo manual portátil"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/molinillo-de-cafe-portatil-con-manija-de-madera.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2309315/6a51444f-a612-4bf4-be99-f189af479b8f.png"],
+    imagenes: ["/productos/molinillo-de-cafe-portatil-con-manija-de-madera.webp", "/productos/dropi/2309315-c11d366a9e.webp"],
   },
   {
     // Dropi: $41.000
@@ -3823,7 +3823,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 hamaca con correas", "Anclajes para puerta"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
-    imagenes: ["/productos/hamaca-para-yoga-aereo-con-anclaje-de-puerta.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2133354/1776709987descarga%20-%202026-04-20T133038.772.jpg"],
+    imagenes: ["/productos/hamaca-para-yoga-aereo-con-anclaje-de-puerta.webp", "/productos/dropi/2133354-c4f2cc3257.webp"],
   },
   {
     // Dropi: $12.900
@@ -3863,7 +3863,7 @@ const CATALOGO: Producto[] = [
     incluye: ["2 barras cortas", "12 discos", "4 seguros", "1 extensor de barra"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
-    imagenes: ["/productos/set-de-mancuernas-ajustables-de-20-kg.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2195405/1783524185WhatsApp%20Image%202026-07-08%20at%2010.21.15%20AM.jpeg"],
+    imagenes: ["/productos/set-de-mancuernas-ajustables-de-20-kg.webp", "/productos/dropi/2195405-4244b0da4f.webp"],
   },
   {
     // Dropi: $35.000
@@ -3883,7 +3883,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 rueda abdominal con mangos"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
-    imagenes: ["/productos/rueda-abdominal-doble-con-mangos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2217742/52551cca-1dc6-4a44-a599-86e220ffd7b1.jpeg"],
+    imagenes: ["/productos/rueda-abdominal-doble-con-mangos.webp", "/productos/dropi/2217742-0712131954.webp"],
   },
   {
     // Dropi: $28.900
@@ -3903,7 +3903,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 barra ajustable", "1 kit de montaje"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
-    imagenes: ["/productos/barra-de-dominadas-ajustable-para-puerta.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2263591/128a2699-dc82-45f2-bd9c-5994c01267e1.jpg"],
+    imagenes: ["/productos/barra-de-dominadas-ajustable-para-puerta.webp", "/productos/dropi/2263591-5c4cc95463.webp"],
   },
   {
     // Dropi: $45.000
@@ -3963,7 +3963,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 tabla de flexiones", "2 mangos"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
-    imagenes: ["/productos/tabla-de-flexiones-plegable-con-guia-de-colores.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1896908/175492288394ad11ed-42b2-44b8-8666-b328d0852c0f.jpg"],
+    imagenes: ["/productos/tabla-de-flexiones-plegable-con-guia-de-colores.webp", "/productos/dropi/1896908-ddf0e475b3.webp"],
   },
   {
     // Dropi: $115.000
@@ -4083,7 +4083,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 rodillo abdominal", "1 tapete para rodillas"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
-    imagenes: ["/productos/rodillo-abdominal-con-rebote-y-apoyo-para-codos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/916352/1718470238Tech%20toyz%20ld%20-%202024-06-15T112728.585.jpg"],
+    imagenes: ["/productos/rodillo-abdominal-con-rebote-y-apoyo-para-codos.webp", "/productos/dropi/916352-66234d17e4.webp"],
   },
   {
     // Dropi: $42.800
@@ -4103,7 +4103,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 colchoneta", "1 tula de transporte"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
-    imagenes: ["/productos/colchoneta-wonder-fitness-de-173-x-61-cm.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2183407/1782164742COLCHON1.jpg"],
+    imagenes: ["/productos/colchoneta-wonder-fitness-de-173-x-61-cm.webp", "/productos/dropi/2183407-f81756fad5.webp"],
   },
   {
     // Dropi: $7.000
@@ -4123,7 +4123,7 @@ const CATALOGO: Producto[] = [
     incluye: ["5 bandas elásticas"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Gimnasio",
-    imagenes: ["/productos/kit-de-5-bandas-elasticas-cerradas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2183759/17822279961703859749Bandas%20belt2.webp"],
+    imagenes: ["/productos/kit-de-5-bandas-elasticas-cerradas.webp", "/productos/dropi/2183759-db00236bfd.webp"],
   },
   {
     // Dropi: $12.000
@@ -4171,7 +4171,7 @@ const CATALOGO: Producto[] = [
         { id: "negro", nombre: "Negro con tapa negra" },
       ],
     },
-    imagenes: ["/productos/botilito-metalico-plivi-de-660-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2154899/1779295510MU-433-2.jpg"],
+    imagenes: ["/productos/botilito-metalico-plivi-de-660-ml.webp", "/productos/dropi/2154899-efac9165b6.webp"],
   },
   {
     // Dropi: $46.900
@@ -4191,7 +4191,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 aro de luz", "1 trípode", "1 soporte para celular"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/aro-de-luz-de-26-cm-con-tripode-de-2-metros.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1475489/1732286375D_925514-MCO45016227190_022021-F.jpg"],
+    imagenes: ["/productos/aro-de-luz-de-26-cm-con-tripode-de-2-metros.webp", "/productos/dropi/1475489-9dc2a3d394.webp"],
   },
   {
     // Dropi: $55.000
@@ -4231,7 +4231,7 @@ const CATALOGO: Producto[] = [
     incluye: ["2 audífonos", "1 estuche de carga"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/audifonos-bluetooth-f50-tipo-clip.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1934652/1758580144ddf03984-d878-4762-aa09-aaface4b2f3b.jpg"],
+    imagenes: ["/productos/audifonos-bluetooth-f50-tipo-clip.webp", "/productos/dropi/1934652-eb32265519.webp"],
   },
   {
     // Dropi: $48.000
@@ -4251,7 +4251,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 aro de luz rectangular", "1 soporte para celular"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/aro-de-luz-rectangular-ym200-con-agarre.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2110925/1773955459er1.jpg"],
+    imagenes: ["/productos/aro-de-luz-rectangular-ym200-con-agarre.webp", "/productos/dropi/2110925-1bdb1a840c.webp"],
   },
   {
     // Dropi: $55.000
@@ -4271,7 +4271,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 tira LED neón de 10 m", "1 control remoto", "1 adaptador"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/tira-led-neon-ritmica-rgb-de-10-metros.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2135485/1776885242WhatsApp%20Image%202026-04-22%20at%202.04.04%20PM.jpeg"],
+    imagenes: ["/productos/tira-led-neon-ritmica-rgb-de-10-metros.webp", "/productos/dropi/2135485-7be8173d42.webp"],
   },
   {
     // Dropi: $87.900
@@ -4351,7 +4351,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 trípode selfie", "1 control Bluetooth"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/tripode-y-palo-selfie-con-control-bluetooth.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2186089/17824282552645656.png"],
+    imagenes: ["/productos/tripode-y-palo-selfie-con-control-bluetooth.webp", "/productos/dropi/2186089-882b1f90a5.webp"],
   },
   {
     // Dropi: $32.000
@@ -4371,7 +4371,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 hub USB-C 8 en 1"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/hub-usb-c-multipuerto-8-en-1.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2204704/1784234517D_NQ_NP_2X_867513-MCO99790401710_122025-F.webp"],
+    imagenes: ["/productos/hub-usb-c-multipuerto-8-en-1.webp", "/productos/dropi/2204704-c9afa034fa.webp"],
   },
   {
     // Dropi: $26.999
@@ -4391,7 +4391,7 @@ const CATALOGO: Producto[] = [
     incluye: ["2 audífonos", "1 estuche de carga"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/audifonos-bluetooth-air39-con-estuche-transparente.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2217726/99454f3a-e9b4-41b7-91d8-80976f069f3f.webp"],
+    imagenes: ["/productos/audifonos-bluetooth-air39-con-estuche-transparente.webp", "/productos/dropi/2217726-51ad9e90c1.webp"],
   },
   {
     // Dropi: $20.500
@@ -4411,7 +4411,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cargador PKG105 (sin cables)"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/cargador-de-pared-con-6-puertos-pkg105.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2237739/4dfd2ac1-4704-4534-9c09-fe2348b21972.jpg"],
+    imagenes: ["/productos/cargador-de-pared-con-6-puertos-pkg105.webp", "/productos/dropi/2237739-20d0fd51a0.webp"],
   },
   {
     // Dropi: $135.000
@@ -4471,7 +4471,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 soporte para bicicleta"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/soporte-de-celular-para-bicicleta.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2268537/0a4c8d2e-a5c1-4e2d-bcbd-fd89b6026753.png"],
+    imagenes: ["/productos/soporte-de-celular-para-bicicleta.webp", "/productos/dropi/2268537-a97f4a6b29.webp"],
   },
   {
     // Dropi: $13.600
@@ -4491,7 +4491,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 soporte para retrovisor"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/soporte-de-celular-para-espejo-retrovisor.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2275606/5475e918-23ff-4b48-9a39-a524889e44df.jpg"],
+    imagenes: ["/productos/soporte-de-celular-para-espejo-retrovisor.webp", "/productos/dropi/2275606-dae46f58b0.webp"],
   },
   {
     // Dropi: $14.500
@@ -4531,7 +4531,7 @@ const CATALOGO: Producto[] = [
     incluye: ["2 audífonos Havit OWS915", "1 estuche de carga"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/audifonos-deportivos-havit-ows915.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2279735/6a2e7016-44bb-4725-87e7-dbc6528b1c11.webp"],
+    imagenes: ["/productos/audifonos-deportivos-havit-ows915.webp", "/productos/dropi/2279735-00438824e2.webp"],
   },
   {
     // Dropi: $15.000
@@ -4551,7 +4551,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 hub USB 3.0"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/hub-usb-3-0-de-4-puertos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2280174/946aa7ac-63e7-40c7-bd78-2dde4399c0f3.webp"],
+    imagenes: ["/productos/hub-usb-3-0-de-4-puertos.webp", "/productos/dropi/2280174-b327675bc4.webp"],
   },
   {
     // Dropi: $89.900
@@ -4591,7 +4591,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cámara WiFi de doble lente"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/camara-wifi-de-doble-lente-para-exterior.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2281038/img_6ab7199c7f6241.80766627_0.png"],
+    imagenes: ["/productos/camara-wifi-de-doble-lente-para-exterior.webp", "/productos/dropi/2281038-4a71ebfc58.webp"],
   },
   {
     // Dropi: $74.900
@@ -4651,7 +4651,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 parlante MS-T05"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Tecnología",
-    imagenes: ["/productos/parlante-bluetooth-ms-t05-con-radio-fm.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2355492/c8dc6543-3a40-4256-9e52-7600d7399b66.webp"],
+    imagenes: ["/productos/parlante-bluetooth-ms-t05-con-radio-fm.webp", "/productos/dropi/2355492-6186e55c61.webp"],
   },
   {
     // Dropi: $10.900
@@ -4674,13 +4674,13 @@ const CATALOGO: Producto[] = [
     variantes: {
       etiqueta: "Color",
       opciones: [
-        { id: "negro", nombre: "Negro", dropiId: 2357656, imagen: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357656/6c6ddd5e-070f-46f0-bb22-1a790d553ff2.png" },
-        { id: "blanco", nombre: "Blanco", dropiId: 2357709, imagen: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357709/2a29f24a-e145-43af-bf69-53897b940373.png" },
-        { id: "rosado", nombre: "Rosado", dropiId: 2357689, imagen: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357689/db5b9b3e-2901-4ccd-8ec8-0abbd57c4efd.png" },
-        { id: "verde-menta", nombre: "Verde menta", dropiId: 2357671, imagen: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357671/b6cf3b6d-d3ea-4677-99b8-613f6fb98744.png" },
+        { id: "negro", nombre: "Negro", dropiId: 2357656, imagen: "/productos/dropi/2357656-617975e94e.webp" },
+        { id: "blanco", nombre: "Blanco", dropiId: 2357709, imagen: "/productos/dropi/2357709-990cb1584d.webp" },
+        { id: "rosado", nombre: "Rosado", dropiId: 2357689, imagen: "/productos/dropi/2357689-a8e5b94df1.webp" },
+        { id: "verde-menta", nombre: "Verde menta", dropiId: 2357671, imagen: "/productos/dropi/2357671-5da2fef871.webp" },
       ],
     },
-    imagenes: ["/productos/soporte-plegable-de-celular-para-escritorio.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357671/b6cf3b6d-d3ea-4677-99b8-613f6fb98744.png", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357656/6c6ddd5e-070f-46f0-bb22-1a790d553ff2.png", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357709/2a29f24a-e145-43af-bf69-53897b940373.png", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2357689/db5b9b3e-2901-4ccd-8ec8-0abbd57c4efd.png"],
+    imagenes: ["/productos/soporte-plegable-de-celular-para-escritorio.webp", "/productos/dropi/2357671-5da2fef871.webp", "/productos/dropi/2357656-617975e94e.webp", "/productos/dropi/2357709-990cb1584d.webp", "/productos/dropi/2357689-a8e5b94df1.webp"],
   },
   {
     // Dropi: $45.000
@@ -4700,7 +4700,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 organizador acrílico"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Skincare y belleza",
-    imagenes: ["/productos/organizador-acrilico-de-maquillaje-con-cajones.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1848982/17499138501704244597WhatsApp%20Image%202024-01-02%20at%208.15.12%20PM.jpeg"],
+    imagenes: ["/productos/organizador-acrilico-de-maquillaje-con-cajones.webp", "/productos/dropi/1848982-4b4727cb86.webp"],
   },
   {
     // Dropi: $30.900
@@ -4723,12 +4723,12 @@ const CATALOGO: Producto[] = [
     variantes: {
       etiqueta: "Color",
       opciones: [
-        { id: "gris", nombre: "Gris", dropiId: 2370510, imagen: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2370510/d52f3d89-70d3-438a-8e4f-31bbbdcfff66.png" },
-        { id: "rosado", nombre: "Rosado", dropiId: 2370531, imagen: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2370531/9a238fa5-a96c-4632-a01d-de4f444d8f48.png" },
-        { id: "verde-menta", nombre: "Verde menta", dropiId: 2370711, imagen: "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2370711/9bbaaeaa-02bd-4d3f-bed5-d48792e0a4d2.png" },
+        { id: "gris", nombre: "Gris", dropiId: 2370510, imagen: "/productos/dropi/2370510-4d7554903a.webp" },
+        { id: "rosado", nombre: "Rosado", dropiId: 2370531, imagen: "/productos/dropi/2370531-b2805db399.webp" },
+        { id: "verde-menta", nombre: "Verde menta", dropiId: 2370711, imagen: "/productos/dropi/2370711-df23811b38.webp" },
       ],
     },
-    imagenes: ["/productos/neceser-de-maquillaje-con-divisiones.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2370510/d52f3d89-70d3-438a-8e4f-31bbbdcfff66.png", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2370531/9a238fa5-a96c-4632-a01d-de4f444d8f48.png", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2370711/9bbaaeaa-02bd-4d3f-bed5-d48792e0a4d2.png"],
+    imagenes: ["/productos/neceser-de-maquillaje-con-divisiones.webp", "/productos/dropi/2370510-4d7554903a.webp", "/productos/dropi/2370531-b2805db399.webp", "/productos/dropi/2370711-df23811b38.webp"],
   },
   {
     // Dropi: $15.900
@@ -4748,7 +4748,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 tangram con tablero"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/tangram-de-madera-para-ninos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1914050/1756826862D_NQ_NP_2X_910525-MCO90304728668_082025-F.jpg"],
+    imagenes: ["/productos/tangram-de-madera-para-ninos.webp", "/productos/dropi/1914050-dbf8ad2d73.webp"],
   },
   {
     // Dropi: $19.900
@@ -4768,7 +4768,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 tablero con rompecabezas", "1 marcador"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/rompecabezas-y-tablero-de-trazos-2-en-1.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1936176/175871938720250916_132037.jpg"],
+    imagenes: ["/productos/rompecabezas-y-tablero-de-trazos-2-en-1.webp", "/productos/dropi/1936176-d5e60164b6.webp"],
   },
   {
     // Dropi: $15.900
@@ -4788,7 +4788,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 tabla con 2 rompecabezas"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/rompecabezas-de-madera-de-animales-2-en-1.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1939071/175889925620250916_152345.jpg"],
+    imagenes: ["/productos/rompecabezas-de-madera-de-animales-2-en-1.webp", "/productos/dropi/1939071-b6f4625762.webp"],
   },
   {
     // Dropi: $32.500
@@ -4828,7 +4828,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 carro", "1 control remoto", "Baterías"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/carro-a-control-remoto-transparente-con-luces.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1984839/17623084774.jpg"],
+    imagenes: ["/productos/carro-a-control-remoto-transparente-con-luces.webp", "/productos/dropi/1984839-188273ba35.webp"],
   },
   {
     // Dropi: $23.900
@@ -4848,7 +4848,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 tablero LCD", "1 lápiz"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/tablero-magico-lcd-de-12-pulgadas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1985444/17623660636.jpg"],
+    imagenes: ["/productos/tablero-magico-lcd-de-12-pulgadas.webp", "/productos/dropi/1985444-7782aeb925.webp"],
   },
   {
     // Dropi: $34.900
@@ -4908,7 +4908,7 @@ const CATALOGO: Producto[] = [
     incluye: ["56 piezas magnéticas", "1 estuche metálico"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/bloques-magneticos-de-construccion-x56.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2336187/f9490591-63ab-46e9-b900-1c8a4f1fe273.jpeg"],
+    imagenes: ["/productos/bloques-magneticos-de-construccion-x56.webp", "/productos/dropi/2336187-83425a9f97.webp"],
   },
   {
     // Dropi: $35.000
@@ -4948,7 +4948,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 computador didáctico", "1 mouse"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
-    imagenes: ["/productos/computador-didactico-infantil-con-mouse.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1475472/17419645093.jpg"],
+    imagenes: ["/productos/computador-didactico-infantil-con-mouse.webp", "/productos/dropi/1475472-c63e6844ef.webp"],
   },
   {
     // Dropi: $18.000
@@ -4968,7 +4968,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 lámpara solar LED"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/lampara-solar-led-con-sensor-de-movimiento.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1938048/1758815517imgi_12_1722609281Sin%20ti%E2%95%A0%C3%BCtulo-6.jpg"],
+    imagenes: ["/productos/lampara-solar-led-con-sensor-de-movimiento.webp", "/productos/dropi/1938048-a555a3fc7e.webp"],
   },
   {
     // Dropi: $10.900
@@ -5008,7 +5008,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 luz LED con sensor", "1 cable USB"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/luz-nocturna-led-recargable-con-sensor.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2307431/46be1f84-804c-470f-9bd9-07f215b103a8.webp"],
+    imagenes: ["/productos/luz-nocturna-led-recargable-con-sensor.webp", "/productos/dropi/2307431-a090024703.webp"],
   },
   {
     // Dropi: $25.000
@@ -5068,7 +5068,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 canasta organizadora"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/canasta-organizadora-para-colgar.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2383735/img_6b1da3a5f2aaf7.09475462_0.png"],
+    imagenes: ["/productos/canasta-organizadora-para-colgar.webp", "/productos/dropi/2383735-79af15b482.webp"],
   },
   {
     // Dropi: $13.300
@@ -5088,7 +5088,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 correa retráctil"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/correa-retractil-para-perro.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/858784/1715698059SOGA-PARA-MASCOTA-RETRACTIL-5M-NEGRO.webp"],
+    imagenes: ["/productos/correa-retractil-para-perro.webp", "/productos/dropi/858784-ec9d39218d.webp"],
   },
   {
     // Dropi: $25.000
@@ -5108,7 +5108,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 capa impermeable talla S"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/capa-impermeable-para-mascota-talla-s.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/955138/1720498427WhatsApp%20Image%202024-06-14%20at%207.38.34%20PM.jpeg"],
+    imagenes: ["/productos/capa-impermeable-para-mascota-talla-s.webp", "/productos/dropi/955138-152024d585.webp"],
   },
   {
     // Dropi: $13.900
@@ -5128,7 +5128,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 plato plegable con clip"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/plato-plegable-con-clip-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1523255/1732401762404790429_6855915787832940_2117824518147536386_n%20(1).jpg"],
+    imagenes: ["/productos/plato-plegable-con-clip-para-mascotas.webp", "/productos/dropi/1523255-c8375d5c7f.webp"],
   },
   {
     // Dropi: $20.000
@@ -5148,7 +5148,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 tapete de 30 x 45 cm"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/tapete-recolector-de-arena-para-gatos.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2165253/1780378585descarga%20-%202026-06-02T003320.026.jpg"],
+    imagenes: ["/productos/tapete-recolector-de-arena-para-gatos.webp", "/productos/dropi/2165253-f1b7deecc1.webp"],
   },
   {
     // Dropi: $29.000
@@ -5168,7 +5168,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 máquina", "4 peines guía", "1 brocha", "1 lima", "1 cortaúñas", "1 peine", "1 tijeras", "1 cable de carga"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/kit-de-peluqueria-inalambrico-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2185075/17823353304ff81d51-a841-4588-ab16-386fd7fa9a3a.webp"],
+    imagenes: ["/productos/kit-de-peluqueria-inalambrico-para-mascotas.webp", "/productos/dropi/2185075-b56e09428c.webp"],
   },
   {
     // Dropi: $202.900
@@ -5228,7 +5228,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 bebedero antiderrames"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/bebedero-antiderrames-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1849175/174991810718.JPG"],
+    imagenes: ["/productos/bebedero-antiderrames-para-mascotas.webp", "/productos/dropi/1849175-15e4570d90.webp"],
   },
   {
     // Dropi: $22.366
@@ -5248,7 +5248,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cafetera moka de 100 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/cafetera-moka-de-aluminio-de-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1089865/1723931502CAF11-17_2.jpg"],
+    imagenes: ["/productos/cafetera-moka-de-aluminio-de-100-ml.webp", "/productos/dropi/1089865-03fa3f0f0d.webp"],
   },
   {
     // Dropi: $105.000
@@ -5268,7 +5268,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cafetera Kalley K-CN10", "1 cuchara medidora"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/cafetera-kalley-de-10-tazas-k-cn10.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2157024/1779470159bbbbb.PNG"],
+    imagenes: ["/productos/cafetera-kalley-de-10-tazas-k-cn10.webp", "/productos/dropi/2157024-94086bceae.webp"],
   },
   {
     // Dropi: $74.000
@@ -5288,7 +5288,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cafetera con jarra y filtro"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/cafetera-electrica-sokany-sk-124-de-6-tazas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2303866/df3b81e1-c3cf-4ecd-a19f-9c117c0bd0a8.jpg"],
+    imagenes: ["/productos/cafetera-electrica-sokany-sk-124-de-6-tazas.webp", "/productos/dropi/2303866-3983f785ba.webp"],
   },
   {
     // Dropi: $62.900
@@ -5308,7 +5308,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cafetera con jarra y filtro"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/cafetera-de-goteo-sokany-compacta.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2377072/023effa2-c2d7-4dc4-ae49-2bc08d740784.webp"],
+    imagenes: ["/productos/cafetera-de-goteo-sokany-compacta.webp", "/productos/dropi/2377072-558652bed1.webp"],
   },
   {
     // Dropi: $25.000
@@ -5348,7 +5348,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 cafetera moka Zok"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Cafeteros",
-    imagenes: ["/productos/cafetera-moka-zok-de-acero-inoxidable.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2231146/1d65e81f-e38e-46fb-a045-711ff8d74c29.jpg"],
+    imagenes: ["/productos/cafetera-moka-zok-de-acero-inoxidable.webp", "/productos/dropi/2231146-c46064de27.webp"],
   },
   {
     // Dropi: $61.900
@@ -5388,7 +5388,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 mueble organizador"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/mueble-organizador-con-ruedas-de-122-cm.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2366373/3b77ea34-d52f-4036-b3ff-96fc43076ea1.webp"],
+    imagenes: ["/productos/mueble-organizador-con-ruedas-de-122-cm.webp", "/productos/dropi/2366373-a4471755d3.webp"],
   },
   {
     // Dropi: $27.000
@@ -5428,7 +5428,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 tapete absorbente"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
-    imagenes: ["/productos/tapete-absorbente-para-escurrir-de-30-x-40-cm.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2164295/1780278716WhatsApp%20Image%202026-05-31%20at%208.47.42%20PM%20(2).jpeg"],
+    imagenes: ["/productos/tapete-absorbente-para-escurrir-de-30-x-40-cm.webp", "/productos/dropi/2164295-72acb781e2.webp"],
   },
   {
     // Dropi: $25.000
@@ -5468,7 +5468,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 base elevada", "2 tazones de acero inoxidable"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
-    imagenes: ["/productos/comedero-elevado-doble-para-mascotas.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2280706/8d12d5f7-b419-4dd8-95e1-f6a7db7d81ca.jpg"],
+    imagenes: ["/productos/comedero-elevado-doble-para-mascotas.webp", "/productos/dropi/2280706-485099e302.webp"],
   },
   {
     // Dropi: $39.800
@@ -5489,7 +5489,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC83895-18CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-d-orsay-de-esika-90-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2230176/1bc34cd8-c6ea-4b21-ac6f-0c491493e3a4.jpg"],
+    imagenes: ["/productos/perfume-d-orsay-de-esika-90-ml.webp", "/productos/dropi/2230176-5c0584fc9c.webp"],
   },
   {
     // Dropi: $34.000
@@ -5510,7 +5510,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC98782-20CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-winner-sport-de-esika-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2230188/75cbd9b0-030d-4e2b-af2a-e21049ef9656.webp"],
+    imagenes: ["/productos/perfume-winner-sport-de-esika-100-ml.webp", "/productos/dropi/2230188-845369082a.webp"],
   },
   {
     // Dropi: $114.000
@@ -5531,7 +5531,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC83895-18CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/pack-x3-perfume-d-orsay-de-esika-90-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2231048/cfd552d1-06e2-43c3-9a56-4f03eed7bc34.webp"],
+    imagenes: ["/productos/pack-x3-perfume-d-orsay-de-esika-90-ml.webp", "/productos/dropi/2231048-cf8d979998.webp"],
   },
   {
     // Dropi: $100.000
@@ -5552,7 +5552,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC98782-20CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/pack-x3-perfume-winner-sport-de-esika-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2231053/98781d0b-e89f-4639-82e0-217cd33316ff.webp"],
+    imagenes: ["/productos/pack-x3-perfume-winner-sport-de-esika-100-ml.webp", "/productos/dropi/2231053-7896b4fc8b.webp"],
   },
   {
     // Dropi: $96.000
@@ -5573,7 +5573,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC83895-18CO, NSOC98782-20CO y NSOC11156-04CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/combo-d-orsay-winner-sport-y-nitro.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2231071/3d9f71b8-f3eb-4e49-a90c-06de363fddaf.webp"],
+    imagenes: ["/productos/combo-d-orsay-winner-sport-y-nitro.webp", "/productos/dropi/2231071-deceb032c0.webp"],
   },
   {
     // Dropi: $25.000
@@ -5594,7 +5594,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC11156-04CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-nitro-de-cyzone-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2230197/80eb9f8d-25c4-4323-8f4a-9551ab5b9798.jpg"],
+    imagenes: ["/productos/perfume-nitro-de-cyzone-100-ml.webp", "/productos/dropi/2230197-67ad745b85.webp"],
   },
   {
     // Dropi: $72.000
@@ -5615,7 +5615,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC11156-04CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/pack-x3-perfume-nitro-de-cyzone-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2231061/0788b74e-cb53-478e-8091-6312dfcb580a.webp"],
+    imagenes: ["/productos/pack-x3-perfume-nitro-de-cyzone-100-ml.webp", "/productos/dropi/2231061-ef8bd67a6e.webp"],
   },
   {
     // Dropi: $30.000
@@ -5636,7 +5636,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC07707-04PE",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-dancing-de-cyzone-para-mujer.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1777640/1746057201images.jpeg"],
+    imagenes: ["/productos/perfume-dancing-de-cyzone-para-mujer.webp", "/productos/dropi/1777640-5fc0bbc065.webp"],
   },
   {
     // Dropi: $20.000
@@ -5657,7 +5657,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC3178-00CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-dancing-night-de-cyzone-90-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2230201/88365715-6a73-46b6-9282-e908d98e3186.jpg"],
+    imagenes: ["/productos/perfume-dancing-night-de-cyzone-90-ml.webp", "/productos/dropi/2230201-1e61da5879.webp"],
   },
   {
     // Dropi: $13.000
@@ -5678,7 +5678,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC25118-23CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-splash-trendy-coral-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2021417/17655750471733349676BSC12331-416x416.jpg"],
+    imagenes: ["/productos/body-splash-trendy-coral-250-ml.webp", "/productos/dropi/2021417-efc90364c0.webp"],
   },
   {
     // Dropi: $36.000
@@ -5699,7 +5699,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC25118-23CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-splash-trendy-edicion-flores.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013631/1764709898BODYSPLASHTRENDY03_102.webp"],
+    imagenes: ["/productos/body-splash-trendy-edicion-flores.webp", "/productos/dropi/2013631-79ed602287.webp"],
   },
   {
     // Dropi: $27.000
@@ -5720,7 +5720,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC17344-22CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-capilar-milagros-martina-120-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304249/bcb2ce02-bebd-45b9-80c5-09e5dd0e29b6.webp"],
+    imagenes: ["/productos/perfume-capilar-milagros-martina-120-ml.webp", "/productos/dropi/2304249-ccb93f9db4.webp"],
   },
   {
     // Dropi: $27.000
@@ -5741,7 +5741,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC17344-22CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-capilar-milagros-sublime-120-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304251/046b41df-6a80-4262-9a60-1c9860ab2ad1.webp"],
+    imagenes: ["/productos/perfume-capilar-milagros-sublime-120-ml.webp", "/productos/dropi/2304251-dd3df7e257.webp"],
   },
   {
     // Dropi: $27.000
@@ -5762,7 +5762,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC17344-22CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-capilar-milagros-majestuosa-120-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304247/470e97b6-e420-427f-abd2-2496b54abf07.webp"],
+    imagenes: ["/productos/perfume-capilar-milagros-majestuosa-120-ml.webp", "/productos/dropi/2304247-2d7db0a000.webp"],
   },
   {
     // Dropi: $27.000
@@ -5783,7 +5783,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC17344-22CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-capilar-milagros-irresistible-120-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304246/7e919567-9a38-4e5f-aaa8-b54ce1f751a7.webp"],
+    imagenes: ["/productos/perfume-capilar-milagros-irresistible-120-ml.webp", "/productos/dropi/2304246-f1d636c3db.webp"],
   },
   {
     // Dropi: $28.000
@@ -5804,7 +5804,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC17344-22CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-capilar-milagros-bali-120-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304244/1b8ed864-e9d1-46c5-b5f2-bc73a25f5313.webp"],
+    imagenes: ["/productos/perfume-capilar-milagros-bali-120-ml.webp", "/productos/dropi/2304244-e90343d8be.webp"],
   },
   {
     // Dropi: $27.000
@@ -5825,7 +5825,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC17344-22CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-capilar-milagros-gold-120-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304245/646f968a-7afa-4ad0-8c6e-0bee56fd2823.webp"],
+    imagenes: ["/productos/perfume-capilar-milagros-gold-120-ml.webp", "/productos/dropi/2304245-405dbfcc1c.webp"],
   },
   {
     // Dropi: $24.000
@@ -5846,7 +5846,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC10390-21CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-capilar-de-coco-mariana-zapata.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304219/6ec2bc20-5ee1-4307-bedf-a369e1e9d066.webp"],
+    imagenes: ["/productos/perfume-capilar-de-coco-mariana-zapata.webp", "/productos/dropi/2304219-4de18113c5.webp"],
   },
   {
     // Dropi: $24.000
@@ -5867,7 +5867,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC10390-21CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-capilar-candy-mariana-zapata.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304220/8eac4e2f-e44d-452f-8e83-f39548b61ce1.webp"],
+    imagenes: ["/productos/perfume-capilar-candy-mariana-zapata.webp", "/productos/dropi/2304220-14d107bd3b.webp"],
   },
   {
     // Dropi: $24.000
@@ -5888,7 +5888,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC10390-21CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-capilar-de-sandia-mariana-zapata.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304221/7b6c4dcc-3cdd-48d4-8b11-f9bf145d2b5d.webp"],
+    imagenes: ["/productos/perfume-capilar-de-sandia-mariana-zapata.webp", "/productos/dropi/2304221-016d2bc153.webp"],
   },
   {
     // Dropi: $33.213
@@ -5909,7 +5909,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC13407-22CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-capilar-praia-de-la-pocion-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1834280/1748530312PARIA%2012.jpg"],
+    imagenes: ["/productos/perfume-capilar-praia-de-la-pocion-100-ml.webp", "/productos/dropi/1834280-614ce5ef3e.webp"],
   },
   {
     // Dropi: $33.213
@@ -5930,7 +5930,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC22262-23CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-capilar-boreal-de-la-pocion-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2013136/1764683678Boreal.webp"],
+    imagenes: ["/productos/perfume-capilar-boreal-de-la-pocion-100-ml.webp", "/productos/dropi/2013136-6393930e0f.webp"],
   },
   {
     // Dropi: $49.000
@@ -5951,7 +5951,7 @@ const CATALOGO: Producto[] = [
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     invima: "NSOC45861-25CO",
     categoria: "Perfumes",
-    imagenes: ["/productos/perfume-capilar-de-miel-click-hair-100-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2304330/61faff5f-e59a-4abe-bf38-43604c839bbb.webp"],
+    imagenes: ["/productos/perfume-capilar-de-miel-click-hair-100-ml.webp", "/productos/dropi/2304330-8dc6e8795b.webp"],
   },
   {
     // Dropi: $11.000
@@ -5971,7 +5971,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 ambientador en spray"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/ambientador-en-spray-aroma-a-carro-nuevo.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2109388/1773784126carro.jpg"],
+    imagenes: ["/productos/ambientador-en-spray-aroma-a-carro-nuevo.webp", "/productos/dropi/2109388-17e38b4f8e.webp"],
   },
   {
     // Dropi: $11.000
@@ -5991,7 +5991,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 ambientador en spray"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/ambientador-en-spray-aroma-a-cafe.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2109318/1773780924ca.jpg"],
+    imagenes: ["/productos/ambientador-en-spray-aroma-a-cafe.webp", "/productos/dropi/2109318-cbc1b0043d.webp"],
   },
   {
     // Dropi: $11.000
@@ -6011,7 +6011,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 ambientador en spray"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/ambientador-en-spray-aroma-a-vainilla.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2122294/1775075584278b39f2-4fbb-4cb4-a60b-368db0cc85f5.jpg"],
+    imagenes: ["/productos/ambientador-en-spray-aroma-a-vainilla.webp", "/productos/dropi/2122294-52d83ffb5f.webp"],
   },
   {
     // Dropi: $11.000
@@ -6031,7 +6031,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 ambientador en spray"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/ambientador-en-spray-aroma-a-fresa.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2119485/1774889807a7437810-3627-4b2c-899a-607103e696f1.jpg"],
+    imagenes: ["/productos/ambientador-en-spray-aroma-a-fresa.webp", "/productos/dropi/2119485-2e03a278de.webp"],
   },
   {
     // Dropi: $11.000
@@ -6051,7 +6051,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 ambientador en spray"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/ambientador-en-spray-aroma-a-mango.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2119512/17748912214c6d8acb-852f-4f8b-ac72-636b6a12fca3.jpg"],
+    imagenes: ["/productos/ambientador-en-spray-aroma-a-mango.webp", "/productos/dropi/2119512-b4d72bce7b.webp"],
   },
   {
     // Dropi: $11.000
@@ -6071,7 +6071,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 ambientador en spray"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/ambientador-en-spray-aroma-a-sandalo.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2122254/1775071673dae58f0a-752b-4f0b-8c0b-11ea2e3c04f5.jpg"],
+    imagenes: ["/productos/ambientador-en-spray-aroma-a-sandalo.webp", "/productos/dropi/2122254-91cbdbe6ae.webp"],
   },
   {
     // Dropi: $11.000
@@ -6091,7 +6091,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 ambientador en spray"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/ambientador-en-spray-aroma-a-manzana-verde.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2109226/1773777325manzana%20verde.jpg"],
+    imagenes: ["/productos/ambientador-en-spray-aroma-a-manzana-verde.webp", "/productos/dropi/2109226-84e11c09de.webp"],
   },
   // Body mist Vidan Dreams, agregados el 2026-12-19. OCULTOS: su notificación sanitaria
   // (NSOC93781-19CO) venció el 2026-06-20. Quitar `oculto` solo con un registro vigente.
@@ -6114,7 +6114,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist Soul Dreams de 140 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-soul-dreams-140-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949125/1759508994soul-1.webp"],
+    imagenes: ["/productos/body-mist-vidan-soul-dreams-140-ml.webp", "/productos/dropi/1949125-1ecbeb407c.webp"],
   },
   {
     // Dropi: $18.000
@@ -6135,7 +6135,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist Gold Dreams de 140 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-gold-dreams-140-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949119/1759508772gold-1.webp"],
+    imagenes: ["/productos/body-mist-vidan-gold-dreams-140-ml.webp", "/productos/dropi/1949119-719ef6e0a9.webp"],
   },
   {
     // Dropi: $18.000
@@ -6156,7 +6156,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist Rose Dreams de 140 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-rose-dreams-140-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949122/1759508903rose-1.webp"],
+    imagenes: ["/productos/body-mist-vidan-rose-dreams-140-ml.webp", "/productos/dropi/1949122-7a3ef99314.webp"],
   },
   {
     // Dropi: $18.000
@@ -6177,7 +6177,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist Bliss Dreams de 140 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-bliss-dreams-140-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949113/1759508596bliss-1.webp"],
+    imagenes: ["/productos/body-mist-vidan-bliss-dreams-140-ml.webp", "/productos/dropi/1949113-f78484a3cb.webp"],
   },
   {
     // Dropi: $18.000
@@ -6198,7 +6198,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist Sublime Dreams de 140 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-sublime-dreams-140-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949131/1759509176sublime-1.webp"],
+    imagenes: ["/productos/body-mist-vidan-sublime-dreams-140-ml.webp", "/productos/dropi/1949131-1cf40fc886.webp"],
   },
   {
     // Dropi: $30.000
@@ -6219,7 +6219,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist BomBom de 250 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-bombom-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949032/1759505607bombom-1-3.webp"],
+    imagenes: ["/productos/body-mist-vidan-bombom-250-ml.webp", "/productos/dropi/1949032-76bbc4c5cf.webp"],
   },
   {
     // Dropi: $30.000
@@ -6240,7 +6240,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist Flower Dreams de 250 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-flower-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949041/1759506936flower-1-3.webp"],
+    imagenes: ["/productos/body-mist-vidan-flower-dreams-250-ml.webp", "/productos/dropi/1949041-d9d9f24e97.webp"],
   },
   {
     // Dropi: $30.000
@@ -6261,7 +6261,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist Coco Dreams de 250 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-coco-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949036/1759506871coco-1-2.webp"],
+    imagenes: ["/productos/body-mist-vidan-coco-dreams-250-ml.webp", "/productos/dropi/1949036-6e994c177e.webp"],
   },
   {
     // Dropi: $30.000
@@ -6282,7 +6282,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist Sky Dreams de 250 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-sky-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949066/1759507161sky-1-2.webp"],
+    imagenes: ["/productos/body-mist-vidan-sky-dreams-250-ml.webp", "/productos/dropi/1949066-fd97ef9187.webp"],
   },
   {
     // Dropi: $30.000
@@ -6303,7 +6303,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist Pure Dreams de 250 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-pure-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949058/1759507098pure-1-3.webp"],
+    imagenes: ["/productos/body-mist-vidan-pure-dreams-250-ml.webp", "/productos/dropi/1949058-4766abcb45.webp"],
   },
   {
     // Dropi: $30.000
@@ -6324,7 +6324,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist 29K Lovely de 250 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-29k-lovely-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949009/1759505103lovely-1-3.webp"],
+    imagenes: ["/productos/body-mist-vidan-29k-lovely-250-ml.webp", "/productos/dropi/1949009-b120a7677d.webp"],
   },
   {
     // Dropi: $30.000
@@ -6345,7 +6345,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist Night Dreams de 250 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-night-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949089/1759507762night.webp"],
+    imagenes: ["/productos/body-mist-vidan-night-dreams-250-ml.webp", "/productos/dropi/1949089-4b56563391.webp"],
   },
   {
     // Dropi: $30.000
@@ -6366,7 +6366,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist Sugar de 250 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-sugar-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949101/1759508047sugar.webp"],
+    imagenes: ["/productos/body-mist-vidan-sugar-250-ml.webp", "/productos/dropi/1949101-3023348da8.webp"],
   },
   {
     // Dropi: $30.000
@@ -6387,7 +6387,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist Doll Dreams de 250 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-doll-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949083/1759507592doll.webp"],
+    imagenes: ["/productos/body-mist-vidan-doll-dreams-250-ml.webp", "/productos/dropi/1949083-34885f57ff.webp"],
   },
   {
     // Dropi: $30.000
@@ -6408,7 +6408,7 @@ const CATALOGO: Producto[] = [
     incluye: ["1 body mist Shine Dreams de 250 ml"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Perfumes",
-    imagenes: ["/productos/body-mist-vidan-shine-dreams-250-ml.webp", "https://d39ru7awumhhs2.cloudfront.net/colombia/products/1949095/1759507943shine.webp"],
+    imagenes: ["/productos/body-mist-vidan-shine-dreams-250-ml.webp", "/productos/dropi/1949095-ad518b4520.webp"],
   },
   // Primera tanda de la investigación de 200 productos (2026-12-19).
   {

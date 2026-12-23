@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CATEGORIAS, PRODUCTOS, obtenerProducto } from "@/lib/catalogo";
+import { CATEGORIAS, PRODUCTOS } from "@/lib/catalogo";
 import { SITE, enlaceWhatsApp, formatoCOP } from "@/lib/config";
 import { envioGratisActivo } from "@/lib/pagos";
 import { Confianza } from "@/components/Confianza";
@@ -20,19 +20,32 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const p = obtenerProducto(slug);
+  const p = await productoVigente(slug);
   if (!p) return {};
+  const descripcion = descripcionGoogle(p.resumen, p.precio);
   return {
     title: p.nombre,
-    description: p.resumen,
+    description: descripcion,
     alternates: { canonical: `/producto/${p.slug}` },
     openGraph: {
       url: `/producto/${p.slug}`,
       title: `${p.nombre} | EDMOGA`,
-      description: p.resumen,
+      description: descripcion,
       images: p.imagenes.length ? [p.imagenes[0]] : undefined,
     },
   };
+}
+
+/** Texto que muestra Google bajo el título: qué es, precio y cómo se paga (máximo ~160 letras). */
+function descripcionGoogle(resumen: string, precio: number): string {
+  const base = resumen.trim().replace(/\.?$/, ".");
+  const extra = envioGratisActivo()
+    ? ` ${formatoCOP(precio)}. Pagas al recibir o en línea con envío gratis. Envíos a toda Colombia.`
+    : ` ${formatoCOP(precio)}. Pagas al recibir. Envíos a toda Colombia.`;
+  const corta = ` ${formatoCOP(precio)}. Pago contra entrega en toda Colombia.`;
+  if ((base + extra).length <= 160) return base + extra;
+  if ((base + corta).length <= 160) return base + corta;
+  return base;
 }
 
 function Check() {

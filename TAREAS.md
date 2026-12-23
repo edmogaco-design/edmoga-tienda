@@ -83,3 +83,4 @@
 | Confirmar con el proveedor cómo se carga la pistola de masaje (2130445) y qué clavija trae el repetidor (2220315) | Dueño | pendiente | |
 | Filtros de papel tipo V60 x100 en Cafeteros (Dropi 2340912) | Claude | hecho | 2026-12-19 |
 | Carrito: una pestaña vieja borraba los productos recién publicados | Claude | en revisión | 2026-12-19 |
+| Arreglos de la auditoría: texto del paquete, buscador con errores de escritura, descripciones para Google, fotos de Dropi guardadas en la tienda, precio de la picadora | Claude | hecho | 2026-12-23 |
