@@ -48,6 +48,26 @@ create table if not exists public.precios (
 
 alter table public.precios enable row level security;
 
+-- Opiniones de clientes. Solo opina quien compró (código de pedido + celular).
+-- Nada se muestra en la tienda hasta que el dueño lo aprueba en /admin.
+create table if not exists public.resenas (
+  id bigint generated always as identity primary key,
+  creado timestamptz not null default now(),
+  slug text not null,
+  codigo text not null,
+  nombre text not null,
+  ciudad text not null,
+  estrellas int not null check (estrellas between 1 and 5),
+  texto text not null check (char_length(texto) between 10 and 600),
+  estado text not null default 'pendiente' check (estado in ('pendiente', 'aprobada', 'rechazada')),
+  moderado timestamptz,
+  unique (codigo, slug)
+);
+
+create index if not exists resenas_estado on public.resenas (estado, creado);
+
+alter table public.resenas enable row level security;
+
 -- Métodos de pago permitidos (actualiza tablas creadas antes de agregar transferencia).
 alter table public.pedidos drop constraint if exists pedidos_metodo_check;
 alter table public.pedidos add constraint pedidos_metodo_check
