@@ -25,7 +25,7 @@ export default function Envios() {
         envío es gratis.
       </p>
       <h2>Pago contra entrega</h2>
-      <p>Pagas en efectivo al recibir el producto. Revisa el paquete antes de pagar.</p>
+      <p>Pagas en efectivo al recibir el producto, directamente a la transportadora. Si llega dañado o no es lo que pediste, escríbenos por WhatsApp y lo solucionamos según la política de devoluciones y garantía.</p>
       <h2>Seguimiento</h2>
       <p>Al despachar te enviamos el número de guía para que sigas tu pedido.</p>
     </PaginaLegal>

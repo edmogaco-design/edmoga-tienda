@@ -9,7 +9,7 @@ export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 // Lo que más le preocupa a quien compra por internet en Colombia, dicho en una frase cada uno.
 const garantias = [
-  { titulo: "Pagas cuando te llega", texto: "En efectivo, al recibir en tu casa. Revisa el paquete antes de pagar." },
+  { titulo: "Pagas cuando te llega", texto: "En efectivo, cuando el paquete llega a tu casa. No pagas nada por adelantado." },
   { titulo: "Envíos a todo el país", texto: "El valor depende de tu departamento y lo ves antes de confirmar." },
   { titulo: "Pagos protegidos", texto: "Si prefieres pagar en línea, lo haces con Bold: tarjeta, PSE y más." },
   { titulo: "Te responde una persona", texto: "Confirmamos cada pedido por WhatsApp antes de despacharlo." },
