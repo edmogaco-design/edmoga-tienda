@@ -15,7 +15,19 @@ export default function Datos() {
       <ul>
         <li>Nombre, celular, departamento, ciudad y dirección de entrega.</li>
         <li>Información del pedido (producto, cantidad, valor).</li>
+        <li>
+          Si dejas una opinión: tu nombre (publicamos solo el nombre y la inicial del apellido), tu
+          ciudad, la calificación y el texto.
+        </li>
       </ul>
+      <h2>Cookies y medición</h2>
+      <p>
+        Usamos herramientas de medición (Vercel Analytics y, cuando están activas, Google Analytics
+        y el píxel de Meta) para saber cuántas personas visitan la tienda, qué productos miran y
+        mejorar nuestros anuncios. Estas herramientas pueden usar cookies de tu navegador. No les
+        enviamos tu nombre, celular ni dirección. Puedes borrar o bloquear las cookies desde la
+        configuración de tu navegador.
+      </p>
       <h2>Finalidades</h2>
       <ul>
         <li>Gestionar, confirmar y entregar tu pedido, incluida la entrega a la transportadora.</li>

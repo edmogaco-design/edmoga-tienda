@@ -12,6 +12,7 @@ import { ImagenProducto } from "@/components/ImagenProducto";
 import { SelectorCantidad } from "@/components/Carrito";
 import { varianteDe } from "@/lib/carritoGuardado";
 import { useTienda } from "@/components/TiendaProvider";
+import { medir } from "@/lib/medicion";
 
 type Props = {
   /** Compra directa de un producto ("Comprar ahora"). Sin esto, se pide lo que hay en el carrito. */
@@ -80,6 +81,24 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
     const p = tienda.catalogo[i.slug];
     return p ? [{ ...p, variante: varianteDe(p, i.variante), cantidad: i.cantidad }] : [];
   });
+
+  const medidos = lineas.map((l) => ({ slug: l.slug, nombre: l.nombre, precio: l.precio, cantidad: l.cantidad }));
+  const valorProductos = lineas.reduce((s, l) => s + l.precio * l.cantidad, 0);
+
+  // Inicio del pedido: una vez, cuando ya se sabe qué lleva (el carrito se lee del navegador).
+  const inicioMedido = useRef(false);
+  const paraMedir = useRef({ medidos, valorProductos });
+  paraMedir.current = { medidos, valorProductos };
+  const hayLineas = medidos.length > 0;
+  useEffect(() => {
+    if (inicioMedido.current || !hayLineas) return;
+    const t = setTimeout(() => {
+      inicioMedido.current = true;
+      const { medidos: items, valorProductos: valor } = paraMedir.current;
+      medir({ tipo: "iniciar_pedido", items, valor });
+    }, 1500);
+    return () => clearTimeout(t);
+  }, [hayLineas]);
 
   const ciudades = departamento ? ciudadesDe(departamento) : [];
 
@@ -175,6 +194,7 @@ export function FormularioPedido({ directo, varianteDirecta, pagoEnLinea, transf
         setMensaje(json.error ?? "No pudimos procesar tu pedido.");
         return;
       }
+      medir({ tipo: "pedido_whatsapp", items: medidos, valor: valorProductos, codigo: json.codigo });
       if (json.transferencia) {
         setPagoTransf({ codigo: json.codigo, whatsapp: json.whatsapp, ...json.transferencia });
         setMensaje(`Pedido ${json.codigo} registrado. Transfiere y envíanos el comprobante para despacharlo.`);

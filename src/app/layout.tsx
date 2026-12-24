@@ -7,6 +7,7 @@ import { PiePagina } from "@/components/PiePagina";
 import { BotonWhatsApp } from "@/components/BotonWhatsApp";
 import { TiendaProvider } from "@/components/TiendaProvider";
 import { PanelCarrito } from "@/components/Carrito";
+import { Medicion } from "@/components/Medicion";
 import { aTarjeta } from "@/components/TarjetaProducto";
 import { envioGratisActivo } from "@/lib/pagos";
 import { catalogoVigente } from "@/lib/precios";
@@ -54,6 +55,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
           <BotonWhatsApp />
           <PanelCarrito />
         </TiendaProvider>
+        <Medicion />
       </body>
     </html>
   );
