@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-24 — www.edmoga.com lleva a edmoga.com [agente: Claude]
+- Redirección permanente (308) de www.edmoga.com a edmoga.com, conservando la ruta, para que Google vea una sola tienda y no dos copias.
+
 ## 2026-12-24 — Google Analytics y Pixel de Meta funcionando [agente: Claude]
 - La política de seguridad (CSP) bloqueaba los scripts de Google Analytics y del Pixel de Meta: ahora permite googletagmanager.com, google-analytics.com, connect.facebook.net y facebook.com. Sin esto no se medía nada aunque las variables estuvieran puestas.
 - En Vercel quedaron `NEXT_PUBLIC_GA4_ID` y `NEXT_PUBLIC_META_PIXEL_ID`; Web Analytics activo y tabla `resenas` creada en Supabase.

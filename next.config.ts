@@ -23,7 +23,11 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // Audífonos se unió a Tecnología el 2026-12-18.
   async redirects() {
-    return [{ source: "/categoria/audifonos", destination: "/categoria/tecnologia", permanent: true }];
+    return [
+      { source: "/categoria/audifonos", destination: "/categoria/tecnologia", permanent: true },
+      // Una sola dirección para Google: www.edmoga.com → edmoga.com.
+      { source: "/:path*", has: [{ type: "host", value: "www.edmoga.com" }], destination: "https://edmoga.com/:path*", permanent: true },
+    ];
   },
   async headers() {
     return [
