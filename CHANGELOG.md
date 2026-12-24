@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 2026-12-24 — Google Analytics y Pixel de Meta funcionando [agente: Claude]
+- La política de seguridad (CSP) bloqueaba los scripts de Google Analytics y del Pixel de Meta: ahora permite googletagmanager.com, google-analytics.com, connect.facebook.net y facebook.com. Sin esto no se medía nada aunque las variables estuvieran puestas.
+- En Vercel quedaron `NEXT_PUBLIC_GA4_ID` y `NEXT_PUBLIC_META_PIXEL_ID`; Web Analytics activo y tabla `resenas` creada en Supabase.
+
 ## 2026-12-23 — Arreglos de la auditoría de la tienda [agente: Claude]
 - Se quitó "Revisa el paquete antes de pagar" (inicio y política de envíos): muchas transportadoras no dejan abrir el paquete antes de pagar. Ahora dice que se paga en efectivo al recibir y que, si llega mal, se soluciona por WhatsApp con la garantía.
 - Buscador: si lo escrito no aparece tal cual, busca palabras parecidas ("cafetra" encuentra cafeteras, "audifnos" audífonos). Con pruebas en `src/lib/buscar.test.ts`.
