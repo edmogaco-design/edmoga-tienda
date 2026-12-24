@@ -27,7 +27,7 @@
 | Conectar Supabase en Vercel y correr `supabase/esquema.sql` | Dueño + Claude | hecho | 2026-11-09 |
 | Registro de ventas en Google Sheets (código) | Claude | hecho | 2026-11-09 |
 | Instalar `docs/google-sheets.gs` y poner `SHEETS_WEBHOOK_URL`/`SECRET` en Vercel | Dueño | hecho | 2026-11-09 |
-| www.edmoga.com → redirección a edmoga.com | Dueño + Claude | pendiente | |
+| www.edmoga.com → redirección a edmoga.com | Claude | hecho | 2026-12-24 |
 | 10 productos nuevos de Dropi en el catálogo | Claude | hecho | 2026-11-09 |
 | 20 productos de belleza femenina, secciones y galería de fotos | Claude | hecho | 2026-11-09 |
 | Aprobar precios de venta de los productos de belleza | Dueño | hecho | 2026-11-10 |
@@ -79,7 +79,7 @@
 | Aprobar en el preview las mejoras de interfaz y pasarlas a producción | Dueño | pendiente | |
 | Primera tanda: almohada cervical, cepillo eléctrico, patillera T9, pistola de masaje y repetidor wifi | Claude | en revisión | 2026-12-19 |
 | Aprobar precios de la primera tanda de 5 productos | Dueño | hecho | 2026-12-19 |
-| Pasar a producción la primera tanda de 5 productos | Dueño | pendiente | |
+| Pasar a producción la primera tanda de 5 productos | Dueño | hecho | 2026-12-24 |
 | Confirmar con el proveedor cómo se carga la pistola de masaje (2130445) y qué clavija trae el repetidor (2220315) | Dueño | pendiente | |
 | Filtros de papel tipo V60 x100 en Cafeteros (Dropi 2340912) | Claude | hecho | 2026-12-19 |
 | Carrito: una pestaña vieja borraba los productos recién publicados | Claude | en revisión | 2026-12-19 |
