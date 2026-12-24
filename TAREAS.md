@@ -84,3 +84,5 @@
 | Filtros de papel tipo V60 x100 en Cafeteros (Dropi 2340912) | Claude | hecho | 2026-12-19 |
 | Carrito: una pestaña vieja borraba los productos recién publicados | Claude | en revisión | 2026-12-19 |
 | Arreglos de la auditoría: texto del paquete, buscador con errores de escritura, descripciones para Google, fotos de Dropi guardadas en la tienda, precio de la picadora | Claude | hecho | 2026-12-23 |
+| Medición (Vercel Analytics, Pixel de Meta, GA4) y opiniones verificadas con aprobación en /admin (código) | Claude | hecho | 2026-12-23 |
+| Correr `supabase/esquema.sql` (tabla `resenas`), activar Analytics en Vercel y poner `NEXT_PUBLIC_META_PIXEL_ID` / `NEXT_PUBLIC_GA4_ID` | Dueño + Claude | pendiente | |

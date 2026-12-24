@@ -5,11 +5,13 @@ import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import { enlaceWhatsApp } from "@/lib/config";
 import { useTienda } from "@/components/TiendaProvider";
+import { medir } from "@/lib/medicion";
 
 type Respuesta = {
   estado?: string;
   codigo?: string;
   transaccion?: string | null;
+  total?: number;
   whatsapp?: string;
   error?: string;
 };
@@ -56,6 +58,23 @@ export function ResultadoPago() {
   useEffect(() => {
     void verificar();
   }, [verificar, intento]);
+
+  // Venta real: se mide una sola vez por orden, aunque recargue la página.
+  useEffect(() => {
+    if (r?.estado !== "APPROVED" || !r.total) return;
+    const total = r.total;
+    const marca = `edmoga-medido-${orden}`;
+    const t = setTimeout(() => {
+      try {
+        if (localStorage.getItem(marca)) return;
+        localStorage.setItem(marca, "1");
+      } catch {
+        /* sin almacenamiento: se mide igual */
+      }
+      medir({ tipo: "compra", valor: total, orden });
+    }, 1500);
+    return () => clearTimeout(t);
+  }, [r, orden]);
 
   // Pago aprobado de un pedido hecho desde el carrito: el carrito ya se compró, se vacía una vez.
   useEffect(() => {

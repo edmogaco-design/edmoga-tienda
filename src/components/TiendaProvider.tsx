@@ -3,6 +3,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 
 import type { Variantes } from "@/lib/catalogo";
+import { medir } from "@/lib/medicion";
 import { MAX_PRODUCTOS, carritoVisible, limitar, limpiarCarrito, limpiarFavoritos, mismo, type ItemCarrito } from "@/lib/carritoGuardado";
 
 /** Lo que el navegador necesita saber de cada producto. Los precios llegan del servidor. */
@@ -109,6 +110,8 @@ export function TiendaProvider({ productos, envioGratis, children }: { productos
           ? actual.map((i) => (mismo(i, slug, variante) ? { ...i, cantidad: limitar(i.cantidad + 1) } : i))
           : [...actual, { slug, ...(variante ? { variante } : {}), cantidad: 1 }],
       );
+      const p = catalogo[slug];
+      medir({ tipo: "agregar_carrito", item: { slug, nombre: p.nombre, precio: p.precio } });
       return true;
     },
     [catalogo, guardados],
