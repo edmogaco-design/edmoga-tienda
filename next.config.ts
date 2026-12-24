@@ -2,15 +2,18 @@ import type { NextConfig } from "next";
 
 // Bold (botón de pagos) carga su script y su checkout desde dominios *.bold.co.
 const BOLD = "https://*.bold.co";
+// Medición (src/components/Medicion.tsx): Google Analytics 4 y Pixel de Meta.
+const GOOGLE = "https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com";
+const META = "https://connect.facebook.net https://www.facebook.com";
 
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline' ${BOLD}` + (process.env.NODE_ENV === "development" ? " 'unsafe-eval'" : ""),
+  `script-src 'self' 'unsafe-inline' ${BOLD} ${GOOGLE} ${META}` + (process.env.NODE_ENV === "development" ? " 'unsafe-eval'" : ""),
   `style-src 'self' 'unsafe-inline' ${BOLD}`,
   "img-src 'self' data: blob: https:",
   `font-src 'self' data: ${BOLD}`,
-  `connect-src 'self' ${BOLD}`,
-  `frame-src ${BOLD}`,
+  `connect-src 'self' ${BOLD} ${GOOGLE} ${META}`,
+  `frame-src ${BOLD} ${META}`,
   "frame-ancestors 'none'",
   "base-uri 'self'",
   `form-action 'self' ${BOLD}`,
