@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CATEGORIAS, PRODUCTOS, obtenerProducto } from "@/lib/catalogo";
+import { CATEGORIAS, PRODUCTOS } from "@/lib/catalogo";
 import { SITE, enlaceWhatsApp, formatoCOP } from "@/lib/config";
 import { envioGratisActivo } from "@/lib/pagos";
 import { Confianza } from "@/components/Confianza";
@@ -11,6 +11,9 @@ import { BotonAgregar, BotonFavorito } from "@/components/Carrito";
 import { BotonComprar, ProveedorVariante, SelectorVariante } from "@/components/Variantes";
 import { agotado, unidadesDe } from "@/lib/existencias";
 import { catalogoVigente, productoVigente } from "@/lib/precios";
+import { resenasDe, resumenResenas } from "@/lib/resenas";
+import { Estrellas, FormularioResena } from "@/components/Resenas";
+import { MedirVista } from "@/components/Medicion";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -20,19 +23,32 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const p = obtenerProducto(slug);
+  const p = await productoVigente(slug);
   if (!p) return {};
+  const descripcion = descripcionGoogle(p.resumen, p.precio);
   return {
     title: p.nombre,
-    description: p.resumen,
+    description: descripcion,
     alternates: { canonical: `/producto/${p.slug}` },
     openGraph: {
       url: `/producto/${p.slug}`,
       title: `${p.nombre} | EDMOGA`,
-      description: p.resumen,
+      description: descripcion,
       images: p.imagenes.length ? [p.imagenes[0]] : undefined,
     },
   };
+}
+
+/** Texto que muestra Google bajo el título: qué es, precio y cómo se paga (máximo ~160 letras). */
+function descripcionGoogle(resumen: string, precio: number): string {
+  const base = resumen.trim().replace(/\.?$/, ".");
+  const extra = envioGratisActivo()
+    ? ` ${formatoCOP(precio)}. Pagas al recibir o en línea con envío gratis. Envíos a toda Colombia.`
+    : ` ${formatoCOP(precio)}. Pagas al recibir. Envíos a toda Colombia.`;
+  const corta = ` ${formatoCOP(precio)}. Pago contra entrega en toda Colombia.`;
+  if ((base + extra).length <= 160) return base + extra;
+  if ((base + corta).length <= 160) return base + corta;
+  return base;
 }
 
 function Check() {
@@ -54,7 +70,23 @@ export default async function FichaProducto({ params }: Props) {
   const seccion = (await catalogoVigente()).filter((x) => x.categoria === p.categoria);
   const pos = seccion.findIndex((x) => x.slug === p.slug);
   const relacionados = [...seccion.slice(pos + 1), ...seccion.slice(0, pos)].filter((x) => !agotado(x)).slice(0, 4);
-  // Datos estructurados (schema.org). Sin calificaciones: la tienda todavía no recoge reseñas.
+  // Solo opiniones reales y aprobadas por el dueño (compras verificadas).
+  const resenas = await resenasDe(p.slug);
+  const resumen = resumenResenas(resenas);
+  // Datos estructurados (schema.org). La calificación solo aparece si hay opiniones aprobadas.
+  const calificacion =
+    resumen.cantidad > 0
+      ? {
+          aggregateRating: { "@type": "AggregateRating", ratingValue: resumen.promedio, reviewCount: resumen.cantidad, bestRating: 5, worstRating: 1 },
+          review: resenas.slice(0, 5).map((r) => ({
+            "@type": "Review",
+            author: { "@type": "Person", name: r.nombre },
+            datePublished: r.creado.slice(0, 10),
+            reviewBody: r.texto,
+            reviewRating: { "@type": "Rating", ratingValue: r.estrellas, bestRating: 5, worstRating: 1 },
+          })),
+        }
+      : {};
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -66,6 +98,7 @@ export default async function FichaProducto({ params }: Props) {
         sku: String(p.dropiId),
         category: p.categoria,
         url,
+        ...calificacion,
         offers: {
           "@type": "Offer",
           url,
@@ -96,6 +129,7 @@ export default async function FichaProducto({ params }: Props) {
         // "<" escapado para que ningún texto del catálogo pueda cerrar la etiqueta.
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
+      <MedirVista item={{ slug: p.slug, nombre: p.nombre, precio: p.precio }} />
       <nav aria-label="Ruta" className="text-sm text-muted">
         <Link href="/" className="inline-block py-2 hover:underline">
           Inicio
@@ -118,6 +152,12 @@ export default async function FichaProducto({ params }: Props) {
         <div className="min-w-0 md:row-span-2">
           <div className="md:sticky md:top-[136px]">
             <h1 className="text-[28px] font-extrabold leading-[1.1] text-ink sm:text-[34px]">{p.nombre}</h1>
+            {resumen.cantidad > 0 && (
+              <a href="#opiniones" className="mt-2 inline-flex min-h-11 items-center gap-2 text-sm text-body underline-offset-4 hover:underline">
+                <Estrellas valor={resumen.promedio} tamano="h-4 w-4" />
+                {resumen.promedio.toLocaleString("es-CO")} · {resumen.cantidad} {resumen.cantidad === 1 ? "opinión" : "opiniones"}
+              </a>
+            )}
             <p className="mt-2 text-base text-body">{p.resumen}</p>
             <p className="mt-4 font-titulos text-[34px] font-extrabold leading-none text-primary">{formatoCOP(p.precio)}</p>
 
@@ -178,6 +218,46 @@ export default async function FichaProducto({ params }: Props) {
               <p className="mt-2">{p.garantia}</p>
               {p.invima && <p className="mt-1">Registro INVIMA: {p.invima}</p>}
             </div>
+          </section>
+
+          <section id="opiniones" aria-labelledby="titulo-opiniones" className="scroll-mt-28 border-t border-hairline py-7">
+            <h2 id="titulo-opiniones" className="text-xl font-bold text-ink">
+              Opiniones de clientes
+            </h2>
+            {resumen.cantidad > 0 ? (
+              <>
+                <p className="mt-2 flex items-center gap-2 text-base text-body">
+                  <Estrellas valor={resumen.promedio} />
+                  <span>
+                    <strong className="text-ink">{resumen.promedio.toLocaleString("es-CO")}</strong> de 5 · {resumen.cantidad}{" "}
+                    {resumen.cantidad === 1 ? "opinión" : "opiniones"} de compras verificadas
+                  </span>
+                </p>
+                <ul className="mt-4 divide-y divide-hairline">
+                  {resenas.slice(0, 20).map((r) => (
+                    <li key={r.id} className="py-4">
+                      <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                        <Estrellas valor={r.estrellas} tamano="h-4 w-4" />
+                        <span className="sr-only">{r.estrellas} de 5 estrellas.</span>
+                        <span className="font-bold text-ink">{r.nombre}</span>
+                        <span className="text-sm text-muted">
+                          {r.ciudad} · {new Date(r.creado).toLocaleDateString("es-CO", { month: "long", year: "numeric" })}
+                        </span>
+                      </p>
+                      <p className="mt-1.5 max-w-prose text-base leading-relaxed text-body">{r.texto}</p>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : (
+              <p className="mt-2 text-base text-body">Todavía no hay opiniones. ¿Ya lo compraste? Sé el primero en contarnos.</p>
+            )}
+            <details className="mt-4">
+              <summary className="inline-flex min-h-11 cursor-pointer items-center font-bold text-primary underline underline-offset-4">
+                Deja tu opinión
+              </summary>
+              <FormularioResena slug={p.slug} />
+            </details>
           </section>
         </div>
       </div>

@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## 2026-12-23 — Arreglos de la auditoría de la tienda [agente: Claude]
+- Se quitó "Revisa el paquete antes de pagar" (inicio y política de envíos): muchas transportadoras no dejan abrir el paquete antes de pagar. Ahora dice que se paga en efectivo al recibir y que, si llega mal, se soluciona por WhatsApp con la garantía.
+- Buscador: si lo escrito no aparece tal cual, busca palabras parecidas ("cafetra" encuentra cafeteras, "audifnos" audífonos). Con pruebas en `src/lib/buscar.test.ts`.
+- Descripción para Google de cada producto: resumen, precio y forma de pago (antes solo una frase corta).
+- Las 316 fotos que se cargaban desde los servidores de Dropi quedan guardadas en `public/productos/dropi` (webp, 9,8 MB) con miniatura: no se rompen si Dropi las cambia y cargan más rápido. Script `npm run fotos` para los productos nuevos.
+- Picadora manual de presión: $60.000 → $59.900, como el resto de precios.
+
+## 2026-12-23 — Medición de visitas y opiniones de clientes [agente: Claude]
+- Medición: Vercel Analytics (visitas) y, si se configuran `NEXT_PUBLIC_META_PIXEL_ID` y `NEXT_PUBLIC_GA4_ID`, Pixel de Meta y Google Analytics 4. Eventos: ver producto, agregar al carrito, iniciar pedido, pedido enviado a WhatsApp (Lead) y pago aprobado con Bold (Purchase). No se envían nombre, celular ni dirección. Lógica en `src/lib/medicion.ts`.
+- Opiniones: sección "Opiniones de clientes" en cada ficha. Solo opina quien compró: código del pedido (EDM-…) más el celular, comprobados en la tabla `pedidos`, y el pedido debe incluir ese producto. Quedan pendientes hasta que el dueño las publica o rechaza en /admin. Se muestra el nombre con la inicial del apellido y la ciudad del pedido. Con opiniones aprobadas, la ficha muestra el promedio y Google recibe la calificación (schema.org). 5 intentos por hora por IP.
+- Tabla nueva `resenas` en `supabase/esquema.sql`. La política de datos explica la medición y las opiniones.
+
 ## 2026-12-19 — El carrito ya no pierde productos nuevos con dos pestañas abiertas [agente: Claude]
 - Una pestaña abierta antes de publicar un producto lo borraba del carrito compartido cuando se agregaba en otra. Ahora conserva lo que no conoce (productos, opciones y favoritos) sin mostrarlo.
 - Al abrir la página se sigue quitando lo que ya no está a la venta. La lógica pasa a `src/lib/carritoGuardado.ts`, con pruebas.

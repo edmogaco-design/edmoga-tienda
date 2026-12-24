@@ -8,6 +8,7 @@ import { COOKIE_ADMIN, HORAS_SESION, claveCorrecta, crearSesion, sesionValida } 
 import { PRODUCTOS } from "@/lib/catalogo";
 import { ETIQUETA_PRECIOS, PRECIO_MAX, PRECIO_MIN, guardarPrecio, preciosCambiados } from "@/lib/precios";
 import { limitado } from "@/lib/unaVez";
+import { ETIQUETA_RESENAS, moderarResena } from "@/lib/resenas";
 
 export async function entrar(formData: FormData): Promise<void> {
   const ip = (await headers()).get("x-forwarded-for")?.split(",")[0]?.trim() || "local";
@@ -64,4 +65,28 @@ export async function cambiarPrecio(formData: FormData): Promise<void> {
   revalidateTag(ETIQUETA_PRECIOS);
   revalidatePath("/", "layout");
   redirect(`/admin?ok=${slug}#${slug}`);
+}
+
+const moderacion = z.object({
+  id: z.coerce.number().int().positive(),
+  estado: z.enum(["aprobada", "rechazada"]),
+});
+
+export async function moderar(formData: FormData): Promise<void> {
+  if (!sesionValida((await cookies()).get(COOKIE_ADMIN)?.value)) redirect("/admin");
+
+  const r = moderacion.safeParse({ id: formData.get("id"), estado: formData.get("estado") });
+  if (!r.success) redirect("/admin?error=resena");
+  try {
+    await moderarResena(r.data.id, r.data.estado);
+  } catch (e) {
+    console.error("admin_resena_no_moderada", { id: r.data.id, error: String(e) });
+    redirect("/admin?error=resena");
+  }
+  console.info("admin_resena_moderada", r.data);
+
+  // La ficha del producto muestra la opinión aprobada de inmediato.
+  revalidateTag(ETIQUETA_RESENAS);
+  revalidatePath("/", "layout");
+  redirect(`/admin?resena=${r.data.estado}#opiniones`);
 }
