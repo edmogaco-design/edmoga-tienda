@@ -86,3 +86,5 @@
 | Arreglos de la auditoría: texto del paquete, buscador con errores de escritura, descripciones para Google, fotos de Dropi guardadas en la tienda, precio de la picadora | Claude | hecho | 2026-12-23 |
 | Medición (Vercel Analytics, Pixel de Meta, GA4) y opiniones verificadas con aprobación en /admin (código) | Claude | hecho | 2026-12-23 |
 | Correr `supabase/esquema.sql` (tabla `resenas`), activar Analytics en Vercel y poner `NEXT_PUBLIC_META_PIXEL_ID` / `NEXT_PUBLIC_GA4_ID` | Dueño + Claude | hecho | 2026-12-24 |
+| Verificación del dominio en Meta: etiqueta por `META_DOMAIN_VERIFICATION` (código) | Claude | hecho | 2026-12-25 |
+| Crear portafolio comercial de Meta, copiar el código de verificación del dominio, ponerlo en Vercel y volver a desplegar | Dueño + Claude | pendiente | — |

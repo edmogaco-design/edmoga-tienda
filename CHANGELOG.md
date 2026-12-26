@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-25 — Verificación del dominio para Meta [agente: Claude]
+- Si se configura `META_DOMAIN_VERIFICATION`, la tienda publica la etiqueta `facebook-domain-verification` para que Meta compruebe que edmoga.com es del negocio (necesario para anunciar y medir bien). Sin la variable no se agrega nada.
+
 ## 2026-12-24 — www.edmoga.com lleva a edmoga.com [agente: Claude]
 - Redirección permanente (308) de www.edmoga.com a edmoga.com, conservando la ruta, para que Google vea una sola tienda y no dos copias.
 
