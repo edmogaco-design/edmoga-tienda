@@ -20,6 +20,9 @@ const texto = Atkinson_Hyperlegible({
   weight: ["400", "700"],
   display: "swap",
 });
+// Código que da Meta (Configuración del negocio → Seguridad de la marca → Dominios) para verificar edmoga.com.
+const verificacionMeta = (process.env.META_DOMAIN_VERIFICATION ?? "").replace(/[^a-z0-9]/gi, "");
+
 const titulos = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
@@ -35,6 +38,7 @@ export const metadata: Metadata = {
     url: SITE.url,
   },
   robots: { index: true, follow: true },
+  ...(verificacionMeta && { verification: { other: { "facebook-domain-verification": verificacionMeta } } }),
 };
 
 export const viewport: Viewport = { themeColor: "#162944" };
