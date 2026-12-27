@@ -30,7 +30,7 @@ export function GaleriaProducto({ imagenes, alt, variantes }: { imagenes: string
                 aria-current={i === actual}
                 className={`block rounded-[16px] border-2 ${i === actual ? "border-primary" : "border-transparent"}`}
               >
-                <ImagenProducto src={src} alt="" className="h-16 w-16 sm:h-20 sm:w-20" sizes="80px" />
+                <ImagenProducto src={src} alt="" className="h-16 w-16 bg-white sm:h-20 sm:w-20" sizes="80px" completa />
               </button>
             </li>
           ))}
