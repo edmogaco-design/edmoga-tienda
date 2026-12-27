@@ -88,3 +88,4 @@
 | Correr `supabase/esquema.sql` (tabla `resenas`), activar Analytics en Vercel y poner `NEXT_PUBLIC_META_PIXEL_ID` / `NEXT_PUBLIC_GA4_ID` | Dueño + Claude | hecho | 2026-12-24 |
 | Verificación del dominio en Meta: etiqueta por `META_DOMAIN_VERIFICATION` (código) | Claude | hecho | 2026-12-25 |
 | Crear portafolio comercial de Meta, copiar el código de verificación del dominio, ponerlo en Vercel y volver a desplegar | Dueño + Claude | pendiente | — |
+| Fotos de producto sin recortes (19 portadas y miniaturas de la galería) | Claude | hecho | 2026-12-26 |
