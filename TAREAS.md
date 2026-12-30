@@ -91,4 +91,4 @@
 | Fotos de producto sin recortes (19 portadas y miniaturas de la galería) | Claude | hecho | 2026-12-26 |
 | Medidas del proveedor en 20 productos de Casa, Niños y Mascotas | Claude | hecho | 2026-12-29 |
 | Medidas pendientes: 22 productos sin medidas en Dropi (siguen con el aviso de WhatsApp) | Dueño | pendiente | |
-| Lámpara solar con panel (Dropi 150931) ya no aparece en Dropi: confirmar si se oculta | Dueño | pendiente | |
+| Lámpara solar con panel (Dropi 150931) oculta: ya no aparece en Dropi | Claude | hecho | 2026-12-29 |

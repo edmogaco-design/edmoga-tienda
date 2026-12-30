@@ -1869,6 +1869,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $30.000
     slug: "lampara-solar-con-panel-exterior",
+    // Oculto: el producto ya no aparece en Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 150931,
     nombre: "Lámpara solar con panel para exterior",
     resumen: "Lámpara con panel solar para iluminar exteriores.",
