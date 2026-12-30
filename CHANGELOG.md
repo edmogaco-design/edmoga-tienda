@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 2026-12-26 — Fotos de producto sin recortes [agente: Claude]
+- 19 fotos principales (aspiradora 2 en 1, ambientadores, perchero doble, cosmetiquera, botella shaker, lámparas, entre otras) recortaban el producto al pasarlo a cuadrado: ahora muestran la foto completa del proveedor dentro de la tarjeta. Script `scripts/portadas-tarjeta.mjs` para rehacerlas.
+- Las miniaturas de la galería de la ficha muestran cada foto entera, sin cortarla.
+- Medidas reales del proveedor (leídas en Dropi) en 20 productos de Casa, Niños y Mascotas: zapatero (170 x 60 cm), espejo decorativo (cuadros de 15 x 15 cm), maleta para mascotas (40 x 30 cm), juguetes y más; también si traen pilas y la edad recomendada.
+- Carro monster: son 3 carros, no 1 (así lo vende Dropi). Juguete rascador: combo de rascador y juguete con cuerda.
+
 ## 2026-12-25 — Verificación del dominio para Meta [agente: Claude]
 - Si se configura `META_DOMAIN_VERIFICATION`, la tienda publica la etiqueta `facebook-domain-verification` para que Meta compruebe que edmoga.com es del negocio (necesario para anunciar y medir bien). Sin la variable no se agrega nada.
 

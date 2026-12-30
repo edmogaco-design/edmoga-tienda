@@ -1588,7 +1588,7 @@ const CATALOGO: Producto[] = [
     nombre: "Mini aspiradora portátil hogar y carro",
     resumen: "Aspiradora de mano pequeña para la casa y el carro.",
     descripcion:
-      "Úsala en la silla del carro, el escritorio o los rincones de la casa. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Úsala en la silla del carro, el escritorio o los rincones de la casa. Mide 16,2 x 5 x 9,2 cm, así que cabe en la guantera o en un cajón. Es inalámbrica, aspira y sopla, y trae accesorios para rincones.",
     precio: 34900,
     beneficios: [
       "Portátil",
@@ -1626,7 +1626,7 @@ const CATALOGO: Producto[] = [
     nombre: "Espejo decorativo cuadrado para hogar",
     resumen: "Espejo decorativo de cuadros para la pared de tu sala o alcoba.",
     descripcion:
-      "Un espejo formado por cuadros que decora la pared y refleja la luz. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Un espejo formado por cuadros que decora la pared y refleja la luz. Ojo con el tamaño: cada cuadro mide 15 x 15 cm. Son de acrílico con adhesivo atrás, se pegan en paredes, puertas o armarios sin taladro.",
     precio: 34900,
     beneficios: [
       "Diseño de cuadros",
@@ -1683,7 +1683,7 @@ const CATALOGO: Producto[] = [
     nombre: "Zapatero perchero organizador cinco niveles",
     resumen: "Zapatero de 5 niveles con perchero para la entrada.",
     descripcion:
-      "Guarda los zapatos abajo y cuelga bolsos y chaquetas arriba. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Guarda los zapatos abajo y cuelga bolsos y chaquetas arriba. Mide aprox. 170 x 60 cm (alto x ancho). Estructura metálica negra.",
     precio: 99900,
     beneficios: [
       "5 niveles",
@@ -1702,7 +1702,7 @@ const CATALOGO: Producto[] = [
     nombre: "Dispensador de jabón 3 en 1 organizador",
     resumen: "Dispensador de jabón con espacio para esponja y cepillo.",
     descripcion:
-      "Ten el jabón, la esponja y el cepillo juntos al lado del lavaplatos. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Ten el jabón, la esponja y el cepillo juntos al lado del lavaplatos. Mide 19 x 18 x 13 cm y pesa 220 g. En acero inoxidable; el depósito de jabón es de unos 325 ml.",
     precio: 44900,
     beneficios: [
       "3 en 1",
@@ -1892,7 +1892,7 @@ const CATALOGO: Producto[] = [
     nombre: "Lámpara proyector astronauta de galaxia",
     resumen: "Proyector en forma de astronauta con efecto de galaxia.",
     descripcion:
-      "Proyecta un efecto de galaxia en el techo o la pared de la habitación. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Proyecta un efecto de galaxia en el techo o la pared de la habitación. Mide aprox. 12 x 24 cm. Trae control remoto (usa 2 pilas AAA, no incluidas), cable USB y apagado automático a los 45 o 90 minutos.",
     precio: 110900,
     beneficios: [
       "Efecto de galaxia",
@@ -1949,7 +1949,7 @@ const CATALOGO: Producto[] = [
     nombre: "Guitarra de juguete infantil",
     resumen: "Guitarra de juguete de colores para jugar a ser músico.",
     descripcion:
-      "Guitarra de juguete para cantar, imaginar y jugar. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Guitarra de juguete para cantar, imaginar y jugar. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Mide 49 x 14 x 3 cm. En plástico, desde 3 años.",
     precio: 71900,
     beneficios: [
       "Diseño colorido",
@@ -2006,7 +2006,7 @@ const CATALOGO: Producto[] = [
     nombre: "Elefante interactivo musical de juguete",
     resumen: "Elefante de juguete interactivo con música.",
     descripcion:
-      "Un elefante de colores vivos con música. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Un elefante de colores vivos con música. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Mide 12 cm de alto, 7,5 cm de ancho y 17 cm de largo. Camina, tiene luces y cuerda para guiarlo. Trae las pilas (2 AA). Desde 3 años.",
     precio: 57900,
     beneficios: [
       "Con música",
@@ -2025,7 +2025,7 @@ const CATALOGO: Producto[] = [
     nombre: "Walkie talkies de juguete infantiles",
     resumen: "Par de boquitoquis de juguete para jugar en pareja.",
     descripcion:
-      "Para jugar a exploradores y agentes con amigos o hermanos. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Para jugar a exploradores y agentes con amigos o hermanos. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Cada uno mide 19 x 7 x 3 cm y tiene un alcance aproximado de 30 m al aire libre. Traen las pilas (3 AA cada uno). Desde 3 años.",
     precio: 64900,
     beneficios: [
       "Vienen en par",
@@ -2044,7 +2044,7 @@ const CATALOGO: Producto[] = [
     nombre: "Set de hockey infantil con disco",
     resumen: "Set de hockey de juguete con palos y disco.",
     descripcion:
-      "Arma un partido en casa, el patio o el parque. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Arma un partido en casa, el patio o el parque. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Cada palo mide 66 x 18 cm y el disco 5,5 cm de diámetro. Trae 2 palos y 1 disco. Desde 3 años.",
     precio: 86900,
     beneficios: [
       "Con palos y disco",
@@ -2101,7 +2101,7 @@ const CATALOGO: Producto[] = [
     nombre: "Dinosaurio con huevo interactivo",
     resumen: "Dinosaurio rex interactivo con huevo.",
     descripcion:
-      "Un dinosaurio de colores con su huevo para crear aventuras. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Un dinosaurio de colores con su huevo para crear aventuras. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Mide 22,5 x 20,5 x 11 cm. Con un poco de agua echa vapor por la cabeza, tiene luces y sonido, y del huevo sale un mini dinosaurio. Trae las pilas (3 AA). Desde 3 años.",
     precio: 136900,
     beneficios: [
       "Juguete interactivo",
@@ -2120,7 +2120,7 @@ const CATALOGO: Producto[] = [
     nombre: "Set de avión y carro de bomberos",
     resumen: "Set de juguete con avión y carros de bomberos.",
     descripcion:
-      "Avión y vehículos para inventar rescates y viajes. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Avión y vehículos para inventar rescates y viajes. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. El set mide 35,5 x 26 cm. Tiene piezas pequeñas: desde 3 años.",
     precio: 48900,
     beneficios: [
       "Varios vehículos",
@@ -2139,7 +2139,7 @@ const CATALOGO: Producto[] = [
     nombre: "Kit de maquillaje infantil de juguete",
     resumen: "Kit de maquillaje de juguete con diseño de unicornio.",
     descripcion:
-      "Un kit colorido para jugar al salón de belleza. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Un kit colorido para jugar al salón de belleza. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Mide 22 x 15 x 3 cm. El maquillaje no es tóxico y sale con agua y jabón. Desde 5 años.",
     precio: 43900,
     beneficios: [
       "Diseño de unicornio",
@@ -2175,16 +2175,16 @@ const CATALOGO: Producto[] = [
     slug: "carro-monster-racing-de-juguete",
     dropiId: 1945533,
     nombre: "Carro monster racing de juguete",
-    resumen: "Carro monster de juguete con llantas grandes.",
+    resumen: "Set de 3 carros monster de juguete con llantas grandes.",
     descripcion:
-      "Carro todoterreno para carreras en casa o en el patio. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Carros todoterreno para carreras en casa o en el patio. Úsalos con supervisión de un adulto y revisa la edad recomendada en el empaque. Son 3 carros (azul, amarillo y naranja) de 12 x 8 x 8 cm cada uno. Funcionan por fricción: se empujan y salen solos, sin pilas. Desde 3 años.",
     precio: 86900,
     beneficios: [
       "Llantas grandes",
       "Estilo monster",
       "Para jugar a las carreras",
     ],
-    incluye: ["1 carro monster de juguete"],
+    incluye: ["3 carros monster de juguete"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Niños",
     imagenes: ["/productos/carro-monster-racing-de-juguete.webp", "/productos/dropi/1945533-49dbd1d0a5.webp"],
@@ -2196,7 +2196,7 @@ const CATALOGO: Producto[] = [
     nombre: "Burbujero cámara de juguete",
     resumen: "Burbujero con forma de cámara de video.",
     descripcion:
-      "Haz burbujas en el parque, el patio o una fiesta. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Haz burbujas en el parque, el patio o una fiesta. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Mide 24 x 7 x 4 cm. Desde 3 años.",
     precio: 35900,
     beneficios: [
       "Forma de cámara",
@@ -2215,7 +2215,7 @@ const CATALOGO: Producto[] = [
     nombre: "Teléfono celular musical de juguete",
     resumen: "Teléfono de juguete musical con tapa.",
     descripcion:
-      "Un teléfono con música para jugar a hacer llamadas. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Un teléfono con música para jugar a hacer llamadas. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Mide 8 x 4,5 x 2 cm cerrado y 14 x 4 x 2 cm abierto. Trae las pilas. Desde 3 años.",
     precio: 34900,
     beneficios: [
       "Con música",
@@ -2253,7 +2253,7 @@ const CATALOGO: Producto[] = [
     nombre: "Carro de policía de juguete",
     resumen: "Carro de policía de juguete.",
     descripcion:
-      "Una patrulla para inventar persecuciones y rescates. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Una patrulla para inventar persecuciones y rescates. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Mide 7 cm de alto, 8 cm de ancho y 19,5 cm de largo. No usa pilas. Desde 3 años.",
     precio: 34900,
     beneficios: [
       "Diseño de patrulla",
@@ -2272,7 +2272,7 @@ const CATALOGO: Producto[] = [
     nombre: "Dinosaurio inflable de juguete infantil",
     resumen: "Dinosaurio inflable para jugar o decorar fiestas.",
     descripcion:
-      "Ínflalo para jugar o ambientar una fiesta de dinosaurios. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Ínflalo para jugar o ambientar una fiesta de dinosaurios. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Inflado mide 72 x 28 cm. En vinilo PVC. Desde 3 años.",
     precio: 34900,
     beneficios: [
       "Inflable",
@@ -2405,7 +2405,7 @@ const CATALOGO: Producto[] = [
     nombre: "Bebedero comedero para mascota 4 en 1",
     resumen: "Botella 4 en 1 con agua y comida para el paseo.",
     descripcion:
-      "Lleva el agua y la comida de tu mascota en un solo accesorio. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Lleva el agua y la comida de tu mascota en un solo accesorio. La botella guarda 500 ml de agua; trae tazón, pala y un rollo de 15 bolsas para recoger, y un botón que bloquea el agua para que no se derrame.",
     precio: 77900,
     beneficios: [
       "4 en 1",
@@ -2538,7 +2538,7 @@ const CATALOGO: Producto[] = [
     nombre: "Maleta transportadora para mascotas",
     resumen: "Morral para llevar a tu mascota pequeña.",
     descripcion:
-      "Lleva a tu gato o perro pequeño en paseos y visitas al veterinario. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Lleva a tu gato o perro pequeño en paseos y visitas al veterinario. Mide 40 x 30 cm, para mascotas pequeñas.",
     precio: 158900,
     beneficios: [
       "Tipo morral",
@@ -2671,7 +2671,7 @@ const CATALOGO: Producto[] = [
     nombre: "Rompecabezas comedero para perros y gatos",
     resumen: "Juguete que suelta comida mientras tu mascota juega.",
     descripcion:
-      "Pon croquetas o premios adentro y deja que tu mascota los saque jugando. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Pon croquetas o premios adentro y deja que tu mascota los saque jugando. Mide 16,4 cm de diámetro y 11,2 cm de alto; pesa 260 g.",
     precio: 72900,
     beneficios: [
       "Para croquetas o premios",
@@ -2690,14 +2690,14 @@ const CATALOGO: Producto[] = [
     nombre: "Juguete rascador con pelota para gato",
     resumen: "Rascador circular con pelota para tu gato.",
     descripcion:
-      "Tu gato puede rascar y jugar con la pelota en un mismo juguete. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Combo 2 en 1: un rascador circular con pelota adentro y un juguete con pelota y cuerda para que persiga y cace. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
     precio: 45900,
     beneficios: [
       "Rascador y juego",
       "Con pelota",
       "Forma circular",
     ],
-    incluye: ["1 rascador con pelota"],
+    incluye: ["1 rascador circular con pelota", "1 juguete con pelota y cuerda"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Mascotas",
     imagenes: ["/productos/juguete-rascador-con-pelota-para-gato.webp", "/productos/galeria/juguete-rascador-con-pelota-para-gato-1.webp"],
