@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-29 — Lámpara solar oculta [agente: Claude]
+- La lámpara solar con panel para exterior se oculta de la tienda: el producto ya no aparece en Dropi y no se podría enviar.
+
 ## 2026-12-26 — Fotos de producto sin recortes [agente: Claude]
 - 19 fotos principales (aspiradora 2 en 1, ambientadores, perchero doble, cosmetiquera, botella shaker, lámparas, entre otras) recortaban el producto al pasarlo a cuadrado: ahora muestran la foto completa del proveedor dentro de la tarjeta. Script `scripts/portadas-tarjeta.mjs` para rehacerlas.
 - Las miniaturas de la galería de la ficha muestran cada foto entera, sin cortarla.
