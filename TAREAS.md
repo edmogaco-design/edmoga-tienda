@@ -90,5 +90,7 @@
 | Crear portafolio comercial de Meta, copiar el código de verificación del dominio, ponerlo en Vercel y volver a desplegar | Dueño + Claude | pendiente | — |
 | Fotos de producto sin recortes (19 portadas y miniaturas de la galería) | Claude | hecho | 2026-12-26 |
 | Medidas del proveedor en 20 productos de Casa, Niños y Mascotas | Claude | hecho | 2026-12-29 |
+| Revisar catálogo contra Dropi: 36 ocultos, 22 nuevos, 19 agotados | Claude | hecho | 2026-12-29 |
+| Repetir la revisión contra Dropi cada mes (los proveedores retiran productos sin aviso) | Claude | pendiente | |
 | Medidas pendientes: 22 productos sin medidas en Dropi (siguen con el aviso de WhatsApp) | Dueño | pendiente | |
 | Lámpara solar con panel (Dropi 150931) oculta: ya no aparece en Dropi | Claude | hecho | 2026-12-29 |
