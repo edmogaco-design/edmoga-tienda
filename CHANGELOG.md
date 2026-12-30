@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2026-12-29 — Catálogo limpio contra Dropi y 22 productos nuevos [agente: Claude]
+- Se revisaron en Dropi los 313 productos y opciones del catálogo. 36 que el proveedor desactivó, archivó o volvió privados se ocultan de la tienda (cepillo secador, cosmetiquera, fuente para gatos, parlantes Movisun, power bank, bloques magnéticos, entre otros).
+- 22 productos nuevos los reemplazan, del mismo tipo, activos y con buen inventario en Dropi: cepillo secador 5 en 1, masajeadores faciales, mini aspiradora sopladora, lámparas (LED con control, cristal, solar de camping, medusa con parlante), rodillo quita pelos, fuente de agua de 2 L, kit de peluquería para mascotas, picador 9 en 1, exprimidor eléctrico, jarra cuello de cisne, rueda abdominal, mini bandas, parlante JBK-S7, power bank magnético RECCI, bloques magnéticos, computador infantil, estante de baño y canasta colgante. Precio ≈ 1,8 veces el costo, fotos guardadas en la tienda y portada en modo tarjeta.
+- 19 referencias sin unidades en Dropi (proteínas, picadoras, almohada cervical, bebedero 4 en 1, entre otras) se muestran como Agotado.
+- Espejo decorativo: aclarado que son 10 cuadros de 15 x 15 cm.
+- Portadas de sección: Cafeteros ahora muestra la cafetera moka y Mascotas el cepillo de vapor (los anteriores salieron de Dropi).
+
 ## 2026-12-29 — Lámpara solar oculta [agente: Claude]
 - La lámpara solar con panel para exterior se oculta de la tienda: el producto ya no aparece en Dropi y no se podría enviar.
 
