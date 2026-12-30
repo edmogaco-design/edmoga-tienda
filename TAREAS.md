@@ -95,3 +95,6 @@
 | Ocultar los 20 productos agotados y agregar medidas a 6 productos | Claude | hecho | 2026-12-29 |
 | Medidas pendientes: 13 productos sin medidas en Dropi (siguen con el aviso de WhatsApp); medirlos al recibir una muestra o pedirlas al proveedor | Dueño | pendiente | |
 | Lámpara solar con panel (Dropi 150931) oculta: ya no aparece en Dropi | Claude | hecho | 2026-12-29 |
+| Auditoría de seguridad (18 puntos) y librerías actualizadas | Claude | hecho | 2026-12-30 |
+| Crear `CRON_SECRET` en Vercel (clave larga al azar) | Dueño | pendiente | |
+| Pasar a next 16 y zod 4 | Claude | pendiente | |
