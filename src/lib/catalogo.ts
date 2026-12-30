@@ -318,6 +318,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $30.000
     slug: "cepillo-secador-5-en-1",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2220207,
     nombre: "Cepillo secador 5 en 1",
     resumen: "Seca, alisa y da volumen a tu cabello en un solo paso.",
@@ -392,6 +394,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $12.000
     slug: "depiladora-femenina-mini-recargable",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2312703,
     nombre: "Depiladora femenina mini recargable",
     resumen: "Retira el vello de cara, axilas y piernas sin dolor, donde estés.",
@@ -520,6 +524,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $42.000
     slug: "cosmetiquera-con-espejo-y-divisiones",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2307136,
     nombre: "Cosmetiquera con espejo y divisiones",
     resumen: "Lleva tu maquillaje ordenado, con espejo y divisiones ajustables.",
@@ -671,6 +677,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $21.500
     slug: "masajeador-facial",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 1739192,
     nombre: "Masajeador facial",
     resumen: "Masajea tu rostro en casa para una piel que se siente más firme y descansada.",
@@ -722,6 +730,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $18.000
     slug: "rodillo-de-jade-facial",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 1903612,
     nombre: "Rodillo de jade facial",
     resumen: "Rodillo de piedra para masajear el rostro y relajar la piel.",
@@ -828,6 +838,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $40.000 (precio sugerido $54.900)
     slug: "cafetera-metodo-chemex-600ml",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2286133,
     nombre: "Cafetera método tipo Chemex 600 ml",
     resumen: "Prepara café filtrado a mano, con cuerpo de vidrio y cuello de madera.",
@@ -1584,6 +1596,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $14.000
     slug: "mini-aspiradora-portatil-hogar-y-carro",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 1775075,
     nombre: "Mini aspiradora portátil hogar y carro",
     resumen: "Aspiradora de mano pequeña para la casa y el carro.",
@@ -1626,14 +1640,14 @@ const CATALOGO: Producto[] = [
     nombre: "Espejo decorativo cuadrado para hogar",
     resumen: "Espejo decorativo de cuadros para la pared de tu sala o alcoba.",
     descripcion:
-      "Un espejo formado por cuadros que decora la pared y refleja la luz. Ojo con el tamaño: cada cuadro mide 15 x 15 cm. Son de acrílico con adhesivo atrás, se pegan en paredes, puertas o armarios sin taladro.",
+      "Son 10 cuadros de espejo que juntos decoran la pared y reflejan la luz. Ojo con el tamaño: cada cuadro mide 15 x 15 cm. Son de acrílico con adhesivo atrás, se pegan en paredes, puertas o armarios sin taladro.",
     precio: 34900,
     beneficios: [
       "Diseño de cuadros",
       "Decora salas y alcobas",
       "Refleja la luz del espacio",
     ],
-    incluye: ["Espejo decorativo de cuadros"],
+    incluye: ["10 cuadros de espejo de 15 x 15 cm"],
     garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
     categoria: "Casa",
     imagenes: ["/productos/espejo-decorativo-cuadrado-para-hogar.webp", "/productos/galeria/espejo-decorativo-cuadrado-para-hogar-1.webp"],
@@ -1793,6 +1807,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $33.000
     slug: "tendedero-organizador-de-ropa",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2383756,
     nombre: "Tendedero organizador de ropa",
     resumen: "Perchero con ruedas y repisas para colgar y organizar ropa.",
@@ -1831,6 +1847,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $28.000
     slug: "lampara-led-de-pared-recargable",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 1899271,
     nombre: "Lámpara LED de pared recargable",
     resumen: "Lámpara LED de pared recargable con control remoto.",
@@ -1850,6 +1868,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $16.000
     slug: "lampara-rosa-decorativa-para-hogar",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 1891251,
     nombre: "Lámpara de mesa Rose efecto cristal",
     resumen: "Lámpara de mesa efecto cristal con luz de colores.",
@@ -2422,6 +2442,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $11.400
     slug: "cepillo-removedor-de-pelo-para-mascotas",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 417754,
     nombre: "Cepillo removedor de pelo para mascotas",
     resumen: "Cepillo para retirar el pelo suelto de tu mascota.",
@@ -2650,6 +2672,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $43.000
     slug: "fuente-de-agua-para-gatos",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2351984,
     nombre: "Fuente de agua para gatos",
     resumen: "Fuente de agua en movimiento para tu gato.",
@@ -2768,6 +2792,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $39.900
     slug: "picador-y-rallador-multifuncional-de-22-piezas",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 1624928,
     nombre: "Picador y rallador multifuncional de 22 piezas",
     resumen: "Corta en cubos, rodajas o tiras y ralla con un solo equipo.",
@@ -2888,6 +2914,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $34.000
     slug: "protectores-para-ollas-y-sartenes-x12",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 1951714,
     nombre: "Protectores para ollas y sartenes x12",
     resumen: "Guarda tus ollas apiladas sin que se rayen.",
@@ -2996,6 +3024,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $23.000
     slug: "exprimidor-manual-de-frutas-en-aluminio",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2167737,
     nombre: "Exprimidor manual de frutas en aluminio",
     resumen: "Presiona la palanca y sirve el jugo directo al vaso.",
@@ -3136,6 +3166,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $32.000
     slug: "sarten-de-hierro-fundido-de-20-cm",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2267032,
     nombre: "Sartén de hierro fundido de 20 cm",
     resumen: "Sella carnes y mantiene el calor por más tiempo.",
@@ -3156,6 +3188,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $37.000
     slug: "exprimidor-electrico-portatil-recargable",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2353062,
     nombre: "Exprimidor eléctrico portátil recargable",
     resumen: "Jugo de naranja o limón con solo presionar un botón.",
@@ -3624,6 +3658,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $41.000
     slug: "jarra-cuello-de-cisne-de-600-ml-para-cafe-filtrado",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2322316,
     nombre: "Jarra cuello de cisne de 600 ml para café filtrado",
     resumen: "Vierte el agua con precisión en tu V60 o Chemex.",
@@ -3870,6 +3906,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $35.000
     slug: "rueda-abdominal-doble-con-mangos",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2217742,
     nombre: "Rueda abdominal doble con mangos",
     resumen: "Trabaja abdomen, brazos y espalda en poco espacio.",
@@ -3990,6 +4028,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $15.000
     slug: "banda-de-ejercicio-con-pedales-y-barra",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2329029,
     nombre: "Banda de ejercicio con pedales y barra",
     resumen: "Entrena piernas, brazos y abdomen sentado o acostado.",
@@ -4010,6 +4050,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $168.000
     slug: "maquina-ab-tomic-para-abdomen",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 1827454,
     nombre: "Máquina AB Tomic para abdomen",
     resumen: "Rutinas cortas de abdomen con rebote asistido.",
@@ -4090,6 +4132,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $42.800
     slug: "colchoneta-wonder-fitness-de-173-x-61-cm",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2183407,
     nombre: "Colchoneta Wonder Fitness de 173 x 61 cm",
     resumen: "Para yoga y estiramientos, con tula de transporte.",
@@ -4110,6 +4154,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $7.000
     slug: "kit-de-5-bandas-elasticas-cerradas",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2183759,
     nombre: "Kit de 5 bandas elásticas cerradas",
     resumen: "Cinco intensidades para avanzar a tu ritmo.",
@@ -4278,6 +4324,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $87.900
     slug: "parlante-bluetooth-movisun-fk65-de-20-w",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2158057,
     nombre: "Parlante Bluetooth Movisun FK65 de 20 W",
     resumen: "Música y radio FM para llevar a todas partes.",
@@ -4378,6 +4426,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $26.999
     slug: "audifonos-bluetooth-air39-con-estuche-transparente",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2217726,
     nombre: "Audífonos Bluetooth Air39 con estuche transparente",
     resumen: "Estuche luminoso con nivel de batería a la vista.",
@@ -4498,6 +4548,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $14.500
     slug: "cargador-rapido-mtf-mt-36-de-45-w-con-cable",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2279296,
     nombre: "Cargador rápido MTF MT-36 de 45 W con cable",
     resumen: "Carga rápida para celulares con entrada USB-C.",
@@ -4558,6 +4610,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $89.900
     slug: "power-bank-magnetico-movisun-i-1050",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2280228,
     nombre: "Power bank magnético Movisun I-1050",
     resumen: "10.000 mAh con cables integrados y carga magnética.",
@@ -4578,6 +4632,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $104.000
     slug: "camara-wifi-de-doble-lente-para-exterior",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2281038,
     nombre: "Cámara WiFi de doble lente para exterior",
     resumen: "Dos ángulos en una sola cámara, de día y de noche.",
@@ -4638,6 +4694,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $29.000
     slug: "parlante-bluetooth-ms-t05-con-radio-fm",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2355492,
     nombre: "Parlante Bluetooth MS-T05 con radio FM",
     resumen: "Pequeño, con asa y muchas formas de escuchar.",
@@ -4855,6 +4913,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $34.900
     slug: "juego-de-mesa-de-bloques-y-patrones",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2227049,
     nombre: "Juego de mesa de bloques y patrones",
     resumen: "Gana quien arme primero el patrón de la tarjeta.",
@@ -4895,6 +4955,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $42.000
     slug: "bloques-magneticos-de-construccion-x56",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2336187,
     nombre: "Bloques magnéticos de construcción x56",
     resumen: "Castillos y torres que se unen con imanes.",
@@ -4935,6 +4997,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $174.004
     slug: "computador-didactico-infantil-con-mouse",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 1475472,
     nombre: "Computador didáctico infantil con mouse",
     resumen: "Letras, matemáticas, música y juegos en español.",
@@ -5015,6 +5079,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $25.000
     slug: "tapetes-absorbentes-antideslizantes-para-cocina-x2",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2374755,
     nombre: "Tapetes absorbentes antideslizantes para cocina x2",
     resumen: "Piso seco frente al lavaplatos y la estufa.",
@@ -5035,6 +5101,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $55.000
     slug: "organizador-esquinero-de-bano-con-4-estantes",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 1734963,
     nombre: "Organizador esquinero de baño con 4 estantes",
     resumen: "Aprovecha la esquina de la ducha sin perforar.",
@@ -5055,6 +5123,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $9.000
     slug: "canasta-organizadora-para-colgar",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2383735,
     nombre: "Canasta organizadora para colgar",
     resumen: "Orden rápido en el baño, la cocina o la lavandería.",
@@ -5155,6 +5225,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $29.000
     slug: "kit-de-peluqueria-inalambrico-para-mascotas",
+    // Oculto: el proveedor lo desactivó, archivó o retiró de Dropi (revisado el 2026-12-29).
+    oculto: true,
     dropiId: 2185075,
     nombre: "Kit de peluquería inalámbrico para mascotas",
     resumen: "Arregla el pelo de tu mascota en casa.",
@@ -6528,6 +6600,456 @@ const CATALOGO: Producto[] = [
       "/productos/galeria/repetidor-de-senal-wifi-300-mbps-1.webp",
     ],
   },
+  // Productos agregados el 2026-12-29 en reemplazo de los que salieron de Dropi.
+  // Elegidos por estar activos y con buen inventario en Dropi. Costo en Dropi en el comentario de cada uno.
+  {
+    // Dropi: $40.000
+    slug: "cepillo-secador-5-en-1-profesional",
+    dropiId: 2152018,
+    nombre: "Cepillo secador 5 en 1 profesional",
+    resumen: "Seca, alisa, ondula y da volumen con un solo aparato.",
+    descripcion:
+      "Cinco accesorios intercambiables para secar y peinar al mismo tiempo: cepillo alisador, cepillo redondo y rizadores. Con aire caliente que ayuda a reducir el frizz y dar brillo. Ligero y fácil de usar en todo tipo de cabello.",
+    precio: 71900,
+    beneficios: ["5 accesorios intercambiables", "Seca y peina al mismo tiempo", "Ondas, volumen o liso", "Ayuda a reducir el frizz"],
+    incluye: ["1 secador", "Cepillo alisador, cepillo redondo y rizadores"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Skincare y belleza",
+    imagenes: [
+      "/productos/cepillo-secador-5-en-1-profesional.webp",
+      "/productos/dropi/2152018-e184c3eb73.webp",
+      "/productos/dropi/2152018-04a7201933.webp",
+      "/productos/dropi/2152018-6917f41750.webp",
+    ],
+  },
+  {
+    // Dropi: $21.000
+    slug: "rodillo-masajeador-facial-con-vibracion",
+    dropiId: 1620851,
+    nombre: "Rodillo masajeador facial con vibración",
+    resumen: "Rodillo facial que vibra para un masaje que despierta la piel.",
+    descripcion:
+      "Vibra hasta 6.000 veces por minuto, un masaje ni muy fuerte ni muy suave. Desliza bien sobre la piel y deja la cara fresca. Es resistente al agua, así que puedes usarlo en la ducha. Mide 15 x 6 x 12 cm.",
+    precio: 37900,
+    beneficios: ["Vibración suave y constante", "Resistente al agua", "Para cara y cuello", "Tamaño de bolsillo"],
+    incluye: ["1 rodillo masajeador facial"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Skincare y belleza",
+    imagenes: [
+      "/productos/rodillo-masajeador-facial-con-vibracion.webp",
+      "/productos/dropi/1620851-717c7df3c4.webp",
+      "/productos/dropi/1620851-4b742fdd62.webp",
+      "/productos/dropi/1620851-70be541898.webp",
+    ],
+  },
+  {
+    // Dropi: $20.000
+    slug: "masajeador-facial-con-microcorriente",
+    dropiId: 1813001,
+    nombre: "Masajeador facial con microcorriente",
+    resumen: "Mini masajeador de microcorriente para tu rutina facial en casa.",
+    descripcion:
+      "Un spa facial en casa: la microcorriente estimula los músculos de la cara y activa la circulación para una piel con aspecto más firme y luminoso. Es pequeño (5,2 x 5,5 cm) y liviano, para usarlo donde quieras.",
+    precio: 35900,
+    beneficios: ["Microcorriente suave", "Mini y liviano", "Para usar en casa", "Complementa tu rutina de skincare"],
+    incluye: ["1 masajeador facial con microcorriente"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Skincare y belleza",
+    imagenes: [
+      "/productos/masajeador-facial-con-microcorriente.webp",
+      "/productos/dropi/1813001-ea9bc647d3.webp",
+      "/productos/dropi/1813001-b7335d6f53.webp",
+      "/productos/dropi/1813001-c99fc872ae.webp",
+      "/productos/dropi/1813001-209324615c.webp",
+    ],
+  },
+  {
+    // Dropi: $19.900
+    slug: "mini-aspiradora-sopladora-inalambrica",
+    dropiId: 1772278,
+    nombre: "Mini aspiradora sopladora inalámbrica",
+    resumen: "Aspira y sopla polvo en la casa y el carro, sin cables.",
+    descripcion:
+      "Compacta y liviana, con batería recargable y buena succión para migas, polvo y pelos. También sopla, ideal para teclados y rincones. Trae accesorios para esquinas y espacios pequeños. Mide 18 x 7 x 14,5 cm. Color verde.",
+    precio: 35900,
+    beneficios: ["Inalámbrica y recargable", "Aspira y sopla", "Para casa y carro", "Accesorios para rincones"],
+    incluye: ["1 mini aspiradora", "Accesorios para rincones"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: [
+      "/productos/mini-aspiradora-sopladora-inalambrica.webp",
+      "/productos/dropi/1772278-a1a200ddf1.webp",
+      "/productos/dropi/1772278-304aafe912.webp",
+      "/productos/dropi/1772278-a962e58a55.webp",
+    ],
+  },
+  {
+    // Dropi: $29.000
+    slug: "lampara-led-recargable-con-control-remoto",
+    dropiId: 2294186,
+    nombre: "Lámpara LED recargable con control remoto",
+    resumen: "Luz LED recargable con base magnética y 3 tonos de luz.",
+    descripcion:
+      "Ilumina el escritorio, el clóset o la cocina sin depender del cable. Su base magnética deja orientarla como quieras y con el control cambias entre luz fría, natural y cálida. Se carga por USB tipo C.",
+    precio: 52900,
+    beneficios: ["Recargable por USB-C", "Control remoto", "3 tonos de luz", "Base magnética"],
+    incluye: ["1 lámpara LED", "1 control remoto"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: [
+      "/productos/lampara-led-recargable-con-control-remoto.webp",
+      "/productos/dropi/2294186-4583a6e197.webp",
+      "/productos/dropi/2294186-cb3860ff95.webp",
+      "/productos/dropi/2294186-d84d35e106.webp",
+      "/productos/dropi/2294186-74a3f2de97.webp",
+    ],
+  },
+  {
+    // Dropi: $29.900
+    slug: "lampara-de-cristal-efecto-rosa",
+    dropiId: 733133,
+    nombre: "Lámpara de cristal efecto rosa",
+    resumen: "Lámpara táctil de acrílico tipo cristal para decorar la mesa de noche.",
+    descripcion:
+      "Acrílico con efecto de cristal que reparte la luz por todo el cuarto. Se enciende tocándola, tiene 3 tonos de luz y 3 niveles de brillo. Batería recargable por USB de 2.000 mAh que dura varias horas.",
+    precio: 53900,
+    beneficios: ["Táctil, sin botones", "3 tonos y 3 niveles de brillo", "Recargable por USB", "Decora y sirve de luz de noche"],
+    incluye: ["1 lámpara de cristal", "1 cable USB"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: [
+      "/productos/lampara-de-cristal-efecto-rosa.webp",
+      "/productos/dropi/733133-15d59a53a6.webp",
+      "/productos/dropi/733133-a46c70ae2f.webp",
+    ],
+  },
+  {
+    // Dropi: $24.000
+    slug: "lampara-solar-portatil-para-camping",
+    dropiId: 1894976,
+    nombre: "Lámpara solar portátil para camping",
+    resumen: "Linterna y lámpara colgante que se carga con el sol o por USB.",
+    descripcion:
+      "Úsala como linterna de mano o cuélgala con su gancho en la carpa, el patio o durante un apagón. Tiene panel solar integrado y puerto USB para cargarla, y un solo botón para todas sus funciones.",
+    precio: 43900,
+    beneficios: ["Carga solar y por USB", "Linterna o lámpara colgante", "Asa y gancho", "Para camping y apagones"],
+    incluye: ["1 lámpara solar portátil"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: [
+      "/productos/lampara-solar-portatil-para-camping.webp",
+      "/productos/dropi/1894976-4c8ade9822.webp",
+      "/productos/dropi/1894976-6a9a0e4efe.webp",
+      "/productos/dropi/1894976-324bc652b1.webp",
+    ],
+  },
+  {
+    // Dropi: $10.000
+    slug: "rodillo-quita-pelos-con-2-repuestos",
+    dropiId: 742418,
+    nombre: "Rodillo quita pelos con 2 repuestos",
+    resumen: "Rodillo adhesivo para quitar pelos de mascota de ropa y muebles.",
+    descripcion:
+      "Pásalo una o dos veces por la ropa, el sofá o la cama y se lleva pelos, pelusas y polvo. Cuando una hoja se llena, la retiras y sigues. Cada rollo trae 60 hojas: con los 2 repuestos son 180.",
+    precio: 19900,
+    beneficios: ["180 hojas en total", "Para ropa, sofás y camas", "Adhesivo fuerte", "Fácil de usar"],
+    incluye: ["1 rodillo con rollo de 60 hojas", "2 rollos de repuesto"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: [
+      "/productos/rodillo-quita-pelos-con-2-repuestos.webp",
+      "/productos/dropi/742418-c0c78f9b93.webp",
+      "/productos/dropi/742418-0d30965d51.webp",
+      "/productos/dropi/742418-1c6eeedbbc.webp",
+    ],
+  },
+  {
+    // Dropi: $84.900
+    slug: "fuente-de-agua-transparente-para-gatos-2-l",
+    dropiId: 2312815,
+    nombre: "Fuente de agua transparente para gatos de 2 L",
+    resumen: "Fuente automática que mantiene el agua fresca y en movimiento.",
+    descripcion:
+      "El chorro tipo grifo atrae a tu gato a tomar más agua. El tanque transparente de 2 litros deja ver el nivel, el filtro de carbón activado limpia el agua y la bomba es silenciosa. Mide aprox. 18 x 18 x 15 cm. Para gatos y perros pequeños.",
+    precio: 152900,
+    beneficios: ["2 litros de capacidad", "Filtro de carbón activado", "Bomba silenciosa", "Nivel de agua visible"],
+    incluye: ["1 fuente de agua", "1 bomba", "1 filtro"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: [
+      "/productos/fuente-de-agua-transparente-para-gatos-2-l.webp",
+      "/productos/dropi/2312815-efd9d729e5.webp",
+      "/productos/dropi/2312815-35d00d2e3e.webp",
+      "/productos/dropi/2312815-cd700c04f3.webp",
+    ],
+  },
+  {
+    // Dropi: $75.000
+    slug: "kit-de-peluqueria-inalambrico-para-mascotas-11-piezas",
+    dropiId: 2100205,
+    nombre: "Kit de peluquería inalámbrico para mascotas de 11 piezas",
+    resumen: "Máquina recargable y silenciosa para motilar a tu perro o gato en casa.",
+    descripcion:
+      "Liviana, silenciosa y con cuchillas de acero de alto carbono. La batería dura de 1 a 2 horas de uso continuo. Trae 4 peines guía, tijera, peine y un kit para uñas con tijera especial y lima.",
+    precio: 134900,
+    beneficios: ["Inalámbrica y recargable", "Silenciosa", "4 peines guía", "Kit para uñas incluido"],
+    incluye: ["1 máquina peluquera", "4 peines guía", "Tijera, peine y aceite", "Tijera para uñas y lima"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Mascotas",
+    imagenes: [
+      "/productos/kit-de-peluqueria-inalambrico-para-mascotas-11-piezas.webp",
+      "/productos/dropi/2100205-7d099528af.webp",
+      "/productos/dropi/2100205-eb5b9999c5.webp",
+      "/productos/dropi/2100205-c6dcb0576f.webp",
+    ],
+  },
+  {
+    // Dropi: $35.000
+    slug: "picador-de-verduras-multifuncional-9-en-1",
+    dropiId: 2075280,
+    nombre: "Picador de verduras multifuncional 9 en 1",
+    resumen: "Ralla, rebana y corta verduras con cuchillas intercambiables.",
+    descripcion:
+      "Un kit de 9 piezas con cuchillas de acero inoxidable para rallar, rebanar y cortar en segundos. Todo se guarda dentro del recipiente, así la cocina queda ordenada. Plástico libre de BPA. Mide 12 x 15 x 31 cm.",
+    precio: 62900,
+    beneficios: ["9 herramientas en 1", "Cuchillas de acero inoxidable", "Libre de BPA", "Se guarda todo junto"],
+    incluye: ["1 picador con recipiente", "Cuchillas intercambiables"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: [
+      "/productos/picador-de-verduras-multifuncional-9-en-1.webp",
+      "/productos/dropi/2075280-4582a051cd.webp",
+      "/productos/dropi/2075280-1f5d51ee08.webp",
+      "/productos/dropi/2075280-feb08382cc.webp",
+    ],
+  },
+  {
+    // Dropi: $55.000
+    slug: "exprimidor-electrico-portatil-de-400-ml",
+    dropiId: 1986568,
+    nombre: "Exprimidor eléctrico portátil de 400 ml",
+    resumen: "Exprimidor recargable para jugo de naranja o limón en segundos.",
+    descripcion:
+      "Presiona la fruta y el motor hace el resto. Vaso de 400 ml con filtro desmontable, boquilla antigoteo y botón táctil. Se carga por USB-C (cable incluido) y se desarma fácil para lavarlo. Mide 13 x 13 x 25 cm.",
+    precio: 98900,
+    beneficios: ["Recargable por USB-C", "400 ml con filtro", "Boquilla antigoteo", "Fácil de lavar"],
+    incluye: ["1 exprimidor eléctrico", "1 cable USB-C"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cocina",
+    imagenes: [
+      "/productos/exprimidor-electrico-portatil-de-400-ml.webp",
+      "/productos/dropi/1986568-e5ed7ae362.webp",
+      "/productos/dropi/1986568-15e6b373fb.webp",
+      "/productos/dropi/1986568-241efd48db.webp",
+      "/productos/dropi/1986568-8381283a91.webp",
+    ],
+  },
+  {
+    // Dropi: $41.000
+    slug: "jarra-cuello-de-cisne-en-acero-de-600-ml",
+    dropiId: 2340910,
+    nombre: "Jarra cuello de cisne en acero de 600 ml",
+    resumen: "Jarra de boquilla fina para servir café filtrado con precisión.",
+    descripcion:
+      "Su boquilla larga y delgada controla el chorro de agua para un vertido suave y parejo, perfecto para V60, Chemex y otros métodos de goteo. En acero inoxidable, con capacidad de 600 ml.",
+    precio: 73900,
+    beneficios: ["Boquilla de precisión", "Acero inoxidable", "600 ml", "Para café filtrado"],
+    incluye: ["1 jarra cuello de cisne de 600 ml"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Cafeteros",
+    imagenes: [
+      "/productos/jarra-cuello-de-cisne-en-acero-de-600-ml.webp",
+      "/productos/dropi/2340910-df5a32edf7.webp",
+      "/productos/dropi/2340910-c4de6d523e.webp",
+      "/productos/dropi/2340910-79796bca8d.webp",
+      "/productos/dropi/2340910-713e509806.webp",
+    ],
+  },
+  {
+    // Dropi: $14.500
+    slug: "rueda-abdominal-doble-antideslizante",
+    dropiId: 633739,
+    nombre: "Rueda abdominal doble antideslizante",
+    resumen: "Rueda doble para trabajar abdomen, brazos y espalda en casa.",
+    descripcion:
+      "Dos ruedas antideslizantes que dan más equilibrio y agarres ergonómicos que cuidan las muñecas. Rueda suave y silenciosa. Compacta y liviana para entrenar en casa o llevar al gimnasio.",
+    precio: 26900,
+    beneficios: ["Doble rueda estable", "Agarres ergonómicos", "Silenciosa", "Compacta y liviana"],
+    incluye: ["1 rueda abdominal doble"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: [
+      "/productos/rueda-abdominal-doble-antideslizante.webp",
+      "/productos/dropi/633739-e150e6ba17.webp",
+      "/productos/dropi/633739-10c495a95f.webp",
+      "/productos/dropi/633739-58a7ca83a5.webp",
+      "/productos/dropi/633739-8ada880c1a.webp",
+    ],
+  },
+  {
+    // Dropi: $10.000
+    slug: "kit-de-5-mini-bandas-elasticas-con-bolsa",
+    dropiId: 726378,
+    nombre: "Kit de 5 mini bandas elásticas con bolsa",
+    resumen: "5 bandas de resistencia de látex, de suave a fuerte, para piernas y glúteos.",
+    descripcion:
+      "Cinco niveles de resistencia por color: verde (3-5 lb), azul (10-12 lb), amarilla (15-20 lb), roja (25-30 lb) y negra (35-40 lb). Vienen con bolsa con cordón para llevarlas al gimnasio o de viaje, y guía de ejercicios.",
+    precio: 19900,
+    beneficios: ["5 niveles de resistencia", "Látex resistente", "Bolsa para llevarlas", "Guía de ejercicios"],
+    incluye: ["5 mini bandas elásticas", "1 bolsa con cordón", "1 guía de ejercicios"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Gimnasio",
+    imagenes: [
+      "/productos/kit-de-5-mini-bandas-elasticas-con-bolsa.webp",
+      "/productos/dropi/726378-454d0b9e77.webp",
+      "/productos/dropi/726378-a9716b566d.webp",
+      "/productos/dropi/726378-609f64c36d.webp",
+      "/productos/dropi/726378-6bd84a0070.webp",
+    ],
+  },
+  {
+    // Dropi: $28.000
+    slug: "parlante-bluetooth-con-luces-led-jbk-s7",
+    dropiId: 1679311,
+    nombre: "Parlante bluetooth con luces LED JBK-S7",
+    resumen: "Parlante de 6 W con luces de colores, radio FM y entrada para memoria.",
+    descripcion:
+      "Bocina de 4 pulgadas y 6 W con luces LED de colores. Funciona por bluetooth, USB, memoria micro SD, radio FM y cable auxiliar. Batería de 800 mAh. Mide 12,5 x 16,5 x 19,5 cm. Tiene función de micrófono, pero el micrófono no viene incluido.",
+    precio: 50900,
+    beneficios: ["Luces LED de colores", "Bluetooth, USB y micro SD", "Radio FM", "Recargable"],
+    incluye: ["1 parlante bluetooth"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: [
+      "/productos/parlante-bluetooth-con-luces-led-jbk-s7.webp",
+      "/productos/dropi/1679311-9b01abb004.webp",
+      "/productos/dropi/1679311-49e3e8d93a.webp",
+      "/productos/dropi/1679311-67fc96b432.webp",
+      "/productos/dropi/1679311-553b4a5e39.webp",
+    ],
+  },
+  {
+    // Dropi: $52.000
+    slug: "lampara-medusa-con-parlante-bluetooth",
+    dropiId: 2247959,
+    nombre: "Lámpara medusa con parlante bluetooth",
+    resumen: "Lámpara con medusas en movimiento, luces RGB y parlante bluetooth.",
+    descripcion:
+      "Medusas que flotan con luces LED de colores mientras suena tu música por bluetooth desde el celular o la tablet. Decora el cuarto, la sala o el escritorio y sirve de luz de noche. Mide 22 x 10 x 10 cm.",
+    precio: 93900,
+    beneficios: ["Efecto de medusas en movimiento", "Luces RGB", "Parlante bluetooth", "Decora y relaja"],
+    incluye: ["1 lámpara medusa con parlante"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: [
+      "/productos/lampara-medusa-con-parlante-bluetooth.webp",
+      "/productos/dropi/2247959-f81b5e2608.webp",
+      "/productos/dropi/2247959-b1025f94da.webp",
+      "/productos/dropi/2247959-e05312356c.webp",
+      "/productos/dropi/2247959-e2cabe6961.webp",
+    ],
+  },
+  {
+    // Dropi: $56.900
+    slug: "power-bank-magnetico-recci-de-5000-mah",
+    dropiId: 2296442,
+    nombre: "Power bank magnético RECCI de 5.000 mAh",
+    resumen: "Batería que se pega magnéticamente al celular y lo carga sin cable.",
+    descripcion:
+      "Se adhiere a la parte de atrás de celulares y fundas compatibles con carga magnética y carga de forma inalámbrica hasta 15 W. También tiene salida USB-C de hasta 20 W para cargar con cable. Mide solo 14,5 mm de grosor.",
+    precio: 102900,
+    beneficios: ["Carga inalámbrica de 15 W", "USB-C de 20 W", "Delgado: 14,5 mm", "Se sujeta con imán"],
+    incluye: ["1 power bank magnético de 5.000 mAh"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Tecnología",
+    imagenes: [
+      "/productos/power-bank-magnetico-recci-de-5000-mah.webp",
+      "/productos/dropi/2296442-ac4ae2b25c.webp",
+      "/productos/dropi/2296442-94b2783707.webp",
+      "/productos/dropi/2296442-b0de9f2f7d.webp",
+    ],
+  },
+  {
+    // Dropi: $16.000
+    slug: "bloques-magneticos-3d-de-37-piezas",
+    dropiId: 2234167,
+    nombre: "Bloques magnéticos 3D de 37 piezas",
+    resumen: "Barras imantadas y esferas para armar figuras en 2D y 3D.",
+    descripcion:
+      "24 barras magnéticas de colores y 13 esferas metálicas para construir figuras geométricas y estructuras. Estimula la creatividad y la motricidad fina. Tiene piezas pequeñas: úsalo con supervisión de un adulto.",
+    precio: 28900,
+    beneficios: ["37 piezas", "Figuras en 2D y 3D", "Estimula la creatividad", "Colores llamativos"],
+    incluye: ["24 barras magnéticas", "13 esferas metálicas"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: [
+      "/productos/bloques-magneticos-3d-de-37-piezas.webp",
+      "/productos/dropi/2234167-d4511f7be3.webp",
+      "/productos/dropi/2234167-7faddf42ce.webp",
+      "/productos/dropi/2234167-1c3185ce7a.webp",
+    ],
+  },
+  {
+    // Dropi: $44.900
+    slug: "computador-infantil-educativo-bilingue",
+    dropiId: 1767846,
+    nombre: "Computador infantil educativo bilingüe",
+    resumen: "Computador de juguete en español e inglés para aprender jugando.",
+    descripcion:
+      "Juegos y actividades guiadas por voz para aprender letras, números, palabras y sonidos en español e inglés. Teclado con botones grandes para manos pequeñas. Desde 3 años. Mide 24 x 19 x 5 cm.",
+    precio: 80900,
+    beneficios: ["Español e inglés", "Actividades guiadas por voz", "Botones grandes", "Desde 3 años"],
+    incluye: ["1 computador infantil educativo"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Niños",
+    imagenes: [
+      "/productos/computador-infantil-educativo-bilingue.webp",
+      "/productos/dropi/1767846-a2406a1353.webp",
+      "/productos/dropi/1767846-696eefd6f6.webp",
+      "/productos/dropi/1767846-03cd15e007.webp",
+    ],
+  },
+  {
+    // Dropi: $35.900
+    slug: "estante-organizador-de-bano-sobre-inodoro",
+    dropiId: 1576471,
+    nombre: "Estante organizador de baño sobre inodoro",
+    resumen: "Estante de 3 niveles que aprovecha el espacio encima del sanitario.",
+    descripcion:
+      "Guarda toallas, cremas y productos de aseo encima del inodoro sin perder espacio. En acero inoxidable resistente al óxido y la humedad, con patas antideslizantes. Mide 64 x 155 x 25 cm.",
+    precio: 64900,
+    beneficios: ["3 niveles", "Acero resistente al óxido", "Patas antideslizantes", "Aprovecha el espacio del baño"],
+    incluye: ["1 estante organizador de 3 niveles"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: [
+      "/productos/estante-organizador-de-bano-sobre-inodoro.webp",
+      "/productos/dropi/1576471-042e4c17fe.webp",
+      "/productos/dropi/1576471-9dcf6dfbb6.webp",
+      "/productos/dropi/1576471-369c2fcfe4.webp",
+      "/productos/dropi/1576471-12feb62896.webp",
+    ],
+  },
+  {
+    // Dropi: $36.900
+    slug: "canasta-organizadora-colgante-para-repisas",
+    dropiId: 2323891,
+    nombre: "Canasta organizadora colgante para repisas",
+    resumen: "Canasta de alambre que se cuelga debajo de la repisa y suma espacio.",
+    descripcion:
+      "Se instala en repisas, estantes o gabinetes y crea un espacio extra para guardar paquetes, utensilios y accesorios sin ocupar la superficie de trabajo. Diseño trapezoidal con buena capacidad.",
+    precio: 66900,
+    beneficios: ["Sin taladro", "Aprovecha el espacio bajo la repisa", "Para cocina, clóset u oficina", "Buena capacidad"],
+    incluye: ["1 canasta organizadora colgante"],
+    garantia: "Garantía por defectos de fábrica según la Ley 1480 de 2011.",
+    categoria: "Casa",
+    imagenes: [
+      "/productos/canasta-organizadora-colgante-para-repisas.webp",
+      "/productos/dropi/2323891-1cbb246c5f.webp",
+      "/productos/dropi/2323891-bf7fc74ad9.webp",
+      "/productos/dropi/2323891-dbefb82b54.webp",
+    ],
+  },
 ];
 
 /** Productos a la venta: todo el catálogo menos los ocultos. */
@@ -6558,7 +7080,7 @@ export const CATEGORIAS: Record<Seccion, { slug: string; titulo: string; lema: s
     descripcion: "Perfumes, splash y perfumes capilares de marca con notificación sanitaria INVIMA, y ambientadores en spray. Envío a toda Colombia.",
   },
   Cafeteros: {
-    slug: "cafeteros", portada: "cafetera-metodo-chemex-600ml",
+    slug: "cafeteros", portada: "cafetera-moka-12-tazas",
     titulo: "Para cafeteros",
     lema: "Prepara en casa un café para disfrutar sin afán.",
     descripcion: "Cafeteras y accesorios para preparar café en casa, con envío a toda Colombia.",
@@ -6582,7 +7104,7 @@ export const CATEGORIAS: Record<Seccion, { slug: string; titulo: string; lema: s
     descripcion: "Juguetes musicales, didácticos y de juego activo para niños, con pago contra entrega en toda Colombia.",
   },
   Mascotas: {
-    slug: "mascotas", portada: "cepillo-removedor-de-pelo-para-mascotas",
+    slug: "mascotas", portada: "cepillo-de-vapor-quita-pelos-para-mascotas",
     titulo: "Mascotas",
     lema: "Cuidado, juego y descanso para tu perro o tu gato.",
     descripcion: "Accesorios de aseo, comederos, camas y juguetes para mascotas con pago contra entrega en toda Colombia.",
