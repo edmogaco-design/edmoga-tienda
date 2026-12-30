@@ -92,5 +92,6 @@
 | Medidas del proveedor en 20 productos de Casa, Niños y Mascotas | Claude | hecho | 2026-12-29 |
 | Revisar catálogo contra Dropi: 36 ocultos, 22 nuevos, 19 agotados | Claude | hecho | 2026-12-29 |
 | Repetir la revisión contra Dropi cada mes (los proveedores retiran productos sin aviso) | Claude | pendiente | |
-| Medidas pendientes: 22 productos sin medidas en Dropi (siguen con el aviso de WhatsApp) | Dueño | pendiente | |
+| Ocultar los 20 productos agotados y agregar medidas a 6 productos | Claude | hecho | 2026-12-29 |
+| Medidas pendientes: 13 productos sin medidas en Dropi (siguen con el aviso de WhatsApp); medirlos al recibir una muestra o pedirlas al proveedor | Dueño | pendiente | |
 | Lámpara solar con panel (Dropi 150931) oculta: ya no aparece en Dropi | Claude | hecho | 2026-12-29 |

@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2026-12-29 — Agotados fuera de la tienda y más medidas [agente: Claude]
+- Los 20 productos agotados en Dropi (proteínas, picadoras, almohada cervical, bebedero 4 en 1, gorras, entre otros) se ocultan de la tienda en vez de mostrarse como Agotado.
+- Medidas leídas en las fotos del proveedor: aspiradora 2 en 1 (95 cm, 120 W, depósito de 0,5 L, cable de 4,5 m), perchero doble (164 x 94,5 cm, base 55 x 34,5 cm), hada voladora (19,5 cm), rascador para gato (21 cm de diámetro). Tamaño de la caja en el avión y el cepillo autolimpiante.
+- 13 productos siguen sin medidas porque Dropi no las publica ni en el texto ni en las fotos: conservan el aviso de consultar por WhatsApp.
+
 ## 2026-12-29 — Catálogo limpio contra Dropi y 22 productos nuevos [agente: Claude]
 - Se revisaron en Dropi los 313 productos y opciones del catálogo. 36 que el proveedor desactivó, archivó o volvió privados se ocultan de la tienda (cepillo secador, cosmetiquera, fuente para gatos, parlantes Movisun, power bank, bloques magnéticos, entre otros).
 - 22 productos nuevos los reemplazan, del mismo tipo, activos y con buen inventario en Dropi: cepillo secador 5 en 1, masajeadores faciales, mini aspiradora sopladora, lámparas (LED con control, cristal, solar de camping, medusa con parlante), rodillo quita pelos, fuente de agua de 2 L, kit de peluquería para mascotas, picador 9 en 1, exprimidor eléctrico, jarra cuello de cisne, rueda abdominal, mini bandas, parlante JBK-S7, power bank magnético RECCI, bloques magnéticos, computador infantil, estante de baño y canasta colgante. Precio ≈ 1,8 veces el costo, fotos guardadas en la tienda y portada en modo tarjeta.
