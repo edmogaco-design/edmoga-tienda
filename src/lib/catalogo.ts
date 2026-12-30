@@ -32,6 +32,8 @@ export type Producto = {
 const CATALOGO: Producto[] = [
   {
     slug: "picadora-manual-de-presion",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 2181739,
     nombre: "Picadora manual de presión",
     resumen: "Pica cebolla, ajo, verduras y frutos secos en segundos, sin electricidad.",
@@ -703,6 +705,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $21.000
     slug: "masajeador-facial-en-v",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 1672654,
     nombre: "Masajeador facial en V",
     resumen: "Masaje para el contorno del rostro, mandíbula y cuello.",
@@ -1581,7 +1585,7 @@ const CATALOGO: Producto[] = [
     nombre: "Aspiradora de mano 2 en 1",
     resumen: "Aspiradora de mano 2 en 1 para la limpieza diaria de tu casa.",
     descripcion:
-      "Aspiradora de mano para polvo y mugre en muebles, rincones y superficies. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Aspiradora 2 en 1: úsala de pie para el piso (mide 95 cm) o como aspiradora de mano para muebles, cortinas y rincones. Tiene cabezal que gira 180° con luz LED, potencia de 120 W, depósito de 0,5 L y cable de 4,5 m. Funciona a 110 V.",
     precio: 180900,
     beneficios: [
       "De mano, fácil de mover",
@@ -1788,6 +1792,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $16.900
     slug: "protector-y-organizador-de-gorras",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 2296808,
     nombre: "Protector y organizador de gorras",
     resumen: "Caja organizadora con tapa para guardar gorras.",
@@ -1832,7 +1838,7 @@ const CATALOGO: Producto[] = [
     nombre: "Perchero organizador de ropa doble",
     resumen: "Perchero doble con repisas para organizar tu ropa.",
     descripcion:
-      "Cuelga tus prendas y organiza cajas o zapatos en las repisas. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Cuelga tus prendas y organiza cajas o zapatos en las repisas. Mide 164 cm de alto, 94,5 cm de ancho en la barra y la base 55 x 34,5 cm; las repisas de abajo llegan a 44 cm. Tiene ruedas para moverlo.",
     precio: 90900,
     beneficios: [
       "Perchero doble",
@@ -2085,7 +2091,7 @@ const CATALOGO: Producto[] = [
     nombre: "Avión de juguete infantil",
     resumen: "Avión de pasajeros de juguete.",
     descripcion:
-      "Un avión para imaginar viajes y despegues. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Un avión con luces para imaginar viajes y despegues. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Viene en una caja de aprox. 25 x 15 x 10 cm.",
     precio: 60900,
     beneficios: [
       "Diseño de avión de pasajeros",
@@ -2180,7 +2186,7 @@ const CATALOGO: Producto[] = [
     nombre: "Hada voladora con luces de juguete",
     resumen: "Hada voladora de juguete con luces.",
     descripcion:
-      "Un hada que vuela y tiene luces para jugar en espacios despejados. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Un hada que vuela y tiene luces para jugar en espacios despejados. Úsalo con supervisión de un adulto y revisa la edad recomendada en el empaque. El hada mide 19,5 cm de alto y 16 cm con las alas abiertas; la caja, 21 x 17 x 6 cm.",
     precio: 68900,
     beneficios: [
       "Vuela",
@@ -2423,6 +2429,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $43.000
     slug: "bebedero-comedero-para-mascota-cuatro-en-uno",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 834266,
     nombre: "Bebedero comedero para mascota 4 en 1",
     resumen: "Botella 4 en 1 con agua y comida para el paseo.",
@@ -2486,7 +2494,7 @@ const CATALOGO: Producto[] = [
     nombre: "Cepillo autolimpiante para mascotas",
     resumen: "Cepillo con botón para soltar el pelo acumulado.",
     descripcion:
-      "Cepilla a tu mascota y presiona el botón para retirar el pelo. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Cepilla a tu mascota y presiona el botón para retirar el pelo. Viene en una caja de aprox. 20 x 11 x 6 cm.",
     precio: 34900,
     beneficios: [
       "Autolimpiante",
@@ -2716,7 +2724,7 @@ const CATALOGO: Producto[] = [
     nombre: "Juguete rascador con pelota para gato",
     resumen: "Rascador circular con pelota para tu gato.",
     descripcion:
-      "Combo 2 en 1: un rascador circular con pelota adentro y un juguete con pelota y cuerda para que persiga y cace. Si necesitas confirmar medidas, color o contenido, escríbenos por WhatsApp antes de pedir.",
+      "Combo 2 en 1: un rascador circular con pelota adentro y un juguete con pelota y cuerda para que persiga y cace. El rascador mide 21 cm de diámetro y 11 cm de alto; la pieza pequeña, 11 x 10 cm. Son de cartón.",
     precio: 45900,
     beneficios: [
       "Rascador y juego",
@@ -2772,6 +2780,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $27.500
     slug: "centrifugador-de-verduras-con-manivela",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 1577881,
     nombre: "Centrifugador de verduras con manivela",
     resumen: "Lava y seca lechugas y verduras girando la manivela.",
@@ -2984,6 +2994,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $46.000
     slug: "picatodo-electrico-de-1-5-litros",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 2103698,
     nombre: "Picatodo eléctrico de 1,5 litros",
     resumen: "Pica carne, verduras y frutas en segundos.",
@@ -3086,6 +3098,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $19.400
     slug: "organizador-de-utensilios-en-acero-inoxidable-304",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 2287087,
     nombre: "Organizador de utensilios en acero inoxidable 304",
     resumen: "Cucharones, espátulas y palos siempre a la mano.",
@@ -3390,6 +3404,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $35.900
     slug: "dispensador-giratorio-para-40-capsulas-de-cafe",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 1842535,
     nombre: "Dispensador giratorio para 40 cápsulas de café",
     resumen: "Tus cápsulas ordenadas y al lado de la cafetera.",
@@ -3680,6 +3696,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $39.600
     slug: "proteina-hyper-elite-max-de-2-libras",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 963016,
     nombre: "Proteína Hyper Elite Max de 2 libras",
     resumen: "Mezcla en polvo con avena, proteína de suero y albúmina, sabor vainilla.",
@@ -3701,6 +3719,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $93.000
     slug: "proteina-hyper-elite-max-de-6-libras",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 963157,
     nombre: "Proteína Hyper Elite Max de 6 libras",
     resumen: "La presentación grande de la mezcla con avena, suero y albúmina.",
@@ -3722,6 +3742,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $73.195
     slug: "proteina-iso-hidrolizada-elite-max-de-1-libra",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 962676,
     nombre: "Proteína Iso Hidrolizada Elite Max de 1 libra",
     resumen: "Proteína de suero hidrolizada y aislada, sabor vainilla.",
@@ -3743,6 +3765,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $215.940
     slug: "proteina-iso-hidrolizada-elite-max-de-3-libras",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 962712,
     nombre: "Proteína Iso Hidrolizada Elite Max de 3 libras",
     resumen: "Proteína de suero hidrolizada en tarro grande, sabor vainilla.",
@@ -3764,6 +3788,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $138.000
     slug: "proteina-clean-elite-max-sin-sabor-de-908-g",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 982485,
     nombre: "Proteína Clean Elite Max sin sabor de 908 g",
     resumen: "Proteína de suero sin sabor ni edulcorantes para tus recetas.",
@@ -3785,6 +3811,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $60.000
     slug: "proteina-whey-complex-elite-max-de-454-g",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 2292601,
     nombre: "Proteína Whey Complex Elite Max de 454 g",
     resumen: "Proteína de suero y de levadura con sabor a vainilla.",
@@ -3866,6 +3894,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $12.900
     slug: "medias-antideslizantes-para-yoga-y-pilates",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 2168993,
     nombre: "Medias antideslizantes para yoga y pilates",
     resumen: "Agarre firme en cada postura, sin resbalones.",
@@ -4366,6 +4396,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $25.900
     slug: "soporte-magnetico-para-celular-con-ventosa-al-vacio",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 2183004,
     nombre: "Soporte magnético para celular con ventosa al vacío",
     resumen: "Fija el celular en el carro, la cocina o el escritorio.",
@@ -4448,6 +4480,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $20.500
     slug: "cargador-de-pared-con-6-puertos-pkg105",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 2237739,
     nombre: "Cargador de pared con 6 puertos PKG105",
     resumen: "Carga celular, tablet y reloj desde un solo tomacorriente.",
@@ -4528,6 +4562,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $13.600
     slug: "soporte-de-celular-para-espejo-retrovisor",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 2275606,
     nombre: "Soporte de celular para espejo retrovisor",
     resumen: "El GPS a la altura de los ojos, sin ocupar el tablero.",
@@ -5467,6 +5503,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $27.000
     slug: "dispensador-doble-de-jabon-con-organizador",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 2110469,
     nombre: "Dispensador doble de jabón con organizador",
     resumen: "Jabón, esponja y paño siempre en su lugar.",
@@ -6488,6 +6526,8 @@ const CATALOGO: Producto[] = [
   {
     // Dropi: $24.000. Agregado el 2026-12-19.
     slug: "almohada-cervical-ergonomica",
+    // Oculto: agotado en Dropi (revisado el 2026-12-29). Quitar esta línea si vuelve a tener unidades.
+    oculto: true,
     dropiId: 981415,
     nombre: "Almohada cervical ergonómica de 74 x 48 cm",
     resumen: "Almohada con forma curva que acompaña el cuello y la cabeza mientras duermes.",
