@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 2026-12-30 — Auditoría de seguridad [agente: Claude]
+- Revisión de los 18 puntos básicos de seguridad (claves, .env, admin, login, formularios, XSS, límites de intentos, endpoints, CORS, cabeceras, modo debug, dependencias, base de datos, secretos en git): sin fallos graves.
+- Librerías actualizadas a versiones compatibles (sharp 0.35.6 y next 15.5.31, entre otras) para cerrar fallos conocidos de sharp.
+- `.env.example`: CRON_SECRET pasa a recomendado y se aclara que las variables de IA aún no se usan.
+- Pendiente: pasar a next 16 y zod 4 (cambios grandes, riesgo bajo hoy).
+
 ## 2026-12-29 — Agotados fuera de la tienda y más medidas [agente: Claude]
 - Los 20 productos agotados en Dropi (proteínas, picadoras, almohada cervical, bebedero 4 en 1, gorras, entre otros) se ocultan de la tienda en vez de mostrarse como Agotado.
 - Medidas leídas en las fotos del proveedor: aspiradora 2 en 1 (95 cm, 120 W, depósito de 0,5 L, cable de 4,5 m), perchero doble (164 x 94,5 cm, base 55 x 34,5 cm), hada voladora (19,5 cm), rascador para gato (21 cm de diámetro). Tamaño de la caja en el avión y el cepillo autolimpiante.
